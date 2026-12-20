@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Jasa pembuatan website sekolah, UMKM, pondok pesantren, desa, landing page, dan undangan digital. Cepat di HP, tombol WhatsApp, bisa diedit sendiri. Konsultasi gratis.">
+<link rel="icon" href="data:,">
+<title>Jasa Buat Website Sekolah, UMKM &amp; Pesantren | Muzaini Al Kahfi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f7f5; --surface:#ffffff; --surface2:#eaf2ee;
+  --ink:#12211b; --muted:#4c6157; --line:#d8e4dd;
+  --brand:#0b6b4f; --brand-ink:#ffffff; --brand-soft:#dff0e7;
+  --accent:#f59e0b; --accent-ink:#3a2600;
+  --wa:#1faa55; --wa-ink:#ffffff;
+  --shadow:0 18px 40px rgba(11,60,45,.14);
+  --radius:18px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0c1512; --surface:#14201b; --surface2:#1a2a23;
+    --ink:#e8f2ec; --muted:#a7bcb1; --line:#263a31;
+    --brand:#2fbf8f; --brand-ink:#06251a; --brand-soft:#17362a;
+    --accent:#fbbf24; --accent-ink:#3a2600;
+    --wa:#25c05f; --wa-ink:#06250f;
+    --shadow:0 18px 40px rgba(0,0,0,.45);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:17px;line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:var(--brand)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.18;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2rem,6vw,3.4rem);font-weight:800}
+h2{font-size:clamp(1.55rem,4vw,2.2rem);font-weight:800}
+h3{font-size:1.12rem;font-weight:700}
+p{margin:0 0 1em}
+.muted{color:var(--muted)}
+section{padding:56px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:13px 24px;border-radius:999px;border:0;font:inherit;font-weight:700;font-size:1rem;text-decoration:none;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease}
+.btn:active{transform:scale(.98)}
+.btn-wa{background:var(--wa);color:var(--wa-ink);box-shadow:0 10px 24px rgba(20,140,70,.32)}
+.btn-brand{background:var(--brand);color:var(--brand-ink)}
+.btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn svg{width:21px;height:21px;flex:none}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:62px}
+.brandmark{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;color:var(--ink)}
+.brandmark .dot{width:34px;height:34px;border-radius:10px;background:var(--brand);color:var(--brand-ink);display:grid;place-items:center;font-size:.95rem}
+.topnav{display:none;gap:26px}
+.topnav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 2px}
+.topnav a:hover{color:var(--ink)}
+.topbar .btn{min-height:44px;padding:9px 18px;font-size:.95rem}
+@media(min-width:860px){.topnav{display:flex}}
+
+/* hero */
+.hero{padding:44px 0 64px;background:radial-gradient(720px 420px at 88% -60px,var(--brand-soft),transparent 65%)}
+.hero-grid{display:grid;gap:40px;align-items:center}
+@media(min-width:920px){.hero-grid{grid-template-columns:1.05fr .95fr}}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--brand-soft);color:var(--brand);font-weight:700;font-size:.86rem;padding:7px 14px;border-radius:999px;margin-bottom:18px}
+@media(prefers-color-scheme:dark){.badge{color:var(--ink)}}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--wa);flex:none}
+.hero h1 .hl{color:var(--brand);box-shadow:inset 0 -.32em 0 color-mix(in srgb,var(--accent) 45%,transparent)}
+.lead{font-size:1.12rem;color:var(--muted);max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 18px}
+.hero-note{font-size:.92rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 18px}
+.hero-note span::before{content:"✓ ";color:var(--wa);font-weight:800}
+
+/* browser mock */
+.mock{background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);overflow:hidden}
+.mock-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid var(--line);background:var(--surface2)}
+.mock-bar i{width:11px;height:11px;border-radius:50%;background:var(--line)}
+.mock-bar i:first-child{background:#f87171}.mock-bar i:nth-child(2){background:#fbbf24}.mock-bar i:nth-child(3){background:#34d399}
+.mock-url{margin-left:8px;flex:1;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:4px 12px;font-size:.8rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mock-body{padding:22px}
+.mock-hero{background:linear-gradient(135deg,var(--brand),#0a4d39);color:#fff;border-radius:14px;padding:22px}
+@media(prefers-color-scheme:dark){.mock-hero{color:#eafff4}}
+.mock-hero small{opacity:.85;font-weight:600}
+.mock-hero strong{display:block;font-size:1.35rem;line-height:1.25;margin:4px 0 8px}
+.mock-hero p{font-size:.9rem;opacity:.9;margin:0 0 14px}
+.mock-pill{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:.82rem;padding:8px 16px;border-radius:999px}
+.mock-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.mock-card{background:var(--surface2);border-radius:12px;padding:14px 12px;text-align:center}
+.mock-card b{display:block;font-size:1.15rem;color:var(--brand)}
+.mock-card span{font-size:.76rem;color:var(--muted);font-weight:600}
+.mock-wa{margin-top:14px;display:flex;align-items:center;gap:10px;background:var(--brand-soft);border-radius:12px;padding:12px 14px;font-size:.88rem;font-weight:600}
+.mock-wa .wa-ic{width:34px;height:34px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;flex:none}
+.mock-wa .wa-ic svg{width:18px;height:18px}
+.mock-caption{text-align:center;font-size:.86rem;color:var(--muted);margin-top:14px}
+
+/* proof strip */
+.proof{background:var(--brand);color:var(--brand-ink);padding:34px 0}
+.proof-grid{display:grid;gap:22px}
+@media(min-width:820px){.proof-grid{grid-template-columns:repeat(3,1fr)}}
+.proof h3{margin-bottom:.25em}
+.proof p{margin:0;opacity:.92;font-size:.95rem}
+.proof a{color:inherit;font-weight:800;text-underline-offset:3px}
+
+/* services */
+.sec-head{max-width:40em;margin-bottom:34px}
+.svc{display:grid;gap:14px}
+@media(min-width:760px){.svc{grid-template-columns:1fr 1fr}}
+.svc-item{display:flex;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;text-align:left;font:inherit;color:inherit;cursor:pointer;width:100%;transition:border-color .15s ease,box-shadow .15s ease}
+.svc-item:hover,.svc-item.sel{border-color:var(--brand);box-shadow:var(--shadow)}
+.svc-num{font-weight:800;color:var(--accent);font-size:1.05rem;flex:none;padding-top:2px}
+.svc-item p{margin:0;color:var(--muted);font-size:.95rem}
+.svc-item .tags{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:.76rem;font-weight:700;background:var(--surface2);color:var(--muted);padding:4px 10px;border-radius:999px}
+
+/* works */
+.works{display:grid;gap:18px}
+@media(min-width:820px){.works{grid-template-columns:1fr 1fr}}
+.work{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.work .kind{font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--brand)}
+.work p{color:var(--muted);font-size:.96rem}
+.work a{font-weight:700;text-underline-offset:3px;display:inline-block;padding:8px 0}
+
+/* pricing */
+.price-grid{display:grid;gap:18px;align-items:stretch}
+@media(min-width:920px){.price-grid{grid-template-columns:repeat(3,1fr)}}
+.plan{background:var(--surface);border:1.5px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column}
+.plan.hot{border-color:var(--brand);box-shadow:var(--shadow);position:relative}
+.plan .flag{position:absolute;top:-14px;left:24px;background:var(--accent);color:var(--accent-ink);font-size:.78rem;font-weight:800;padding:5px 14px;border-radius:999px}
+.plan .from{color:var(--muted);font-size:.88rem;font-weight:600}
+.plan .amount{font-size:1.9rem;font-weight:800;line-height:1.15;margin:2px 0 4px}
+.plan .amount small{font-size:.95rem;color:var(--muted);font-weight:600}
+.plan ul{list-style:none;margin:18px 0 24px;padding:0;display:grid;gap:10px;font-size:.95rem}
+.plan li{padding-left:28px;position:relative}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--wa);font-weight:800}
+.plan .btn{margin-top:auto;width:100%}
+.price-note{margin-top:18px;font-size:.92rem;color:var(--muted)}
+
+/* steps */
+.steps{display:grid;gap:14px;counter-reset:step}
+@media(min-width:920px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{background:var(--surface2);border-radius:var(--radius);padding:24px}
+.step::before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--brand);color:var(--brand-ink);font-weight:800;margin-bottom:14px}
+.step p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* order form */
+.order{background:var(--surface);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);padding:28px}
+@media(min-width:920px){.order{display:grid;grid-template-columns:1fr 1fr;gap:36px}}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:700;margin-bottom:8px;font-size:.95rem}
+.field input,.field select,.field textarea{width:100%;min-height:52px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit;font-size:1rem}
+.field textarea{min-height:84px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+.preview{background:var(--surface2);border-radius:16px;padding:20px;display:flex;flex-direction:column}
+.preview h3{margin-bottom:.6em}
+.preview pre{white-space:pre-wrap;word-break:break-word;font-family:inherit;font-size:.95rem;line-height:1.65;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 16px;flex:1}
+.copy-row{display:flex;gap:10px;flex-wrap:wrap}
+.copy-row .btn{flex:1;padding:13px 10px;white-space:nowrap;font-size:.95rem}
+.copied{font-size:.9rem;font-weight:700;color:var(--wa);min-height:1.4em;margin:10px 0 0}
+
+/* faq */
+.faq{max-width:780px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;padding:18px 36px 18px 0;position:relative;list-style:none;min-height:52px;display:flex;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;font-size:1.4rem;color:var(--brand);font-weight:800}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);padding:0 0 18px;margin:0}
+
+.final{background:linear-gradient(135deg,var(--brand),#083f2f);color:#eafff4;border-radius:26px;padding:44px 28px;text-align:center}
+.final p{opacity:.92;max-width:36em;margin:0 auto 24px}
+footer{padding:34px 0 110px;color:var(--muted);font-size:.92rem}
+@media(min-width:760px){footer{padding-bottom:40px}}
+.foot-in{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+
+/* sticky mobile CTA */
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 16px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.sticky-cta .btn{width:100%}
+@media(min-width:760px){.sticky-cta{display:none}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brandmark" href="#atas"><span class="dot">M</span> Muzaini&nbsp;Web</a>
+    <nav class="topnav" aria-label="Menu utama">
+      <a href="#layanan">Layanan</a>
+      <a href="#karya">Karya</a>
+      <a href="#contoh">Contoh</a>
+      <a href="#harga">Harga</a>
+      <a href="#cara">Cara Pesan</a>
+      <a href="#faq">Tanya Jawab</a>
+    </nav>
+    <a class="btn btn-wa" href="https://wa.me/6281977516556?text=Assalamu%27alaikum%20Mas%20Muzaini%2C%20saya%20mau%20konsultasi%20pembuatan%20website.%20Mohon%20info%20harga%20dan%20pengerjaannya." target="_blank" rel="noopener">Konsultasi Gratis</a>
+  </div>
+</header>
+
+<main id="atas">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i></i> Menerima pesanan — sekolah, UMKM, pesantren, desa</span>
+        <h1>Website yang bikin orang <span class="hl">langsung chat WhatsApp</span>, bukan cuma dilihat.</h1>
+        <p class="lead">Saya buatkan website cepat dibuka di HP — untuk pendaftaran siswa baru, katalog jualan, profil pesantren, sampai undangan digital. Info penting, harga, dan tombol hubungi tampil dalam hitungan detik, dan isinya bisa Bapak/Ibu edit sendiri dari HP.</p>
+        <div class="hero-cta">
+          <a class="btn btn-wa" href="https://wa.me/6281977516556?text=Assalamu%27alaikum%20Mas%20Muzaini%2C%20saya%20mau%20konsultasi%20pembuatan%20website.%20Mohon%20info%20harga%20dan%20pengerjaannya." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 2C6.56 2 2.1 6.45 2.1 11.93c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.48 0 9.93-4.45 9.93-9.93C21.97 6.45 17.52 2 12.04 2"/></svg>
+            Tanya Dulu, Gratis
+          </a>
+          <a class="btn btn-ghost" href="#harga">Lihat Paket &amp; Harga</a>
+        </div>
+        <div class="hero-note">
+          <span>Tanpa ribet, cukup chat</span>
+          <span>Bisa edit sendiri dari HP</span>
+          <span>Bayar bertahap, DP dulu</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="mock" aria-hidden="true">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">smpmunamustofa.netlify.app</span></div>
+          <div class="mock-body">
+            <div class="mock-hero">
+              <small>SPMB (PPDB) Tahun Ajaran Baru</small>
+              <strong>Pendaftaran Siswa Baru Sudah Dibuka</strong>
+              <p>Syarat, jadwal, dan formulir pendaftaran — semua dari HP, tanpa antre ke sekolah.</p>
+              <span class="mock-pill">Daftar Sekarang</span>
+            </div>
+            <div class="mock-row">
+              <div class="mock-card"><b>44</b><span>Siswa SMP</span></div>
+              <div class="mock-card"><b>12</b><span>Siswa SMK</span></div>
+              <div class="mock-card"><b>15</b><span>Bagian bisa diedit</span></div>
+            </div>
+            <div class="mock-wa">
+              <span class="wa-ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 2C6.56 2 2.1 6.45 2.1 11.93c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.48 0 9.93-4.45 9.93-9.93C21.97 6.45 17.52 2 12.04 2"/></svg></span>
+              <span>“Assalamu’alaikum, saya mau tanya pendaftaran…”<br><small class="muted">Tombol WA langsung nyambung ke admin</small></span>
+            </div>
+          </div>
+        </div>
+        <p class="mock-caption">Contoh tampilan web sekolah yang sudah jadi dan dipakai. <a href="#karya">Lihat karya aslinya ↓</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROOF -->
+  <div class="proof">
+    <div class="wrap proof-grid">
+      <div>
+        <h3>Web sekolah yang sudah online</h3>
+        <p>Website SMP Muna Mustofa lengkap dengan halaman admin 15 bagian — pengumuman, guru, sampai info pendaftaran bisa diubah sendiri dari HP. <a href="https://smpmunamustofa.netlify.app/" target="_blank" rel="noopener">Buka websitenya</a></p>
+      </div>
+      <div>
+        <h3>Aplikasi guru, bukan sekadar web</h3>
+        <p>Aplikasi Guru AI untuk nilai dan rapor SMP/SMK/MTs Muna Mustofa — dipakai guru-guru untuk input nilai dan cetak rapor. <a href="https://aplikasi-guru-ai-3ke1.vercel.app/" target="_blank" rel="noopener">Lihat aplikasinya</a></p>
+      </div>
+      <div>
+        <h3>Dibuat oleh orang sekolah</h3>
+        <p>Saya kepala MTs sekaligus yang membangun sistem di sekolah kami sendiri. Jadi saya paham kebutuhan TU, guru, wali santri, dan orang tua — bukan cuma soal tampilan.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- LAYANAN -->
+  <section id="layanan">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Mau dibuatkan web apa?</h2>
+        <p class="muted">Ketuk jenis web yang Bapak/Ibu butuhkan — nanti langsung terisi di formulir pesan di bawah. Belum yakin? Konsultasi dulu saja, gratis dan tidak wajib jadi pesan.</p>
+      </div>
+      <div class="svc" id="svcList"></div>
+    </div>
+  </section>
+
+  <!-- KARYA -->
+  <section id="karya" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Karya yang sudah dipakai, bukan contoh gambar</h2>
+        <p class="muted">Dua sistem ini saya bangun dan rawat sendiri untuk sekolah kami di Gisting, Kabupaten Tanggamus, Lampung. Silakan dibuka dan dicek langsung.</p>
+      </div>
+      <div class="works">
+        <article class="work">
+          <span class="kind">Website Sekolah + Admin</span>
+          <h3>SMP Muna Mustofa</h3>
+          <p>Profil sekolah, guru &amp; staf, pengumuman, info pendaftaran, kontak WA admin, dan jam layanan TU. Semua isi bisa diedit pengurus sendiri lewat halaman admin — tanpa perlu hubungi pembuat web setiap ada perubahan.</p>
+          <a href="https://smpmunamustofa.netlify.app/" target="_blank" rel="noopener">smpmunamustofa.netlify.app ↗</a>
+        </article>
+        <article class="work">
+          <span class="kind">Aplikasi / Sistem Internal</span>
+          <h3>Aplikasi Guru AI</h3>
+          <p>Sistem nilai dan rapor untuk SMP, SMK, dan MTs Muna Mustofa: guru input nilai, rapor tercetak rapi siap dibagikan ke orang tua. Bukti kalau kebutuhan Bapak/Ibu lebih dari sekadar website profil, bisa sekalian dibuatkan sistemnya.</p>
+          <a href="https://aplikasi-guru-ai-3ke1.vercel.app/" target="_blank" rel="noopener">aplikasi-guru-ai-3ke1.vercel.app ↗</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTOH -->
+  <section id="contoh" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Contoh web yang bisa Bapak/Ibu buka</h2>
+        <p class="muted">Ini contoh tampilan untuk tiap jenis web. Nama, foto, dan isinya masih contoh — nanti diganti data Bapak/Ibu sendiri. Ketuk untuk melihatnya.</p>
+      </div>
+      <div class="works">
+        <article class="work"><span class="kind">Contoh</span><h3>Web Sekolah</h3><p>Profil, guru, prestasi, pengumuman, dan pendaftaran siswa baru (SPMB/PPDB).</p><a href="contoh/sekolah.html">Lihat contoh web sekolah ↗</a></article>
+        <article class="work"><span class="kind">Contoh</span><h3>Web Pesantren</h3><p>Profil pengasuh, program tahfidz &amp; kitab, jadwal santri, dan penerimaan santri baru.</p><a href="contoh/pesantren.html">Lihat contoh web pesantren ↗</a></article>
+        <article class="work"><span class="kind">Contoh</span><h3>Katalog Toko / UMKM</h3><p>Foto produk, harga, stok, dan tombol pesan lewat WhatsApp untuk tiap produk.</p><a href="contoh/umkm.html">Lihat contoh katalog toko ↗</a></article>
+        <article class="work"><span class="kind">Contoh</span><h3>Undangan Digital</h3><p>Nama tamu personal, hitung mundur, peta lokasi, RSVP, dan amplop digital.</p><a href="contoh/undangan.html">Lihat contoh undangan digital ↗</a></article>
+        <article class="work"><span class="kind">Contoh</span><h3>Web Desa</h3><p>Layanan surat, transparansi anggaran, berita desa, dan lapak BUMDes.</p><a href="contoh/desa.html">Lihat contoh web desa ↗</a></article>
+        <article class="work"><span class="kind">Contoh</span><h3>Portofolio Personal</h3><p>Profil, karya, layanan, dan formulir kontak ke WhatsApp.</p><a href="contoh/portofolio.html">Lihat contoh portofolio ↗</a></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HARGA -->
+  <section id="harga" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Paket &amp; perkiraan harga</h2>
+        <p class="muted">Harga ditulis di depan supaya jelas dari awal. Angka di bawah harga mulai — total pastinya saya hitungkan setelah tahu kebutuhan Bapak/Ibu, sebelum ada pembayaran apa pun.</p>
+      </div>
+      <div class="price-grid">
+        <article class="plan">
+          <h3>Undangan Digital</h3>
+          <span class="from">mulai dari</span>
+          <div class="amount">Rp25rb</div>
+          <p class="muted" style="font-size:.92rem">Undangan pernikahan, aqiqah, khitanan, dan acara lain — dibuatkan sampai jadi, tinggal kirim data dan foto.</p>
+          <ul>
+            <li>Nama tamu personal, tampil otomatis</li>
+            <li>Hitung mundur &amp; peta lokasi acara</li>
+            <li>RSVP konfirmasi kehadiran</li>
+            <li>Amplop digital (QRIS / transfer)</li>
+            <li>Siap dibagikan ke WhatsApp</li>
+          </ul>
+          <button class="btn btn-ghost plan-btn" data-plan="Undangan Digital (mulai Rp25rb)">Pilih Paket Ini</button>
+        </article>
+
+        <article class="plan hot">
+          <span class="flag">Terima jadi, tinggal pakai</span>
+          <h3>Landing Page Promosi</h3>
+          <span class="from">mulai dari</span>
+          <div class="amount">Rp99rb</div>
+          <p class="muted" style="font-size:.92rem">Satu halaman fokus satu penawaran untuk promosi produk atau jasa — terima jadi, Bapak/Ibu tinggal kirim data.</p>
+          <ul>
+            <li>Desain rapi, cepat dibuka di HP</li>
+            <li>Tombol WhatsApp pesan otomatis</li>
+            <li>Foto, harga, dan lokasi (peta)</li>
+            <li>Cocok untuk bio IG, TikTok, dan iklan</li>
+            <li>Dibuatkan sampai online</li>
+          </ul>
+          <button class="btn btn-brand plan-btn" data-plan="Landing Page Promosi (mulai Rp99rb)">Pilih Paket Ini</button>
+        </article>
+
+        <article class="plan">
+          <h3>Web Sekolah / Pesantren / Profil Usaha</h3>
+          <span class="from">mulai dari</span>
+          <div class="amount">Rp200rb</div>
+          <p class="muted" style="font-size:.92rem">Website lengkap siap pakai, beberapa halaman, dan bisa diedit sendiri oleh pengurus/admin.</p>
+          <ul>
+            <li>Beranda, profil, program/layanan, galeri</li>
+            <li>Berita &amp; pengumuman bertanggal</li>
+            <li>Halaman SPMB (PPDB) / penerimaan santri</li>
+            <li>Admin edit sendiri dari HP + panduan</li>
+            <li>Tombol WA, peta, jam layanan</li>
+            <li>Dibantu tampil di pencarian Google</li>
+          </ul>
+          <button class="btn btn-ghost plan-btn" data-plan="Web Sekolah / Pesantren / Profil Usaha (mulai Rp200rb)">Pilih Paket Ini</button>
+        </article>
+      </div>
+      <p class="price-note">Semua paket terima jadi: Bapak/Ibu tinggal kirim data dan foto, saya yang buatkan sampai online. Katalog toko &amp; sistem khusus (misalnya aplikasi nilai/rapor) harganya menyesuaikan kebutuhan — tanya dulu saja via WhatsApp. Domain &amp; hosting bisa sekalian saya uruskan, biayanya saya sebutkan di depan, tidak ada biaya siluman.</p>
+    </div>
+  </section>
+
+  <!-- CARA -->
+  <section id="cara" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><h2>Cara pesannya gampang</h2></div>
+      <div class="steps">
+        <div class="step"><h3>Chat &amp; cerita kebutuhan</h3><p>Ceritakan saja mau web untuk apa. Belum punya logo/foto/teks? Tidak apa-apa, saya bantu susunkan.</p></div>
+        <div class="step"><h3>Dapat harga pasti</h3><p>Saya hitungkan totalnya di awal, tertulis jelas. Tidak cocok? Tidak ada kewajiban lanjut.</p></div>
+        <div class="step"><h3>Dibuatkan &amp; direvisi</h3><p>Bapak/Ibu lihat hasilnya, minta ubah yang kurang pas. Revisi sampai layak tampil.</p></div>
+        <div class="step"><h3>Online + diajari edit</h3><p>Website tayang, saya serahkan akses admin dan panduan singkat supaya bisa update sendiri dari HP.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PESAN -->
+  <section id="pesan" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Mulai dari sini — 1 menit saja</h2>
+        <p class="muted">Isi seperlunya, pesan WhatsApp-nya tersusun otomatis. Tinggal ketuk tombol hijau, langsung terkirim ke WhatsApp saya (0819-7751-6556).</p>
+      </div>
+      <div class="order">
+        <form id="orderForm" autocomplete="off">
+          <div class="field">
+            <label for="fJenis">Jenis website</label>
+            <select id="fJenis"></select>
+          </div>
+          <div class="field">
+            <label for="fNama">Nama sekolah / usaha / acara</label>
+            <input id="fNama" type="text" placeholder="Contoh: SMP Harapan Bangsa / Toko Berkah / Pernikahan Andi &amp; Sari">
+          </div>
+          <div class="field">
+            <label for="fKota">Kecamatan / Kabupaten</label>
+            <input id="fKota" type="text" placeholder="Contoh: Gisting, Tanggamus">
+          </div>
+          <div class="field">
+            <label>Fitur yang diinginkan <span class="muted" style="font-weight:500">(ketuk untuk memilih)</span></label>
+            <div class="chips" id="fFitur"></div>
+          </div>
+          <div class="field" style="margin-bottom:0">
+            <label for="fCatatan">Catatan tambahan <span class="muted" style="font-weight:500">(boleh kosong)</span></label>
+            <textarea id="fCatatan" placeholder="Contoh: mau selesai sebelum pendaftaran siswa baru dibuka bulan depan"></textarea>
+          </div>
+        </form>
+        <div class="preview">
+          <h3>Pesan yang akan terkirim</h3>
+          <pre id="msgPreview" aria-live="polite"></pre>
+          <div class="copy-row">
+            <a class="btn btn-wa" id="waBtn" href="https://wa.me/6281977516556" target="_blank" rel="noopener">Kirim via WhatsApp</a>
+            <button class="btn btn-ghost" id="copyBtn" type="button">Salin Pesan</button>
+          </div>
+          <p class="copied" id="copiedNote" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><h2>Sering ditanyakan</h2></div>
+      <div class="faq">
+        <details>
+          <summary>Saya gaptek, nanti bisa update sendiri tidak?</summary>
+          <p>Bisa. Website saya buat dengan halaman admin sederhana yang dibuka dari HP — ganti pengumuman, foto, atau harga tinggal ketik lalu simpan. Saya serahkan juga panduan singkatnya, dan di awal saya dampingi sampai terbiasa.</p>
+        </details>
+        <details>
+          <summary>Berapa lama pengerjaannya?</summary>
+          <p>Landing page dan undangan digital umumnya 1–3 hari. Web sekolah/pesantren/profil usaha sekitar 1–2 minggu, tergantung kecepatan Bapak/Ibu mengirim foto dan data. Jadwal pastinya saya sampaikan sebelum mulai.</p>
+        </details>
+        <details>
+          <summary>Belum punya logo, foto, dan tulisan. Bagaimana?</summary>
+          <p>Tidak masalah. Saya bantu susunkan teksnya dari cerita Bapak/Ibu, dan foto bisa pakai foto HP seadanya dulu — yang penting asli, bukan gambar stok. Logo sederhana juga bisa saya buatkan.</p>
+        </details>
+        <details>
+          <summary>Bayarnya bagaimana? Aman tidak?</summary>
+          <p>Bertahap: DP untuk mulai, pelunasan setelah website jadi dan Bapak/Ibu sudah melihat hasilnya. Pembayaran bisa QRIS, transfer bank, atau e-wallet. Semua kesepakatan harga tertulis di chat sejak awal.</p>
+        </details>
+        <details>
+          <summary>Setelah online, ada biaya lagi?</summary>
+          <p>Ada biaya domain dan hosting per tahun (nama website-nya, misalnya namasekolah.sch.id). Besarnya saya sebutkan di depan sebelum Bapak/Ibu memutuskan, jadi tidak ada tagihan kejutan. Perawatan/update isi bisa Bapak/Ibu lakukan sendiri lewat admin.</p>
+        </details>
+        <details>
+          <summary>Bisa sekalian dibuatkan sistem, misalnya pendaftaran online?</summary>
+          <p>Bisa. Formulir SPMB/PSB online, katalog dengan order WhatsApp, sampai aplikasi nilai dan rapor seperti yang kami pakai di Muna Mustofa. Ceritakan kebutuhannya, saya hitungkan.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="final">
+        <h2>Sekolah, usaha, atau pesantren Bapak/Ibu layak punya rumah di internet.</h2>
+        <p>Mulai dengan chat santai saja. Ceritakan kebutuhannya, saya balas dengan saran dan perkiraan harga — gratis, tanpa kewajiban pesan.</p>
+        <a class="btn btn-wa" href="https://wa.me/6281977516556?text=Assalamu%27alaikum%20Mas%20Muzaini%2C%20saya%20mau%20konsultasi%20pembuatan%20website.%20Mohon%20info%20harga%20dan%20pengerjaannya." target="_blank" rel="noopener" style="min-width:min(320px,100%)">Mulai Konsultasi Gratis</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span><strong style="color:var(--ink)">Muzaini Al Kahfi</strong> — jasa pembuatan website, Gisting, Kabupaten Tanggamus, Lampung. Melayani pesanan dari mana saja, semua lewat chat.</span>
+    <span>WhatsApp: <a href="https://wa.me/6281977516556?text=Assalamu%27alaikum%20Mas%20Muzaini%2C%20saya%20mau%20konsultasi%20pembuatan%20website.%20Mohon%20info%20harga%20dan%20pengerjaannya." target="_blank" rel="noopener"><strong>0819-7751-6556</strong></a></span>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <a class="btn btn-wa" href="https://wa.me/6281977516556?text=Assalamu%27alaikum%20Mas%20Muzaini%2C%20saya%20mau%20konsultasi%20pembuatan%20website.%20Mohon%20info%20harga%20dan%20pengerjaannya." target="_blank" rel="noopener">Konsultasi Gratis — Tanya Dulu Saja</a>
+</div>
+
+<script>
+var SERVICES = [
+  {name:"Website Sekolah + SPMB (PPDB)", desc:"Profil sekolah, guru & staf, prestasi, pengumuman, dan halaman pendaftaran siswa baru lengkap dengan syarat, jadwal, dan formulir online.", tags:["Formulir pendaftaran","Admin edit sendiri","Tombol WA TU"]},
+  {name:"Website Pondok Pesantren", desc:"Profil pengasuh & yayasan, program tahfidz/kitab, jadwal santri, dan Penerimaan Santri Baru dengan rincian biaya yang jelas untuk wali.", tags:["PSB online","Info biaya transparan","Berita & pengumuman"]},
+  {name:"Katalog Toko / UMKM", desc:"Foto produk, harga, dan tombol order WhatsApp per produk. Satu link untuk bio Instagram, TikTok, dan status WA — pembeli langsung chat, tidak bingung.", tags:["Order via WA","QRIS & transfer","Harga tampil jelas"]},
+  {name:"Landing Page Promosi", desc:"Satu halaman fokus satu penawaran untuk iklan atau jasa lokal: catering, laundry, servis, rental, barbershop, coffee shop, dan lainnya.", tags:["Cocok untuk iklan","CTA berulang","Cepat dibuka"]},
+  {name:"Website Desa / Lembaga", desc:"Profil desa, struktur perangkat, berita, layanan surat beserta syaratnya, dan transparansi anggaran yang mudah dibaca warga dari HP.", tags:["Layanan surat","Transparansi APBDes","Update dari HP"]},
+  {name:"Undangan Digital", desc:"Undangan pernikahan, aqiqah, khitanan, dan acara lain: nama tamu personal, hitung mundur, peta lokasi, RSVP, dan amplop digital.", tags:["Nama tamu otomatis","RSVP kehadiran","Amplop digital"]}
+];
+var FEATURES = ["Tombol WhatsApp","Formulir pendaftaran online","Admin edit sendiri","Katalog + harga","Pembayaran QRIS","Peta lokasi","Galeri foto","Berita / pengumuman","Dibantu tampil di Google"];
+
+var svcList = document.getElementById('svcList');
+var selJenis = document.getElementById('fJenis');
+
+SERVICES.forEach(function(s, i){
+  var b = document.createElement('button');
+  b.type = 'button';
+  b.className = 'svc-item' + (i === 0 ? ' sel' : '');
+  b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false');
+  b.innerHTML = '<span class="svc-num">' + ('0' + (i+1)) + '</span><span><h3>' + s.name + '</h3><p>' + s.desc + '</p><span class="tags">' +
+    s.tags.map(function(t){ return '<span class="tag">' + t + '</span>'; }).join('') + '</span></span>';
+  b.addEventListener('click', function(){
+    selJenis.value = s.name;
+    markService();
+    updateMsg();
+    document.getElementById('pesan').scrollIntoView({behavior:'smooth'});
+  });
+  svcList.appendChild(b);
+
+  var o = document.createElement('option');
+  o.value = s.name; o.textContent = s.name;
+  selJenis.appendChild(o);
+});
+var optLain = document.createElement('option');
+optLain.value = 'Lainnya / belum tahu, minta saran';
+optLain.textContent = 'Lainnya / belum tahu, minta saran';
+selJenis.appendChild(optLain);
+
+function markService(){
+  var items = svcList.querySelectorAll('.svc-item');
+  items.forEach(function(el, i){
+    var on = SERVICES[i].name === selJenis.value;
+    el.classList.toggle('sel', on);
+    el.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+}
+
+var chipsWrap = document.getElementById('fFitur');
+var chosen = {'Tombol WhatsApp': true, 'Admin edit sendiri': true};
+FEATURES.forEach(function(f){
+  var c = document.createElement('button');
+  c.type = 'button';
+  c.className = 'chip';
+  c.textContent = f;
+  c.setAttribute('aria-pressed', chosen[f] ? 'true' : 'false');
+  c.addEventListener('click', function(){
+    chosen[f] = !chosen[f];
+    c.setAttribute('aria-pressed', chosen[f] ? 'true' : 'false');
+    updateMsg();
+  });
+  chipsWrap.appendChild(c);
+});
+
+var paketDipilih = '';
+document.querySelectorAll('.plan-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    paketDipilih = btn.getAttribute('data-plan');
+    updateMsg();
+    document.getElementById('pesan').scrollIntoView({behavior:'smooth'});
+  });
+});
+
+var fNama = document.getElementById('fNama');
+var fKota = document.getElementById('fKota');
+var fCatatan = document.getElementById('fCatatan');
+var preview = document.getElementById('msgPreview');
+
+function buildMsg(){
+  var lines = ['Assalamu\u2019alaikum, Mas Muzaini. Saya mau konsultasi pembuatan website.'];
+  lines.push('');
+  lines.push('Jenis website: ' + selJenis.value);
+  if (paketDipilih) lines.push('Paket yang saya lihat: ' + paketDipilih);
+  if (fNama.value.trim()) lines.push('Nama sekolah/usaha/acara: ' + fNama.value.trim());
+  if (fKota.value.trim()) lines.push('Lokasi: ' + fKota.value.trim());
+  var feats = FEATURES.filter(function(f){ return chosen[f]; });
+  if (feats.length) lines.push('Fitur yang diinginkan: ' + feats.join(', '));
+  if (fCatatan.value.trim()) lines.push('Catatan: ' + fCatatan.value.trim());
+  lines.push('');
+  lines.push('Mohon info perkiraan harga dan lama pengerjaannya. Terima kasih.');
+  return lines.join('\n');
+}
+var waBtn = document.getElementById('waBtn');
+function updateMsg(){ var m = buildMsg(); preview.textContent = m; waBtn.href = 'https://wa.me/6281977516556?text=' + encodeURIComponent(m); }
+
+selJenis.addEventListener('change', function(){ markService(); updateMsg(); });
+[fNama, fKota, fCatatan].forEach(function(el){ el.addEventListener('input', updateMsg); });
+updateMsg();
+
+document.getElementById('copyBtn').addEventListener('click', function(){
+  var note = document.getElementById('copiedNote');
+  var msg = buildMsg();
+  function done(){ note.textContent = 'Pesan tersalin. Tinggal tempel (paste) di WhatsApp lalu kirim.'; }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(msg).then(done, function(){ fallback(); });
+  } else { fallback(); }
+  function fallback(){
+    var ta = document.createElement('textarea');
+    ta.value = msg; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); done(); }
+    catch(e){ note.textContent = 'Gagal menyalin otomatis — silakan salin teks pesan di atas secara manual.'; }
+    document.body.removeChild(ta);
+  }
+});
+</script>
+</body>
+</html>

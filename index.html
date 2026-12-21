@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="Jasa pembuatan website sekolah, UMKM, pondok pesantren, desa, landing page, dan undangan digital. Terima jadi, cepat di HP, tombol WhatsApp. Mulai Rp25rb, konsultasi gratis.">
-<meta property="og:title" content="Jasa Buat Website Sekolah, UMKM & Pesantren | Muzaini Al Kahfi">
+<meta name="description" content="Jasa pembuatan website sekolah, UMKM, pondok pesantren, desa, landing page, dan undangan digital. Cepat di HP, tombol WhatsApp, bisa diedit sendiri. Konsultasi gratis.">
+<meta property="og:title" content="Jasa Buat Website Sekolah, UMKM &amp; Pesantren | Muzaini Al Kahfi">
 <meta property="og:description" content="Website terima jadi mulai Rp25rb. Cepat di HP, langsung chat WhatsApp. Konsultasi gratis.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://kahfialtsani96-collab.github.io/skill-aktive-kahfi/og-jasa-web.png">
@@ -16,606 +16,649 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#04120d;--bg2:#071c14;--ink:#ecf7f0;--muted:#a9c6b6;--emerald:#10b981;--emerald2:#34d399;--deep:#065f46;--gold:#fbbf24;--gold2:#f59e0b;--glass:rgba(255,255,255,.055);--glass2:rgba(255,255,255,.09);--line:rgba(167,243,208,.16);--radius:22px;--shadow:0 24px 60px rgba(0,0,0,.5)}
-*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#060f0b; --bg2:#0a1712; --surface:#0d1d16; --surface2:#12261c;
+  --ink:#eef7f1; --muted:#a9c2b4; --line:#1f382c;
+  --brand:#2bd79a; --brand-deep:#0b6b4f; --brand-ink:#03241a; --brand-soft:#123527;
+  --accent:#fbbf24; --accent-ink:#3a2600;
+  --wa:#22c55e; --wa-ink:#041f0e;
+  --shadow:0 24px 60px rgba(0,0,0,.5);
+  --glow:0 0 0 1px rgba(43,215,154,.25),0 24px 60px rgba(11,107,79,.35);
+  --radius:20px;
+}
+*{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.65;overflow-x:hidden}
-::selection{background:var(--gold);color:#231a00}
-a{color:var(--emerald2)}
-.wrap{max-width:1160px;margin:0 auto;padding:0 20px;position:relative;z-index:2}
-section{padding:84px 0;position:relative}
-h1,h2,h3{line-height:1.14;letter-spacing:-.02em}
-h1{font-size:clamp(2.15rem,6.4vw,4.1rem);font-weight:800}
-h2{font-size:clamp(1.7rem,4.4vw,2.6rem);font-weight:800;margin-bottom:.45em}
-h3{font-size:1.14rem;font-weight:700}
-p{margin-bottom:1em}.muted{color:var(--muted)}
-.grad{background:linear-gradient(92deg,var(--emerald2),#a7f3d0 38%,var(--gold) 78%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);background:rgba(251,191,36,.1);border:1px solid rgba(251,191,36,.35);padding:7px 14px;border-radius:999px;margin-bottom:18px}
-.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--gold);animation:pulse 1.8s infinite}
-@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(251,191,36,.55)}50%{box-shadow:0 0 0 7px rgba(251,191,36,0)}}
-.aurora{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:radial-gradient(1100px 600px at 85% -10%,#0a3d2a 0%,transparent 60%),radial-gradient(900px 550px at -10% 30%,#07301f 0%,transparent 55%),linear-gradient(180deg,var(--bg2),var(--bg) 40%)}
-.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;will-change:transform}
-.blob.a{width:520px;height:520px;background:#059669;top:-160px;right:-120px;animation:drift 16s ease-in-out infinite alternate}
-.blob.b{width:420px;height:420px;background:#b45309;top:34%;left:-180px;opacity:.32;animation:drift 20s ease-in-out infinite alternate-reverse}
-.blob.c{width:460px;height:460px;background:#0d9488;bottom:-200px;right:12%;opacity:.38;animation:drift 18s ease-in-out infinite alternate}
-@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(-70px,60px) scale(1.14)}}
-.grid-overlay{position:absolute;inset:0;background-image:linear-gradient(rgba(167,243,208,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(167,243,208,.05) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%)}
-#cursor-glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,rgba(52,211,153,.14),transparent 65%);transform:translate(-50%,-50%);left:-600px;top:-600px}
-@media(hover:none){#cursor-glow{display:none}}
-.topbar{position:sticky;top:0;z-index:60;background:rgba(4,18,13,.72);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid var(--line)}
-.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:66px}
-.brandmark{display:flex;align-items:center;gap:11px;font-weight:800;text-decoration:none;color:var(--ink);font-size:1.06rem}
-.brandmark .dot{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--deep),var(--emerald));color:var(--gold);display:grid;place-items:center;font-size:1.05rem;box-shadow:0 8px 22px rgba(16,185,129,.45);animation:floaty 4.5s ease-in-out infinite}
-@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
-.brandmark small{display:block;font-size:.68rem;font-weight:600;color:var(--muted);letter-spacing:.06em}
-.topnav{display:none;gap:28px}
-.topnav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 2px;position:relative;transition:color .25s}
-.topnav a::after{content:"";position:absolute;left:0;bottom:4px;height:2px;width:0;background:linear-gradient(90deg,var(--emerald2),var(--gold));border-radius:2px;transition:width .3s}
-.topnav a:hover{color:var(--ink)}.topnav a:hover::after{width:100%}
-.burger{display:grid;place-items:center;width:46px;height:46px;border-radius:13px;border:1px solid var(--line);background:var(--glass);color:var(--ink);cursor:pointer}
-.burger svg{width:22px;height:22px}
-.mobilemenu{display:none;flex-direction:column;gap:4px;padding:10px 20px 18px;border-top:1px solid var(--line)}
-.mobilemenu.open{display:flex;animation:drop .3s ease}
-@keyframes drop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
-.mobilemenu a{color:var(--ink);text-decoration:none;font-weight:600;padding:12px 10px;border-radius:12px}
-.mobilemenu a:active{background:var(--glass2)}
-@media(min-width:1024px){.topnav{display:flex}.burger{display:none}.mobilemenu{display:none!important}}
-.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:14px 28px;border-radius:999px;border:0;font:inherit;font-weight:800;font-size:1rem;text-decoration:none;cursor:pointer;overflow:hidden;transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;will-change:transform}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.rv{opacity:1!important;transform:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:17px;line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
+::selection{background:var(--brand);color:var(--brand-ink)}
+a{color:var(--brand)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.14;margin:0 0 .5em;letter-spacing:-.02em}
+h1{font-size:clamp(2.15rem,6.2vw,3.7rem);font-weight:800}
+h2{font-size:clamp(1.6rem,4vw,2.35rem);font-weight:800}
+h3{font-size:1.12rem;font-weight:700}
+p{margin:0 0 1em}
+.muted{color:var(--muted)}
+section{padding:64px 0}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:54px;padding:14px 26px;border-radius:999px;border:0;font:inherit;font-weight:800;font-size:1rem;text-decoration:none;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);transition:transform .6s ease}
+.btn:hover::after{transform:translateX(120%)}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+.btn-wa{background:linear-gradient(135deg,#2ee06f,#16a34a);color:var(--wa-ink);box-shadow:0 12px 30px rgba(34,197,94,.35)}
+.btn-brand{background:linear-gradient(135deg,var(--brand),#0ea371);color:var(--brand-ink);box-shadow:0 12px 30px rgba(43,215,154,.28)}
+.btn-ghost{background:rgba(255,255,255,.04);color:var(--ink);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand)}
 .btn svg{width:21px;height:21px;flex:none}
-.btn-wa{background:linear-gradient(135deg,#16a34a,#22c55e 55%,#4ade80);color:#04150a;box-shadow:0 14px 34px rgba(34,197,94,.42)}
-.btn-wa:hover{box-shadow:0 20px 44px rgba(34,197,94,.55)}
-.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#2a1d00;box-shadow:0 14px 34px rgba(245,158,11,.38)}
-.btn-glass{background:var(--glass);color:var(--ink);border:1px solid var(--line);backdrop-filter:blur(10px)}
-.btn-glass:hover{background:var(--glass2)}
-.btn .ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.55);transform:scale(0);animation:rip .65s ease-out forwards;pointer-events:none}
-@keyframes rip{to{transform:scale(4);opacity:0}}
-.btn-wa::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-120%);animation:shine 3.4s ease-in-out infinite}
-@keyframes shine{0%,55%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
-.hero{padding:64px 0 40px}
-.hero-grid{display:grid;gap:52px;align-items:center}
-@media(min-width:1024px){.hero-grid{grid-template-columns:1.08fr .92fr}.hero{padding:92px 0 56px}}
-.hero p.lead{font-size:1.13rem;color:var(--muted);max-width:34em;margin:20px 0 30px}
-.hero p.lead b{color:var(--ink)}
-.hero-cta{display:flex;flex-wrap:wrap;gap:14px}
-.hero-note{margin-top:18px;font-size:.92rem;color:var(--muted);display:flex;align-items:center;gap:8px}
-.hero-note svg{width:17px;height:17px;color:var(--emerald2);flex:none}
-.word{display:inline-block;opacity:0;transform:translateY(26px) rotate(2deg);animation:wordin .7s cubic-bezier(.22,1,.36,1) forwards}
-@keyframes wordin{to{opacity:1;transform:none}}
-.mock{position:relative;perspective:1100px}
-.mock-card{background:linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,.03));border:1px solid var(--line);border-radius:26px;padding:14px;backdrop-filter:blur(18px);box-shadow:var(--shadow);transform-style:preserve-3d;transition:transform .35s ease;animation:floaty 6s ease-in-out infinite}
-.mock-bar{display:flex;align-items:center;gap:7px;padding:4px 6px 12px}
-.mock-bar i{width:11px;height:11px;border-radius:50%}
-.mock-bar i:nth-child(1){background:#f87171}.mock-bar i:nth-child(2){background:var(--gold)}.mock-bar i:nth-child(3){background:var(--emerald2)}
-.mock-url{flex:1;margin-left:8px;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.78rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.mock-body{border-radius:18px;overflow:hidden;background:linear-gradient(150deg,#0a3d2a,#06231a 60%,#0a2e1e);padding:26px 22px;position:relative}
-.mock-body::after{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(251,191,36,.35),transparent 65%);top:-110px;right:-70px}
-.mock-body h3{font-size:1.35rem;max-width:12em;position:relative;z-index:1}
-.mock-body p{color:var(--muted);font-size:.9rem;max-width:24em;position:relative;z-index:1}
-.mock-pill{display:inline-block;background:linear-gradient(135deg,#16a34a,#4ade80);color:#04150a;font-weight:800;font-size:.82rem;padding:9px 18px;border-radius:999px;position:relative;z-index:1}
-.mock-rows{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px;position:relative;z-index:1}
-.mock-rows div{background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:14px;padding:12px 10px;text-align:center}
-.mock-rows b{display:block;font-size:1.15rem;color:var(--gold)}
-.mock-rows span{font-size:.68rem;color:var(--muted)}
-.chip-float{position:absolute;z-index:3;display:flex;align-items:center;gap:9px;background:rgba(7,28,20,.88);border:1px solid var(--line);border-radius:16px;padding:11px 16px;font-size:.85rem;font-weight:700;box-shadow:var(--shadow);backdrop-filter:blur(12px)}
-.chip-float svg{width:19px;height:19px;color:var(--gold)}
-.chip-float.c1{top:-22px;left:-4px;animation:floaty 5s ease-in-out infinite}
-.chip-float.c2{bottom:-22px;right:-2px;animation:floaty 5.6s ease-in-out infinite reverse}
-.chip-float small{display:block;font-weight:600;color:var(--muted);font-size:.72rem}
-.marquee{overflow:hidden;border-block:1px solid var(--line);background:rgba(255,255,255,.03);padding:16px 0;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.marquee-track{display:flex;width:max-content;animation:scroll 26s linear infinite}
+
+/* scroll reveal (kelas ditambah JS; tanpa JS konten tetap tampil) */
+.rv{transform:translateY(24px);transition:transform .7s cubic-bezier(.22,.8,.3,1)}
+.rv.in{transform:none}
+@media(min-width:920px){.plan.hot.rv.in{transform:translateY(-12px)}}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:40;background:rgba(6,15,11,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:64px}
+.brandmark{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;color:var(--ink);font-size:1.05rem}
+.brandmark .dot{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#eafff4;display:grid;place-items:center;font-size:1rem;box-shadow:0 8px 20px rgba(43,215,154,.35)}
+.topnav{display:none;gap:26px}
+.topnav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 2px;position:relative}
+.topnav a::after{content:"";position:absolute;left:0;bottom:4px;height:2px;width:0;background:var(--brand);transition:width .25s ease}
+.topnav a:hover{color:var(--ink)}
+.topnav a:hover::after{width:100%}
+.topbar .btn{min-height:44px;padding:9px 18px;font-size:.95rem}
+@media(min-width:860px){.topnav{display:flex}}
+
+/* hero */
+.hero{position:relative;padding:52px 0 72px;overflow:hidden;background:
+  radial-gradient(760px 460px at 88% -80px,rgba(43,215,154,.22),transparent 65%),
+  radial-gradient(560px 380px at -10% 30%,rgba(251,191,36,.10),transparent 60%),
+  linear-gradient(180deg,var(--bg2),var(--bg))}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(720px 520px at 50% 0%,#000 30%,transparent 75%);pointer-events:none}
+.hero-grid{position:relative;display:grid;gap:44px;align-items:center}
+@media(min-width:920px){.hero-grid{grid-template-columns:1.05fr .95fr}}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(43,215,154,.12);border:1px solid rgba(43,215,154,.35);color:var(--brand);font-weight:700;font-size:.86rem;padding:7px 14px;border-radius:999px;margin-bottom:20px}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--wa);flex:none;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(34,197,94,.55)}50%{box-shadow:0 0 0 7px rgba(34,197,94,0)}}
+.hero h1 .hl{background:linear-gradient(92deg,var(--brand) 10%,#7dedbe 45%,var(--accent) 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:1.13rem;color:var(--muted);max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 20px}
+.hero-note{font-size:.92rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 18px}
+.hero-note span::before{content:"✓ ";color:var(--brand);font-weight:800}
+
+/* browser mock */
+.mock-wrap{position:relative}
+.mock{background:linear-gradient(180deg,#10241b,#0b1a13);border:1px solid rgba(43,215,154,.28);border-radius:22px;box-shadow:var(--glow);overflow:hidden;animation:floaty 6s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media(min-width:920px){.mock{transform:rotate(1.2deg)}@keyframes floaty{0%,100%{transform:rotate(1.2deg) translateY(0)}50%{transform:rotate(1.2deg) translateY(-9px)}}}
+.mock-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.03)}
+.mock-bar i{width:11px;height:11px;border-radius:50%;background:var(--line)}
+.mock-bar i:first-child{background:#f87171}.mock-bar i:nth-child(2){background:#fbbf24}.mock-bar i:nth-child(3){background:#34d399}
+.mock-url{margin-left:8px;flex:1;background:rgba(0,0,0,.3);border:1px solid var(--line);border-radius:8px;padding:4px 12px;font-size:.8rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mock-body{padding:22px}
+.mock-hero{background:linear-gradient(135deg,#0e8a63,#083f2f);color:#fff;border-radius:16px;padding:24px;position:relative;overflow:hidden}
+.mock-hero::after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:rgba(251,191,36,.22);filter:blur(46px);right:-70px;top:-90px}
+.mock-hero small{opacity:.88;font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:.72rem}
+.mock-hero strong{display:block;font-size:1.4rem;line-height:1.25;margin:6px 0 8px;position:relative;z-index:1}
+.mock-hero p{font-size:.9rem;opacity:.92;margin:0 0 16px;position:relative;z-index:1}
+.mock-pill{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:.82rem;padding:9px 18px;border-radius:999px;position:relative;z-index:1}
+.mock-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.mock-card{background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:14px;padding:14px 12px;text-align:center}
+.mock-card b{display:block;font-size:1.3rem;color:var(--brand)}
+.mock-card span{font-size:.76rem;color:var(--muted);font-weight:600}
+.mock-wa{margin-top:14px;display:flex;align-items:center;gap:10px;background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.3);border-radius:14px;padding:12px 14px;font-size:.88rem;font-weight:600}
+.mock-wa .wa-ic{width:34px;height:34px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;flex:none}
+.mock-wa .wa-ic svg{width:18px;height:18px}
+.mock-caption{text-align:center;font-size:.86rem;color:var(--muted);margin-top:16px}
+.float-chip{position:absolute;z-index:2;display:flex;align-items:center;gap:8px;background:rgba(13,29,22,.92);border:1px solid rgba(43,215,154,.4);border-radius:14px;padding:9px 14px;font-size:.82rem;font-weight:700;box-shadow:var(--shadow);backdrop-filter:blur(8px)}
+.float-chip small{display:block;color:var(--muted);font-weight:600;font-size:.72rem}
+.chip-a{top:-16px;left:-8px;animation:floaty2 5s ease-in-out infinite}
+.chip-b{bottom:52px;right:-8px;animation:floaty2 5.6s ease-in-out infinite reverse}
+@keyframes floaty2{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@media(max-width:560px){.chip-a{left:2px}.chip-b{display:none}}
+
+/* marquee layanan */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.02);overflow:hidden;padding:14px 0}
+.marquee-track{display:flex;gap:0;width:max-content;animation:scrollx 26s linear infinite}
 .marquee:hover .marquee-track{animation-play-state:paused}
-.marquee-track span{display:flex;align-items:center;gap:26px;padding-right:26px;font-weight:800;font-size:1.02rem;color:var(--muted);white-space:nowrap}
-.marquee-track b{color:var(--gold);font-size:.8rem}
-@keyframes scroll{to{transform:translateX(-50%)}}
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-@media(min-width:820px){.stats{grid-template-columns:repeat(4,1fr)}}
-.stat{background:var(--glass);border:1px solid var(--line);border-radius:var(--radius);padding:26px 18px;text-align:center;backdrop-filter:blur(12px);transition:transform .3s,border-color .3s}
-.stat:hover{transform:translateY(-6px);border-color:rgba(251,191,36,.45)}
-.stat b{display:block;font-size:2.15rem;font-weight:800;background:linear-gradient(92deg,var(--emerald2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
-.stat b .count{font-size:inherit;color:inherit}.stat>span{color:var(--muted);font-size:.9rem;font-weight:600}
-.sec-head{max-width:44em;margin-bottom:44px}
-.sec-head p{color:var(--muted);font-size:1.05rem}
-.grid{display:grid;gap:18px}
-@media(min-width:720px){.grid.c2{grid-template-columns:repeat(2,1fr)}.grid.c3{grid-template-columns:repeat(3,1fr)}}
-.card{position:relative;background:linear-gradient(165deg,var(--glass2),var(--glass) 55%);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;backdrop-filter:blur(14px);transform-style:preserve-3d;transition:border-color .3s,box-shadow .3s;overflow:hidden}
-.card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(52,211,153,.16),transparent 45%);opacity:0;transition:opacity .35s;pointer-events:none}
-.card:hover{border-color:rgba(52,211,153,.5);box-shadow:0 26px 50px rgba(0,0,0,.45)}
-.card:hover::before{opacity:1}
-.card .icon{width:56px;height:56px;border-radius:17px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(16,185,129,.28),rgba(251,191,36,.2));border:1px solid var(--line);margin-bottom:18px;transform:translateZ(34px)}
-.card .icon svg{width:27px;height:27px;color:var(--gold)}
-.card h3{margin-bottom:8px;transform:translateZ(24px)}
-.card p{color:var(--muted);font-size:.96rem;margin:0;transform:translateZ(16px)}
-.card .tag{position:absolute;top:18px;right:18px;font-size:.7rem;font-weight:800;letter-spacing:.08em;color:#2a1d00;background:linear-gradient(135deg,var(--gold2),var(--gold));padding:5px 11px;border-radius:999px;z-index:2}
-.ex-card{display:block;text-decoration:none;color:var(--ink)}
-.ex-card .thumb{height:132px;border-radius:16px;margin:-8px -4px 18px;position:relative;overflow:hidden;display:grid;place-items:center}
-.ex-card .thumb svg{width:52px;height:52px;color:rgba(255,255,255,.92);filter:drop-shadow(0 8px 16px rgba(0,0,0,.4));transition:transform .45s cubic-bezier(.34,1.56,.64,1)}
-.ex-card:hover .thumb svg{transform:scale(1.22) rotate(-5deg)}
-.thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.28) 50%,transparent 65%);transform:translateX(-130%);transition:transform .8s ease}
-.ex-card:hover .thumb::after{transform:translateX(130%)}
-.t1{background:linear-gradient(135deg,#065f46,#10b981)}.t2{background:linear-gradient(135deg,#14532d,#65a30d)}
-.t3{background:linear-gradient(135deg,#92400e,#f59e0b)}.t4{background:linear-gradient(135deg,#831843,#ec4899)}
-.t5{background:linear-gradient(135deg,#134e4a,#14b8a6)}.t6{background:linear-gradient(135deg,#312e81,#818cf8)}
-.ex-card .go{margin-top:16px;display:inline-flex;align-items:center;gap:7px;font-weight:800;color:var(--gold);font-size:.92rem}
-.ex-card .go svg{width:16px;height:16px;transition:transform .3s}
-.ex-card:hover .go svg{transform:translateX(5px)}
-.price-card.pop{border-color:rgba(251,191,36,.6);background:linear-gradient(165deg,rgba(251,191,36,.14),var(--glass) 55%)}
-.price{font-size:2.3rem;font-weight:800;margin:12px 0 2px}
-.price small{font-size:.9rem;color:var(--muted);font-weight:600}
-.price-card ul{list-style:none;margin:18px 0 24px;display:grid;gap:11px}
-.price-card li{display:flex;gap:10px;color:var(--muted);font-size:.95rem}
-.price-card li svg{width:19px;height:19px;color:var(--emerald2);flex:none;margin-top:2px}
-.price-card .btn{width:100%}
-.other-card{display:flex;flex-direction:column}
-.other-card .btn{width:100%;margin-top:auto}
-.token-list{list-style:none;margin:16px 0 22px;display:grid;gap:9px}
-.token-list li{display:flex;justify-content:space-between;gap:12px;background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:13px;padding:10px 14px;font-size:.95rem}
-.token-list b{color:var(--gold)}
-.promo-note{background:rgba(251,191,36,.12);border:1px solid rgba(251,191,36,.4);border-radius:13px;padding:11px 14px;font-size:.92rem;margin:0 0 22px;color:var(--ink)}
-.other-card p{margin-bottom:16px}
-.steps{display:grid;gap:18px}
-@media(min-width:820px){.steps{grid-template-columns:repeat(3,1fr)}}
-.step{position:relative;background:var(--glass);border:1px solid var(--line);border-radius:var(--radius);padding:30px 24px;backdrop-filter:blur(12px)}
-.step .num{font-size:3.4rem;font-weight:800;line-height:1;background:linear-gradient(180deg,rgba(251,191,36,.85),rgba(251,191,36,.08));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:12px}
-.step p{color:var(--muted);font-size:.96rem;margin:0}
-@media(min-width:820px){.step:not(:last-child)::after{content:"";position:absolute;top:52px;right:-19px;width:20px;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 5px,transparent 5px 10px);z-index:2}}
-.faq{display:grid;gap:12px;max-width:820px}
-details{background:var(--glass);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(12px);overflow:hidden;transition:border-color .3s}
-details[open]{border-color:rgba(52,211,153,.5)}
-summary{cursor:pointer;font-weight:700;padding:19px 22px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:52px}
+.marquee span{white-space:nowrap;font-weight:700;color:var(--muted);padding:0 18px}
+.marquee b{color:var(--accent);font-weight:400}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+
+/* proof strip */
+.proof{background:linear-gradient(135deg,#0c5c42,#07382a);color:#eafff4;padding:40px 0;position:relative;overflow:hidden}
+.proof::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:rgba(43,215,154,.18);filter:blur(70px);right:-140px;top:-200px}
+.proof-grid{position:relative;z-index:1;display:grid;gap:24px}
+@media(min-width:820px){.proof-grid{grid-template-columns:repeat(3,1fr)}}
+.proof h3{margin-bottom:.3em}
+.proof p{margin:0;opacity:.93;font-size:.95rem}
+.proof a{color:var(--accent);font-weight:800;text-underline-offset:3px}
+
+/* services */
+.sec-head{max-width:42em;margin-bottom:36px}
+.sec-head h2::before{content:"";display:block;width:52px;height:4px;border-radius:99px;background:linear-gradient(90deg,var(--brand),var(--accent));margin-bottom:16px}
+.svc{display:grid;gap:14px}
+@media(min-width:760px){.svc{grid-template-columns:1fr 1fr}}
+.svc-item{display:flex;gap:16px;background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0));border:1px solid var(--line);border-radius:var(--radius);padding:24px;text-align:left;font:inherit;color:inherit;cursor:pointer;width:100%;transition:border-color .18s ease,transform .18s ease,box-shadow .18s ease}
+.svc-item:hover,.svc-item.sel{border-color:rgba(43,215,154,.65);transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.svc-item.sel{background:linear-gradient(180deg,rgba(43,215,154,.13),rgba(43,215,154,.03))}
+.svc-num{font-weight:800;color:transparent;background:linear-gradient(180deg,var(--accent),#d97706);-webkit-background-clip:text;background-clip:text;font-size:1.25rem;flex:none;padding-top:1px}
+.svc-item p{margin:0;color:var(--muted);font-size:.95rem}
+.svc-item .tags{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:.76rem;font-weight:700;background:var(--brand-soft);color:#9fe8c9;padding:4px 10px;border-radius:999px}
+
+/* works */
+.works{display:grid;gap:18px}
+@media(min-width:820px){.works{grid-template-columns:1fr 1fr}}
+.work{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,0));border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:transform .18s ease,border-color .18s ease}
+.work:hover{transform:translateY(-4px);border-color:rgba(43,215,154,.55)}
+.work .kind{font-size:.78rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--accent)}
+.work p{color:var(--muted);font-size:.96rem}
+.work a{font-weight:800;text-underline-offset:3px;display:inline-block;padding:8px 0}
+
+/* pricing */
+.price-grid{display:grid;gap:20px;align-items:stretch}
+@media(min-width:920px){.price-grid{grid-template-columns:repeat(3,1fr)}.plan.hot{transform:translateY(-12px)}.plan.hot:hover{transform:translateY(-16px)}}
+.plan{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,0));border:1.5px solid var(--line);border-radius:24px;padding:30px;display:flex;flex-direction:column;transition:transform .18s ease,border-color .18s ease}
+.plan:hover{transform:translateY(-4px);border-color:rgba(43,215,154,.5)}
+.plan.hot{border-color:rgba(43,215,154,.7);background:linear-gradient(180deg,rgba(43,215,154,.16),rgba(11,107,79,.08));box-shadow:var(--glow);position:relative}
+.plan .flag{position:absolute;top:-14px;left:24px;background:linear-gradient(135deg,var(--accent),#f59e0b);color:var(--accent-ink);font-size:.78rem;font-weight:800;padding:5px 14px;border-radius:999px;box-shadow:0 8px 18px rgba(245,158,11,.35)}
+.plan .from{color:var(--muted);font-size:.88rem;font-weight:600}
+.plan .amount{font-size:2.15rem;font-weight:800;line-height:1.15;margin:2px 0 6px;background:linear-gradient(92deg,#fff,#9fe8c9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.plan .amount small{font-size:.95rem;color:var(--muted);font-weight:600}
+.plan ul{list-style:none;margin:18px 0 26px;padding:0;display:grid;gap:11px;font-size:.95rem}
+.plan li{padding-left:28px;position:relative}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:800}
+.plan .btn{margin-top:auto;width:100%}
+.price-note{margin-top:20px;font-size:.92rem;color:var(--muted);background:rgba(251,191,36,.07);border:1px solid rgba(251,191,36,.25);border-radius:14px;padding:16px 18px}
+
+/* steps */
+.steps{display:grid;gap:14px;counter-reset:step}
+@media(min-width:920px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,0));border:1px solid var(--line);border-radius:var(--radius);padding:26px;position:relative;overflow:hidden}
+.step::before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#eafff4;font-weight:800;margin-bottom:16px;box-shadow:0 10px 22px rgba(43,215,154,.3)}
+.step::after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:rgba(43,215,154,.12);filter:blur(24px)}
+.step p{margin:0;color:var(--muted);font-size:.94rem;position:relative;z-index:1}
+
+/* order form */
+.order{background:linear-gradient(180deg,#0f2119,#0b1a13);border:1px solid rgba(43,215,154,.3);border-radius:26px;box-shadow:var(--shadow);padding:30px}
+@media(min-width:920px){.order{display:grid;grid-template-columns:1fr 1fr;gap:38px}}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:700;margin-bottom:8px;font-size:.95rem}
+.field input,.field select,.field textarea{width:100%;min-height:52px;padding:12px 14px;border:1.5px solid var(--line);border-radius:13px;background:rgba(0,0,0,.28);color:var(--ink);font:inherit;font-size:1rem;transition:border-color .15s ease}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(43,215,154,.2)}
+.field textarea{min-height:84px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);background:rgba(255,255,255,.03);color:var(--ink);font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;transition:all .15s ease}
+.chip:hover{border-color:var(--brand)}
+.chip[aria-pressed="true"]{background:linear-gradient(135deg,var(--brand),#0ea371);border-color:transparent;color:var(--brand-ink);font-weight:800}
+.preview{background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column}
+.preview h3{margin-bottom:.6em}
+.preview pre{white-space:pre-wrap;word-break:break-word;font-family:inherit;font-size:.95rem;line-height:1.65;background:#0a1f16;border:1px solid rgba(34,197,94,.3);border-radius:14px;padding:16px;margin:0 0 16px;flex:1}
+.copy-row{display:flex;gap:10px;flex-wrap:wrap}
+.copy-row .btn{flex:1;padding:13px 10px;white-space:nowrap;font-size:.95rem}
+.copied{font-size:.9rem;font-weight:700;color:var(--brand);min-height:1.4em;margin:10px 0 0}
+
+/* faq */
+.faq{max-width:780px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;padding:19px 36px 19px 0;position:relative;list-style:none;min-height:52px;display:flex;align-items:center}
 summary::-webkit-details-marker{display:none}
-summary .plus{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform .35s,background .35s}
-summary .plus svg{width:15px;height:15px}
-details[open] summary .plus{transform:rotate(45deg);background:rgba(251,191,36,.18)}
-details .ans{padding:0 22px 20px;color:var(--muted);font-size:.97rem}
-.form-card{background:linear-gradient(165deg,var(--glass2),var(--glass));border:1px solid var(--line);border-radius:28px;padding:32px 24px;backdrop-filter:blur(16px);box-shadow:var(--shadow)}
-@media(min-width:820px){.form-card{padding:42px}}
-.form-grid{display:grid;gap:16px}
-@media(min-width:720px){.form-grid{grid-template-columns:1fr 1fr}.form-grid .full{grid-column:1/-1}}
-label{display:block;font-weight:700;font-size:.92rem;margin-bottom:8px}
-select,textarea,input[type=text]{width:100%;min-height:52px;padding:13px 16px;border-radius:15px;border:1px solid var(--line);background:rgba(0,0,0,.32);color:var(--ink);font:inherit;font-size:1rem;transition:border-color .25s,box-shadow .25s}
-select:focus,textarea:focus,input[type=text]:focus{outline:none;border-color:var(--emerald2);box-shadow:0 0 0 4px rgba(52,211,153,.18)}
-textarea{min-height:104px;resize:vertical}
-.cta-final{text-align:center;background:linear-gradient(150deg,rgba(6,95,70,.55),rgba(4,18,13,.4) 60%,rgba(146,64,14,.35));border:1px solid var(--line);border-radius:32px;padding:56px 24px;backdrop-filter:blur(16px);position:relative;overflow:hidden}
-.cta-final::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(251,191,36,.3),transparent 65%);top:-200px;left:50%;transform:translateX(-50%)}
-.cta-final>*{position:relative;z-index:1}
-footer{border-top:1px solid var(--line);padding:38px 0 110px;color:var(--muted);font-size:.92rem;position:relative;z-index:2}
-footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
-.wa-float{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:70;display:flex;align-items:center;gap:10px;background:linear-gradient(135deg,#16a34a,#4ade80);color:#04150a;font-weight:800;text-decoration:none;padding:15px 20px;border-radius:999px;box-shadow:0 18px 40px rgba(34,197,94,.5);animation:floaty 4s ease-in-out infinite}
-.wa-float svg{width:25px;height:25px}
-.wa-float::after{content:"";position:absolute;inset:-5px;border-radius:999px;border:2px solid rgba(74,222,128,.65);animation:ring 2s ease-out infinite}
-@keyframes ring{from{transform:scale(.96);opacity:1}to{transform:scale(1.14);opacity:0}}
-@media(max-width:480px){.wa-float span{display:none}.wa-float{padding:16px}}
-.reveal{opacity:0;transform:translateY(38px);transition:opacity .8s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}
-.reveal.from-left{transform:translateX(-44px)}.reveal.from-right{transform:translateX(44px)}
-.reveal.zoom{transform:scale(.92)}
-.reveal.in{opacity:1;transform:none}
-.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.reveal,.word{opacity:1;transform:none}#cursor-glow{display:none}}
+summary::after{content:"+";position:absolute;right:4px;font-size:1.4rem;color:var(--brand);font-weight:800;transition:transform .2s ease}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);padding:0 0 18px;margin:0}
+
+.final{background:linear-gradient(135deg,#0e8a63,#06382a 70%);color:#eafff4;border:1px solid rgba(43,215,154,.45);border-radius:28px;padding:52px 28px;text-align:center;position:relative;overflow:hidden;box-shadow:var(--glow)}
+.final::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:40px 40px;mask-image:radial-gradient(520px 320px at 50% 50%,#000,transparent 78%)}
+.final h2,.final p,.final .btn{position:relative;z-index:1}
+.final p{opacity:.94;max-width:36em;margin:0 auto 26px}
+footer{padding:36px 0 116px;color:var(--muted);font-size:.92rem;border-top:1px solid var(--line)}
+@media(min-width:760px){footer{padding-bottom:42px}}
+.foot-in{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+
+/* sticky mobile CTA */
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 16px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:rgba(6,15,11,.88);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.sticky-cta .btn{width:100%}
+@media(min-width:760px){.sticky-cta{display:none}}
 </style>
 </head>
 <body>
-<div class="aurora" aria-hidden="true"><div class="blob a"></div><div class="blob b"></div><div class="blob c"></div><div class="grid-overlay"></div></div>
-<div id="cursor-glow" aria-hidden="true"></div>
+
 <header class="topbar">
   <div class="wrap topbar-in">
-    <a class="brandmark" href="#atas"><span class="dot">M</span><span>MuzainiWeb<small>MUZAINI AL KAHFI</small></span></a>
+    <a class="brandmark" href="#atas"><span class="dot">M</span> Muzaini&nbsp;Web</a>
     <nav class="topnav" aria-label="Menu utama">
-      <a href="#layanan">Layanan</a><a href="#karya">Karya</a><a href="#contoh">Contoh</a>
-      <a href="#harga">Harga</a><a href="#lainnya">Layanan Lainnya</a><a href="#cara">Cara Pesan</a><a href="#faq">Tanya Jawab</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#karya">Karya</a>
+      <a href="#harga">Harga</a>
+      <a href="#cara">Cara Pesan</a>
+      <a href="#faq">Tanya Jawab</a>
     </nav>
-    <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
+    <a class="btn btn-wa" href="https://wa.me/6281977516556?text=Assalamu%27alaikum%20Mas%20Muzaini%2C%20saya%20mau%20konsultasi%20pembuatan%20website.%20Mohon%20info%20harga%20dan%20pengerjaannya." target="_blank" rel="noopener">Konsultasi Gratis</a>
   </div>
-  <nav class="mobilemenu" id="mobilemenu" aria-label="Menu HP">
-    <a href="#layanan">Layanan</a><a href="#karya">Karya</a><a href="#contoh">Contoh</a>
-    <a href="#harga">Harga</a><a href="#lainnya">Layanan Lainnya</a><a href="#cara">Cara Pesan</a><a href="#faq">Tanya Jawab</a>
-  </nav>
 </header>
+
 <main id="atas">
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="eyebrow"><i></i> Jasa Buat Website Terima Jadi</span>
-      <h1 id="hero-title">Website yang bikin pengunjung langsung chat WhatsApp Anda</h1>
-      <p class="lead">Untuk <b>sekolah, pesantren, UMKM, desa</b>, sampai undangan digital. Anda cukup kirim data dan foto, <b>saya yang buatkan sampai online</b>. Cepat dibuka di HP, harga jelas di depan.</p>
-      <div class="hero-cta">
-        <a class="btn btn-wa magnetic" href="https://wa.me/6281977516556?text=Assalamu%27alaikum%20Mas%20Muzaini%2C%20saya%20mau%20konsultasi%20pembuatan%20website.%20Mohon%20info%20harga%20dan%20pengerjaannya." target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2m0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23 0 4.55-3.69 8.24-8.23 8.24m4.52-6.16c-.25-.13-1.47-.72-1.7-.81-.22-.08-.38-.12-.55.13-.16.25-.63.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.55-1.35-.76-1.84-.2-.48-.4-.42-.55-.43h-.47c-.16 0-.43.06-.65.31-.22.25-.86.84-.86 2.05 0 1.21.88 2.37 1 2.53.13.17 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.18 1.12.16 1.54.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28"/></svg>
-          Konsultasi Gratis
-        </a>
-        <a class="btn btn-glass magnetic" href="#contoh">Lihat Contoh Web</a>
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i></i> Menerima pesanan — sekolah, UMKM, pesantren, desa</span>
+        <h1>Website yang bikin orang <span class="hl">langsung chat WhatsApp</span>, bukan cuma dilihat.</h1>
+        <p class="lead">Saya buatkan website cepat dibuka di HP — untuk pendaftaran siswa baru, katalog jualan, profil pesantren, sampai undangan digital. Info penting, harga, dan tombol hubungi tampil dalam hitungan detik, dan isinya bisa Bapak/Ibu edit sendiri dari HP.</p>
+        <div class="hero-cta">
+          <a class="btn btn-wa" href="https://wa.me/6281977516556?text=Assalamu%27alaikum%20Mas%20Muzaini%2C%20saya%20mau%20konsultasi%20pembuatan%20website.%20Mohon%20info%20harga%20dan%20pengerjaannya." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 2C6.56 2 2.1 6.45 2.1 11.93c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.48 0 9.93-4.45 9.93-9.93C21.97 6.45 17.52 2 12.04 2"/></svg>
+            Tanya Dulu, Gratis
+          </a>
+          <a class="btn btn-ghost" href="#harga">Lihat Paket &amp; Harga</a>
+        </div>
+        <div class="hero-note">
+          <span>Tanpa ribet, cukup chat</span>
+          <span>Bisa edit sendiri dari HP</span>
+          <span>Bayar bertahap, DP dulu</span>
+        </div>
       </div>
-      <p class="hero-note">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-        Mulai Rp25rb &middot; terima jadi &middot; tanpa ribet teknis
-      </p>
-    </div>
-    <div class="mock reveal from-right">
-      <div class="chip-float c1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg><span>Cepat di HP<small>ringan, sinyal desa aman</small></span></div>
-      <div class="mock-card tilt">
-        <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">smpmunamustofa.netlify.app</span></div>
-        <div class="mock-body">
-          <h3>Website Sekolah <span class="grad">Muna Mustofa</span></h3>
-          <p>Profil sekolah, guru, pengumuman, dan pendaftaran — semua bisa diedit sendiri dari HP.</p>
-          <span class="mock-pill">Chat WhatsApp Admin</span>
-          <div class="mock-rows">
-            <div><b>15</b><span>bagian admin</span></div>
-            <div><b>44</b><span>siswa SMP</span></div>
-            <div><b>24/7</b><span>online terus</span></div>
+
+      <div class="mock-wrap">
+        <div class="float-chip chip-a" aria-hidden="true"><span style="color:var(--brand);font-weight:800">✓</span><span>Admin edit sendiri<small>dari HP, tanpa ribet</small></span></div>
+        <div class="float-chip chip-b" aria-hidden="true"><span style="color:var(--accent);font-weight:800">↯</span><span>Cepat dibuka<small>ringan di HP kentang sekalipun</small></span></div>
+        <div class="mock" aria-hidden="true">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">smpmunamustofa.netlify.app</span></div>
+          <div class="mock-body">
+            <div class="mock-hero">
+              <small>SPMB (PPDB) Tahun Ajaran Baru</small>
+              <strong>Pendaftaran Siswa Baru Sudah Dibuka</strong>
+              <p>Syarat, jadwal, dan formulir pendaftaran — semua dari HP, tanpa antre ke sekolah.</p>
+              <span class="mock-pill">Daftar Sekarang</span>
+            </div>
+            <div class="mock-row">
+              <div class="mock-card"><b data-count="44">44</b><span>Siswa SMP</span></div>
+              <div class="mock-card"><b data-count="12">12</b><span>Siswa SMK</span></div>
+              <div class="mock-card"><b data-count="15">15</b><span>Bagian bisa diedit</span></div>
+            </div>
+            <div class="mock-wa">
+              <span class="wa-ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 2C6.56 2 2.1 6.45 2.1 11.93c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.48 0 9.93-4.45 9.93-9.93C21.97 6.45 17.52 2 12.04 2"/></svg></span>
+              <span>“Assalamu’alaikum, saya mau tanya pendaftaran…”<br><small class="muted">Tombol WA langsung nyambung ke admin</small></span>
+            </div>
           </div>
         </div>
+        <p class="mock-caption">Contoh tampilan web sekolah yang sudah jadi dan dipakai. <a href="#karya">Lihat karya aslinya ↓</a></p>
       </div>
-      <div class="chip-float c2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><span>Karya nyata<small>sudah dipakai sekolah</small></span></div>
     </div>
   </div>
-</section>
-<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee-track"></div></div>
-<section style="padding:56px 0 8px">
-  <div class="wrap stats">
-    <div class="stat reveal"><b>Rp<span class="count" data-target="25">0</span>rb</b><span>harga mulai, terima jadi</span></div>
-    <div class="stat reveal d1"><b><span class="count" data-target="6">0</span></b><span>jenis web siap contoh</span></div>
-    <div class="stat reveal d2"><b><span class="count" data-target="2">0</span></b><span>karya nyata sudah online</span></div>
-    <div class="stat reveal d3"><b>&lt;<span class="count" data-target="10">0</span> dtk</b><span>info &amp; harga ketemu</span></div>
-  </div>
-</section>
-<section id="layanan">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow"><i></i> Layanan</span>
-      <h2>Semua jenis web yang <span class="grad">paling dicari</span> di Indonesia</h2>
-      <p>Pengunjung datang dari WhatsApp, Google, dan Instagram lewat HP. Web Anda saya buat cepat, jelas, dan tombol chat-nya selalu kelihatan.</p>
-    </div>
-    <div class="grid c3">
-      <article class="card tilt reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/><path d="M22 9v5"/></svg></div><h3>Web Sekolah &amp; SPMB</h3><p>Profil, guru, prestasi, pengumuman, dan pendaftaran siswa baru online. Orang tua tinggal klik WhatsApp admin.</p></article>
-      <article class="card tilt reveal d1"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/><path d="M12 3v3"/></svg></div><h3>Web Pesantren</h3><p>Profil pengasuh, program tahfidz dan kitab, jadwal santri, info PSB dan biaya, pengumuman untuk wali.</p></article>
-      <article class="card tilt reveal d2"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16l-1.5 12.5a2 2 0 0 1-2 1.5h-9a2 2 0 0 1-2-1.5L4 7z"/><path d="M8 10V6a4 4 0 0 1 8 0v4"/></svg></div><h3>Katalog Toko / UMKM</h3><p>Foto, harga, dan tombol pesan WhatsApp per produk. Satu link untuk bio Instagram, TikTok, dan status WA.</p></article>
-      <article class="card tilt reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M7 15h5"/></svg></div><h3>Landing Page Promosi</h3><p>Satu halaman fokus jualan: manfaat, harga, testimoni, dan tombol pesan. Cocok untuk iklan dan jasa lokal.</p></article>
-      <article class="card tilt reveal d1"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3.4 1-4.5 2.5C10.9 4 9.3 3 7.5 3A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7 7-7z"/></svg></div><h3>Undangan Digital</h3><p>Nama tamu personal, musik, peta lokasi, RSVP, dan amplop digital. Dibuatkan sampai jadi, tinggal sebar link.</p></article>
-      <article class="card tilt reveal d2"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-6 7 6v11"/><path d="M10 21v-5h4v5"/></svg></div><h3>Web Desa &amp; Profil Usaha</h3><p>Layanan surat, transparansi, berita, dan lapak warga. Profil usaha rapi supaya calon pelanggan percaya.</p></article>
-    </div>
-  </div>
-</section>
 
-<section id="karya" style="padding-top:20px">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow"><i></i> Bukti Karya</span>
-      <h2>Bukan janji, <span class="grad">sudah online</span> dan dipakai</h2>
-      <p>Dua karya nyata yang bisa Anda buka dan klik sendiri sekarang juga.</p>
-    </div>
-    <div class="grid c2">
-      <a class="card tilt reveal" href="https://smpmunamustofa.netlify.app/" target="_blank" rel="noopener" style="text-decoration:none;color:var(--ink)">
-        <span class="tag">LIVE</span>
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
-        <h3>Website SMP Muna Mustofa</h3>
-        <p>Web sekolah lengkap dengan halaman admin 15 bagian, guru bisa update profil sendiri dari HP. Buka: smpmunamustofa.netlify.app</p>
-      </a>
-      <a class="card tilt reveal d1" href="https://aplikasi-guru-ai-3ke1.vercel.app/" target="_blank" rel="noopener" style="text-decoration:none;color:var(--ink)">
-        <span class="tag">LIVE</span>
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 12h8M8 8h5M8 16h6"/></svg></div>
-        <h3>Aplikasi Guru AI</h3>
-        <p>Sistem nilai dan rapor sekolah yang dipakai guru setiap hari. Bukti saya bisa buat sistem, bukan cuma tampilan.</p>
-      </a>
-    </div>
-  </div>
-</section>
+  <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Website Sekolah</span><b>✦</b><span>Pondok Pesantren</span><b>✦</b><span>Katalog UMKM</span><b>✦</b><span>Landing Page</span><b>✦</b><span>Website Desa</span><b>✦</b><span>Undangan Digital</span><b>✦</b><span>SPMB / PPDB Online</span><b>✦</b><span>Order via WhatsApp</span><b>✦</b><span>Website Sekolah</span><b>✦</b><span>Pondok Pesantren</span><b>✦</b><span>Katalog UMKM</span><b>✦</b><span>Landing Page</span><b>✦</b><span>Website Desa</span><b>✦</b><span>Undangan Digital</span><b>✦</b><span>SPMB / PPDB Online</span><b>✦</b><span>Order via WhatsApp</span><b>✦</b></div></div>
 
-<section id="contoh" style="padding-top:20px">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow"><i></i> Contoh Web</span>
-      <h2>Klik dan rasakan <span class="grad">contohnya langsung</span></h2>
-      <p>Enam contoh siap buka. Data di dalamnya contoh, nanti diganti data Anda. Arahkan kursor atau ketuk kartunya.</p>
-    </div>
-    <div class="grid c3">
-      <a class="card ex-card tilt reveal" href="contoh/sekolah.html"><div class="thumb t1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg></div><h3>Web Sekolah</h3><p>Profil, guru, prestasi, dan SPMB/PPDB online.</p><span class="go">Buka contoh <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="card ex-card tilt reveal d1" href="contoh/pesantren.html"><div class="thumb t2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/></svg></div><h3>Web Pesantren</h3><p>Program tahfidz, jadwal santri, dan PSB.</p><span class="go">Buka contoh <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="card ex-card tilt reveal d2" href="contoh/umkm.html"><div class="thumb t3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16l-1.5 12.5a2 2 0 0 1-2 1.5h-9a2 2 0 0 1-2-1.5L4 7z"/><path d="M8 10V6a4 4 0 0 1 8 0v4"/></svg></div><h3>Katalog UMKM</h3><p>Produk, keranjang, dan checkout WhatsApp.</p><span class="go">Buka contoh <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="card ex-card tilt reveal" href="contoh/undangan.html"><div class="thumb t4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3.4 1-4.5 2.5C10.9 4 9.3 3 7.5 3A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7 7-7z"/></svg></div><h3>Undangan Digital</h3><p>Nama tamu, musik, RSVP, amplop digital.</p><span class="go">Buka contoh <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="card ex-card tilt reveal d1" href="contoh/desa.html"><div class="thumb t5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-6 7 6v11"/><path d="M10 21v-5h4v5"/></svg></div><h3>Web Desa</h3><p>Layanan surat, transparansi, lapak BUMDes.</p><span class="go">Buka contoh <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="card ex-card tilt reveal d2" href="contoh/portofolio.html"><div class="thumb t6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></div><h3>Portofolio Personal</h3><p>Karya, layanan, dan harga tampil percaya diri.</p><span class="go">Buka contoh <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+  <!-- PROOF -->
+  <div class="proof">
+    <div class="wrap proof-grid">
+      <div>
+        <h3>Web sekolah yang sudah online</h3>
+        <p>Website SMP Muna Mustofa lengkap dengan halaman admin 15 bagian — pengumuman, guru, sampai info pendaftaran bisa diubah sendiri dari HP. <a href="https://smpmunamustofa.netlify.app/" target="_blank" rel="noopener">Buka websitenya</a></p>
+      </div>
+      <div>
+        <h3>Aplikasi guru, bukan sekadar web</h3>
+        <p>Aplikasi Guru AI untuk nilai dan rapor SMP/SMK/MTs Muna Mustofa — dipakai guru-guru untuk input nilai dan cetak rapor. <a href="https://aplikasi-guru-ai-3ke1.vercel.app/" target="_blank" rel="noopener">Lihat aplikasinya</a></p>
+      </div>
+      <div>
+        <h3>Dibuat oleh orang sekolah</h3>
+        <p>Saya kepala MTs sekaligus yang membangun sistem di sekolah kami sendiri. Jadi saya paham kebutuhan TU, guru, wali santri, dan orang tua — bukan cuma soal tampilan.</p>
+      </div>
     </div>
   </div>
-</section>
-<section id="harga" style="padding-top:20px">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow"><i></i> Harga</span>
-      <h2>Harga jelas, <span class="grad">terima jadi</span></h2>
-      <p>Semua paket terima jadi: Anda kirim data dan foto, saya buatkan sampai online. Tidak perlu bisa teknis.</p>
-    </div>
-    <div class="grid c3">
-      <article class="card price-card tilt reveal">
-        <h3>Undangan Digital</h3>
-        <div class="price">Rp25rb<small> mulai</small></div>
-        <p class="muted" style="font-size:.94rem">Untuk nikah, khitanan, aqiqah, ulang tahun.</p>
-        <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Nama tamu personal di sampul</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Musik, peta, hitung mundur</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>RSVP dan amplop digital</li>
-        </ul>
-        <a class="btn btn-glass magnetic" href="https://wa.me/6281977516556?text=Assalamu%27alaikum%20Mas%20Muzaini%2C%20saya%20mau%20pesan%20Undangan%20Digital%20mulai%20Rp25rb." target="_blank" rel="noopener">Pesan via WhatsApp</a>
-      </article>
-      <article class="card price-card pop tilt reveal d1">
-        <span class="tag">PALING DICARI</span>
-        <h3>Landing Page Promosi</h3>
-        <div class="price">Rp99rb<small> mulai</small></div>
-        <p class="muted" style="font-size:.94rem">Untuk jualan, jasa, dan promosi usaha.</p>
-        <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Desain premium banyak efek</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Tombol WhatsApp di mana-mana</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Cepat dibuka di HP kentang</li>
-        </ul>
-        <a class="btn btn-gold magnetic" href="https://wa.me/6281977516556?text=Assalamu%27alaikum%20Mas%20Muzaini%2C%20saya%20mau%20pesan%20Landing%20Page%20Promosi%20mulai%20Rp99rb." target="_blank" rel="noopener">Pesan via WhatsApp</a>
-      </article>
-      <article class="card price-card tilt reveal d2">
-        <h3>Sekolah / Pesantren / Profil Usaha</h3>
-        <div class="price">Rp200rb<small> mulai</small></div>
-        <p class="muted" style="font-size:.94rem">Web lengkap yang menaikkan kepercayaan.</p>
-        <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Profil, program, galeri, kontak</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Info pendaftaran / layanan</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Bisa diedit sendiri dari HP</li>
-        </ul>
-        <a class="btn btn-glass magnetic" href="https://wa.me/6281977516556?text=Assalamu%27alaikum%20Mas%20Muzaini%2C%20saya%20mau%20pesan%20Web%20Sekolah%2FPesantren%2FProfil%20Usaha%20mulai%20Rp200rb." target="_blank" rel="noopener">Pesan via WhatsApp</a>
-      </article>
-    </div>
-    <p class="muted reveal" style="margin-top:22px;text-align:center">Katalog toko dan sistem khusus: harga menyesuaikan kebutuhan, <a href="https://wa.me/6281977516556?text=Assalamu%27alaikum%20Mas%20Muzaini%2C%20saya%20mau%20tanya%20harga%20katalog%20toko%20%2F%20sistem%20khusus." target="_blank" rel="noopener">tanya langsung via WhatsApp</a>.</p>
-  </div>
-</section>
 
-<section id="lainnya" style="padding-top:20px">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow"><i></i> Layanan Lainnya</span>
-      <h2>Bukan cuma web, <span class="grad">sekalian lengkap</span></h2>
-      <p>Butuh konten promosi? Bisa dipesan lewat WhatsApp yang sama.</p>
+  <!-- LAYANAN -->
+  <section id="layanan">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Mau dibuatkan web apa?</h2>
+        <p class="muted">Ketuk jenis web yang Bapak/Ibu butuhkan — nanti langsung terisi di formulir pesan di bawah. Belum yakin? Konsultasi dulu saja, gratis dan tidak wajib jadi pesan.</p>
+      </div>
+      <div class="svc" id="svcList"></div>
     </div>
-    <div class="grid c3">
-      <article class="card other-card tilt reveal">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9.5 5 2.5-5 2.5z"/></svg></div>
-        <h3>Konten Animasi</h3>
-        <p>Video animasi penjelasan dan promosi untuk Facebook, Instagram, dan YouTube. Cocok untuk menjelaskan produk, jasa, dan materi dengan cara yang enak ditonton sampai habis.</p>
-        <a class="btn btn-glass magnetic" href="https://wa.me/6281977516556?text=Assalamu%27alaikum%20Mas%20Muzaini%2C%20saya%20mau%20tanya%20jasa%20Konten%20Animasi%20video%20penjelasan%2Fpromosi." target="_blank" rel="noopener">Tanya via WhatsApp</a>
-      </article>
-    </div>
-  </div>
-</section>
+  </section>
 
-<section id="cara" style="padding-top:20px">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow"><i></i> Cara Pesan</span>
-      <h2>Tiga langkah, <span class="grad">tanpa ribet</span></h2>
-    </div>
-    <div class="steps">
-      <div class="step reveal from-left"><div class="num">01</div><h3>Chat WhatsApp</h3><p>Ceritakan kebutuhan Anda. Konsultasi gratis, saya bantu pilihkan jenis web dan harga yang pas.</p></div>
-      <div class="step reveal d1"><div class="num">02</div><h3>Kirim data &amp; foto</h3><p>Kirim nama usaha/sekolah, foto, dan info penting lewat WhatsApp. Sisanya saya yang susun dan desainkan.</p></div>
-      <div class="step reveal from-right d2"><div class="num">03</div><h3>Web online, siap sebar</h3><p>Anda cek hasilnya, revisi sampai pas, lalu web online dengan link siap dibagikan ke mana-mana.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="faq" style="padding-top:20px">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow"><i></i> Tanya Jawab</span>
-      <h2>Sering <span class="grad">ditanyakan</span></h2>
-    </div>
-    <div class="faq">
-      <details class="reveal"><summary>Saya gaptek, bisa pesan?<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="ans">Bisa banget. Semua paket terima jadi: Anda cukup kirim data dan foto lewat WhatsApp, saya yang buatkan sampai online. Nanti saya ajari cara editnya dari HP dengan bahasa sederhana.</p></details>
-      <details class="reveal d1"><summary>Berapa lama pengerjaannya?<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="ans">Undangan dan landing page biasanya cepat, web sekolah/pesantren menyesuaikan kelengkapan data. Makin cepat data dan foto Anda kirim, makin cepat webnya jadi. Estimasi pasti saya sampaikan saat konsultasi.</p></details>
-      <details class="reveal d2"><summary>Apakah bisa edit sendiri setelah jadi?<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="ans">Bisa. Web sekolah yang saya buat punya halaman admin, guru dan admin bisa update profil, pengumuman, dan foto sendiri dari HP tanpa ganggu saya.</p></details>
-      <details class="reveal d3"><summary>Bayarnya bagaimana?<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="ans">Transfer atau e-wallet, dibicarakan saat konsultasi WhatsApp. Harga di halaman ini harga mulai terima jadi, kebutuhan khusus dihitung transparan di depan.</p></details>
-      <details class="reveal d4"><summary>Webnya bisa dibuka di HP lama?<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="ans">Bisa. Saya buat ringan dan cepat di HP kentang dan sinyal desa, karena pengunjung Indonesia mayoritas datang dari HP.</p></details>
-    </div>
-  </div>
-</section>
-
-<section id="pesan" style="padding-top:20px">
-  <div class="wrap">
-    <div class="form-card reveal zoom">
-      <span class="eyebrow"><i></i> Formulir Pesan</span>
-      <h2>Isi singkat, <span class="grad">langsung terkirim</span> ke WhatsApp saya</h2>
-      <p class="muted" style="margin-bottom:28px">Pilih jenis web dan paketnya, tombol di bawah menyusun pesannya otomatis. Tinggal tekan kirim di WhatsApp.</p>
-      <form id="order-form" class="form-grid">
-        <div>
-          <label for="f-nama">Nama Anda</label>
-          <input type="text" id="f-nama" placeholder="Contoh: Bu Sari" autocomplete="name">
+  <!-- KARYA -->
+  <section id="karya" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Karya yang sudah dipakai, bukan contoh gambar</h2>
+        <p class="muted">Dua sistem ini saya bangun dan rawat sendiri untuk sekolah kami di Gisting, Kabupaten Tanggamus, Lampung. Silakan dibuka dan dicek langsung.</p>
+      </div>
+      <div class="works">
+        <article class="work">
+          <span class="kind">Website Sekolah + Admin</span>
+          <h3>SMP Muna Mustofa</h3>
+          <p>Profil sekolah, guru &amp; staf, pengumuman, info pendaftaran, kontak WA admin, dan jam layanan TU. Semua isi bisa diedit pengurus sendiri lewat halaman admin — tanpa perlu hubungi pembuat web setiap ada perubahan.</p>
+          <a href="https://smpmunamustofa.netlify.app/" target="_blank" rel="noopener">smpmunamustofa.netlify.app ↗</a>
+        </article>
+        <article class="work">
+          <span class="kind">Aplikasi / Sistem Internal</span>
+          <h3>Aplikasi Guru AI</h3>
+          <p>Sistem nilai dan rapor untuk SMP, SMK, dan MTs Muna Mustofa: guru input nilai, rapor tercetak rapi siap dibagikan ke orang tua. Bukti kalau kebutuhan Bapak/Ibu lebih dari sekadar website profil, bisa sekalian dibuatkan sistemnya.</p>
+          <a href="https://aplikasi-guru-ai-3ke1.vercel.app/" target="_blank" rel="noopener">aplikasi-guru-ai-3ke1.vercel.app ↗</a>
+        </article>
+      </div>
+      <div style="margin-top:26px">
+        <h3 style="margin-bottom:12px">Contoh tampilan — silakan dibuka</h3>
+        <div style="display:flex;flex-wrap:wrap;gap:10px">
+          <a href="contoh/sekolah.html" style="padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none">Web Sekolah ↗</a>
+          <a href="contoh/pesantren.html" style="padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none">Web Pesantren ↗</a>
+          <a href="contoh/umkm.html" style="padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none">Katalog UMKM ↗</a>
+          <a href="contoh/undangan.html" style="padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none">Undangan Digital ↗</a>
+          <a href="contoh/desa.html" style="padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none">Web Desa ↗</a>
+          <a href="contoh/portofolio.html" style="padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none">Portofolio ↗</a>
         </div>
-        <div>
-          <label for="f-jenis">Jenis website</label>
-          <select id="f-jenis">
-            <option>Undangan Digital</option>
-            <option selected>Landing Page Promosi</option>
-            <option>Web Sekolah</option>
-            <option>Web Pesantren</option>
-            <option>Profil Usaha</option>
-            <option>Katalog Toko / UMKM</option>
-            <option>Web Desa</option>
-            <option>Portofolio Personal</option>
-            <option>Sistem Khusus</option>
-          </select>
-        </div>
-        <div>
-          <label for="f-paket">Paket harga</label>
-          <select id="f-paket">
-            <option>Undangan Digital mulai Rp25rb</option>
-            <option selected>Landing Page mulai Rp99rb</option>
-            <option>Sekolah/Pesantren/Profil mulai Rp200rb</option>
-            <option>Katalog/Sistem — tanya harga</option>
-          </select>
-        </div>
-        <div>
-          <label for="f-usaha">Nama usaha / sekolah</label>
-          <input type="text" id="f-usaha" placeholder="Contoh: SMP Muna Mustofa">
-        </div>
-        <div class="full">
-          <label for="f-catatan">Catatan kebutuhan</label>
-          <textarea id="f-catatan" placeholder="Ceritakan singkat: mau menampilkan apa saja di websitenya?"></textarea>
-        </div>
-        <div class="full">
-          <button type="submit" class="btn btn-wa magnetic" style="width:100%">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2m0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23 0 4.55-3.69 8.24-8.23 8.24m4.52-6.16c-.25-.13-1.47-.72-1.7-.81-.22-.08-.38-.12-.55.13-.16.25-.63.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.55-1.35-.76-1.84-.2-.48-.4-.42-.55-.43h-.47c-.16 0-.43.06-.65.31-.22.25-.86.84-.86 2.05 0 1.21.88 2.37 1 2.53.13.17 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.18 1.12.16 1.54.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28"/></svg>
-            Kirim via WhatsApp
-          </button>
-          <p class="muted" style="text-align:center;margin:14px 0 0;font-size:.9rem">Atau chat langsung: <a href="https://wa.me/6281977516556?text=Assalamu%27alaikum%20Mas%20Muzaini%2C%20saya%20mau%20konsultasi%20pembuatan%20website." target="_blank" rel="noopener">0819-7751-6556</a></p>
-        </div>
-      </form>
+        <p class="muted" style="font-size:.9rem;margin-top:10px">Semua contoh memakai data contoh; data asli Bapak/Ibu yang akan dipasang.</p>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section style="padding-top:8px">
-  <div class="wrap">
-    <div class="cta-final reveal zoom">
-      <h2>Siap punya website yang <span class="grad">bikin orang chat</span>?</h2>
-      <p class="muted" style="max-width:36em;margin:0 auto 28px">Konsultasi gratis, tanpa kewajiban. Ceritakan kebutuhan Anda, saya bantu pilihkan yang paling pas dan paling hemat.</p>
-      <a class="btn btn-wa magnetic" href="https://wa.me/6281977516556?text=Assalamu%27alaikum%20Mas%20Muzaini%2C%20saya%20mau%20konsultasi%20pembuatan%20website.%20Mohon%20info%20harga%20dan%20pengerjaannya." target="_blank" rel="noopener">Chat WhatsApp Sekarang</a>
+  <!-- HARGA -->
+  <section id="harga" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Paket &amp; perkiraan harga</h2>
+        <p class="muted">Harga ditulis di depan supaya jelas dari awal. Angka di bawah harga mulai — total pastinya saya hitungkan setelah tahu kebutuhan Bapak/Ibu, sebelum ada pembayaran apa pun.</p>
+      </div>
+      <div class="price-grid">
+        <article class="plan">
+          <h3>Undangan Digital</h3>
+          <span class="from">mulai dari</span>
+          <div class="amount">Rp25rb</div>
+          <p class="muted" style="font-size:.92rem">Undangan pernikahan, aqiqah, khitanan, dan acara lain — dibuatkan sampai jadi, tinggal kirim data dan foto.</p>
+          <ul>
+            <li>Nama tamu personal, tampil otomatis</li>
+            <li>Hitung mundur &amp; peta lokasi acara</li>
+            <li>RSVP konfirmasi kehadiran</li>
+            <li>Amplop digital (QRIS / transfer)</li>
+            <li>Siap dibagikan ke WhatsApp</li>
+          </ul>
+          <button class="btn btn-ghost plan-btn" data-plan="Undangan Digital (mulai Rp25rb)">Pilih Paket Ini</button>
+        </article>
+
+        <article class="plan hot">
+          <span class="flag">Terima jadi, tinggal pakai</span>
+          <h3>Landing Page Promosi</h3>
+          <span class="from">mulai dari</span>
+          <div class="amount">Rp99rb</div>
+          <p class="muted" style="font-size:.92rem">Satu halaman fokus satu penawaran untuk promosi produk atau jasa — terima jadi, Bapak/Ibu tinggal kirim data.</p>
+          <ul>
+            <li>Desain rapi, cepat dibuka di HP</li>
+            <li>Tombol WhatsApp pesan otomatis</li>
+            <li>Foto, harga, dan lokasi (peta)</li>
+            <li>Cocok untuk bio IG, TikTok, dan iklan</li>
+            <li>Dibuatkan sampai online</li>
+          </ul>
+          <button class="btn btn-brand plan-btn" data-plan="Landing Page Promosi (mulai Rp99rb)">Pilih Paket Ini</button>
+        </article>
+
+        <article class="plan">
+          <h3>Web Sekolah / Pesantren / Profil Usaha</h3>
+          <span class="from">mulai dari</span>
+          <div class="amount">Rp200rb</div>
+          <p class="muted" style="font-size:.92rem">Website lengkap siap pakai, beberapa halaman, dan bisa diedit sendiri oleh pengurus/admin.</p>
+          <ul>
+            <li>Beranda, profil, program/layanan, galeri</li>
+            <li>Berita &amp; pengumuman bertanggal</li>
+            <li>Halaman SPMB (PPDB) / penerimaan santri</li>
+            <li>Admin edit sendiri dari HP + panduan</li>
+            <li>Tombol WA, peta, jam layanan</li>
+            <li>Dibantu tampil di pencarian Google</li>
+          </ul>
+          <button class="btn btn-ghost plan-btn" data-plan="Web Sekolah / Pesantren / Profil Usaha (mulai Rp200rb)">Pilih Paket Ini</button>
+        </article>
+      </div>
+      <p class="price-note">Semua paket terima jadi: Bapak/Ibu tinggal kirim data dan foto, saya yang buatkan sampai online. Katalog toko &amp; sistem khusus (misalnya aplikasi nilai/rapor) harganya menyesuaikan kebutuhan — tanya dulu saja via WhatsApp. Domain &amp; hosting bisa sekalian saya uruskan, biayanya saya sebutkan di depan, tidak ada biaya siluman.</p>
     </div>
-  </div>
-</section>
+  </section>
+
+  <!-- CARA -->
+  <section id="cara" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><h2>Cara pesannya gampang</h2></div>
+      <div class="steps">
+        <div class="step"><h3>Chat &amp; cerita kebutuhan</h3><p>Ceritakan saja mau web untuk apa. Belum punya logo/foto/teks? Tidak apa-apa, saya bantu susunkan.</p></div>
+        <div class="step"><h3>Dapat harga pasti</h3><p>Saya hitungkan totalnya di awal, tertulis jelas. Tidak cocok? Tidak ada kewajiban lanjut.</p></div>
+        <div class="step"><h3>Dibuatkan &amp; direvisi</h3><p>Bapak/Ibu lihat hasilnya, minta ubah yang kurang pas. Revisi sampai layak tampil.</p></div>
+        <div class="step"><h3>Online + diajari edit</h3><p>Website tayang, saya serahkan akses admin dan panduan singkat supaya bisa update sendiri dari HP.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PESAN -->
+  <section id="pesan" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Mulai dari sini — 1 menit saja</h2>
+        <p class="muted">Isi seperlunya, pesan WhatsApp-nya tersusun otomatis. Tinggal ketuk tombol hijau, langsung terkirim ke WhatsApp saya (0819-7751-6556).</p>
+      </div>
+      <div class="order">
+        <form id="orderForm" autocomplete="off">
+          <div class="field">
+            <label for="fJenis">Jenis website</label>
+            <select id="fJenis"></select>
+          </div>
+          <div class="field">
+            <label for="fNama">Nama sekolah / usaha / acara</label>
+            <input id="fNama" type="text" placeholder="Contoh: SMP Harapan Bangsa / Toko Berkah / Pernikahan Andi &amp; Sari">
+          </div>
+          <div class="field">
+            <label for="fKota">Kecamatan / Kabupaten</label>
+            <input id="fKota" type="text" placeholder="Contoh: Gisting, Tanggamus">
+          </div>
+          <div class="field">
+            <label>Fitur yang diinginkan <span class="muted" style="font-weight:500">(ketuk untuk memilih)</span></label>
+            <div class="chips" id="fFitur"></div>
+          </div>
+          <div class="field" style="margin-bottom:0">
+            <label for="fCatatan">Catatan tambahan <span class="muted" style="font-weight:500">(boleh kosong)</span></label>
+            <textarea id="fCatatan" placeholder="Contoh: mau selesai sebelum pendaftaran siswa baru dibuka bulan depan"></textarea>
+          </div>
+        </form>
+        <div class="preview">
+          <h3>Pesan yang akan terkirim</h3>
+          <pre id="msgPreview" aria-live="polite"></pre>
+          <div class="copy-row">
+            <a class="btn btn-wa" id="waBtn" href="https://wa.me/6281977516556" target="_blank" rel="noopener">Kirim via WhatsApp</a>
+            <button class="btn btn-ghost" id="copyBtn" type="button">Salin Pesan</button>
+          </div>
+          <p class="copied" id="copiedNote" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><h2>Sering ditanyakan</h2></div>
+      <div class="faq">
+        <details>
+          <summary>Saya gaptek, nanti bisa update sendiri tidak?</summary>
+          <p>Bisa. Website saya buat dengan halaman admin sederhana yang dibuka dari HP — ganti pengumuman, foto, atau harga tinggal ketik lalu simpan. Saya serahkan juga panduan singkatnya, dan di awal saya dampingi sampai terbiasa.</p>
+        </details>
+        <details>
+          <summary>Berapa lama pengerjaannya?</summary>
+          <p>Landing page dan undangan digital umumnya 1–3 hari. Web sekolah/pesantren/profil usaha sekitar 1–2 minggu, tergantung kecepatan Bapak/Ibu mengirim foto dan data. Jadwal pastinya saya sampaikan sebelum mulai.</p>
+        </details>
+        <details>
+          <summary>Belum punya logo, foto, dan tulisan. Bagaimana?</summary>
+          <p>Tidak masalah. Saya bantu susunkan teksnya dari cerita Bapak/Ibu, dan foto bisa pakai foto HP seadanya dulu — yang penting asli, bukan gambar stok. Logo sederhana juga bisa saya buatkan.</p>
+        </details>
+        <details>
+          <summary>Bayarnya bagaimana? Aman tidak?</summary>
+          <p>Bertahap: DP untuk mulai, pelunasan setelah website jadi dan Bapak/Ibu sudah melihat hasilnya. Pembayaran bisa QRIS, transfer bank, atau e-wallet. Semua kesepakatan harga tertulis di chat sejak awal.</p>
+        </details>
+        <details>
+          <summary>Setelah online, ada biaya lagi?</summary>
+          <p>Ada biaya domain dan hosting per tahun (nama website-nya, misalnya namasekolah.sch.id). Besarnya saya sebutkan di depan sebelum Bapak/Ibu memutuskan, jadi tidak ada tagihan kejutan. Perawatan/update isi bisa Bapak/Ibu lakukan sendiri lewat admin.</p>
+        </details>
+        <details>
+          <summary>Bisa sekalian dibuatkan sistem, misalnya pendaftaran online?</summary>
+          <p>Bisa. Formulir SPMB/PSB online, katalog dengan order WhatsApp, sampai aplikasi nilai dan rapor seperti yang kami pakai di Muna Mustofa. Ceritakan kebutuhannya, saya hitungkan.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="final">
+        <h2>Sekolah, usaha, atau pesantren Bapak/Ibu layak punya rumah di internet.</h2>
+        <p>Mulai dengan chat santai saja. Ceritakan kebutuhannya, saya balas dengan saran dan perkiraan harga — gratis, tanpa kewajiban pesan.</p>
+        <a class="btn btn-wa" href="https://wa.me/6281977516556?text=Assalamu%27alaikum%20Mas%20Muzaini%2C%20saya%20mau%20konsultasi%20pembuatan%20website.%20Mohon%20info%20harga%20dan%20pengerjaannya." target="_blank" rel="noopener" style="min-width:min(320px,100%)">Mulai Konsultasi Gratis</a>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <span><b style="color:var(--ink)">MuzainiWeb</b> — Muzaini Al Kahfi, jasa buat website terima jadi.</span>
-    <span>WhatsApp <a href="https://wa.me/6281977516556" target="_blank" rel="noopener">0819-7751-6556</a></span>
+  <div class="wrap foot-in">
+    <span><strong style="color:var(--ink)">Muzaini Al Kahfi</strong> — jasa pembuatan website, Gisting, Kabupaten Tanggamus, Lampung. Melayani pesanan dari mana saja, semua lewat chat.</span>
+    <span>WhatsApp: <a href="https://wa.me/6281977516556?text=Assalamu%27alaikum%20Mas%20Muzaini%2C%20saya%20mau%20konsultasi%20pembuatan%20website.%20Mohon%20info%20harga%20dan%20pengerjaannya." target="_blank" rel="noopener"><strong>0819-7751-6556</strong></a></span>
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/6281977516556?text=Assalamu%27alaikum%20Mas%20Muzaini%2C%20saya%20mau%20konsultasi%20pembuatan%20website." target="_blank" rel="noopener" aria-label="Chat WhatsApp MuzainiWeb">
-  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2m0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23 0 4.55-3.69 8.24-8.23 8.24m4.52-6.16c-.25-.13-1.47-.72-1.7-.81-.22-.08-.38-.12-.55.13-.16.25-.63.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.55-1.35-.76-1.84-.2-.48-.4-.42-.55-.43h-.47c-.16 0-.43.06-.65.31-.22.25-.86.84-.86 2.05 0 1.21.88 2.37 1 2.53.13.17 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.18 1.12.16 1.54.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28"/></svg>
-  <span>Chat WhatsApp</span>
-</a>
+<div class="sticky-cta">
+  <a class="btn btn-wa" href="https://wa.me/6281977516556?text=Assalamu%27alaikum%20Mas%20Muzaini%2C%20saya%20mau%20konsultasi%20pembuatan%20website.%20Mohon%20info%20harga%20dan%20pengerjaannya." target="_blank" rel="noopener">Konsultasi Gratis — Tanya Dulu Saja</a>
+</div>
 
 <script>
-(function(){
-"use strict";
-var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-var fine=window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+var SERVICES = [
+  {name:"Website Sekolah + SPMB (PPDB)", desc:"Profil sekolah, guru & staf, prestasi, pengumuman, dan halaman pendaftaran siswa baru lengkap dengan syarat, jadwal, dan formulir online.", tags:["Formulir pendaftaran","Admin edit sendiri","Tombol WA TU"]},
+  {name:"Website Pondok Pesantren", desc:"Profil pengasuh & yayasan, program tahfidz/kitab, jadwal santri, dan Penerimaan Santri Baru dengan rincian biaya yang jelas untuk wali.", tags:["PSB online","Info biaya transparan","Berita & pengumuman"]},
+  {name:"Katalog Toko / UMKM", desc:"Foto produk, harga, dan tombol order WhatsApp per produk. Satu link untuk bio Instagram, TikTok, dan status WA — pembeli langsung chat, tidak bingung.", tags:["Order via WA","QRIS & transfer","Harga tampil jelas"]},
+  {name:"Landing Page Promosi", desc:"Satu halaman fokus satu penawaran untuk iklan atau jasa lokal: catering, laundry, servis, rental, barbershop, coffee shop, dan lainnya.", tags:["Cocok untuk iklan","CTA berulang","Cepat dibuka"]},
+  {name:"Website Desa / Lembaga", desc:"Profil desa, struktur perangkat, berita, layanan surat beserta syaratnya, dan transparansi anggaran yang mudah dibaca warga dari HP.", tags:["Layanan surat","Transparansi APBDes","Update dari HP"]},
+  {name:"Undangan Digital", desc:"Undangan pernikahan, aqiqah, khitanan, dan acara lain: nama tamu personal, hitung mundur, peta lokasi, RSVP, dan amplop digital.", tags:["Nama tamu otomatis","RSVP kehadiran","Amplop digital"]}
+];
+var FEATURES = ["Tombol WhatsApp","Formulir pendaftaran online","Admin edit sendiri","Katalog + harga","Pembayaran QRIS","Peta lokasi","Galeri foto","Berita / pengumuman","Dibantu tampil di Google"];
 
-/* judul hero muncul kata per kata */
-var title=document.getElementById("hero-title");
-if(title&&!reduced){
-  var words=title.textContent.trim().split(/\s+/);
-  title.innerHTML=words.map(function(w,i){
-    var cls=(w==="chat"||w==="WhatsApp")?' class="word grad"':' class="word"';
-    return "<span"+cls+' style="animation-delay:'+(i*0.09)+'s">'+w+"</span>";
-  }).join(" ");
-}else if(title){
-  title.innerHTML=title.textContent.replace("chat WhatsApp",'<span class="grad">chat WhatsApp</span>');
-}
+var svcList = document.getElementById('svcList');
+var selJenis = document.getElementById('fJenis');
 
-/* marquee */
-var items=["Web Sekolah","Pesantren","Katalog UMKM","Undangan Digital","Landing Page","Web Desa","Konten Animasi","Terima Jadi","Mulai Rp25rb"];
-var track=document.getElementById("marquee-track");
-if(track){
-  var html=items.map(function(t){return "<span>"+t+" <b>✦</b></span>"}).join("");
-  track.innerHTML=html+html;
-}
-
-/* hamburger */
-var burger=document.getElementById("burger"),menu=document.getElementById("mobilemenu");
-if(burger&&menu){
-  burger.addEventListener("click",function(){
-    var open=menu.classList.toggle("open");
-    burger.setAttribute("aria-expanded",open?"true":"false");
+SERVICES.forEach(function(s, i){
+  var b = document.createElement('button');
+  b.type = 'button';
+  b.className = 'svc-item' + (i === 0 ? ' sel' : '');
+  b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false');
+  b.innerHTML = '<span class="svc-num">' + ('0' + (i+1)) + '</span><span><h3>' + s.name + '</h3><p>' + s.desc + '</p><span class="tags">' +
+    s.tags.map(function(t){ return '<span class="tag">' + t + '</span>'; }).join('') + '</span></span>';
+  b.addEventListener('click', function(){
+    selJenis.value = s.name;
+    markService();
+    updateMsg();
+    document.getElementById('pesan').scrollIntoView({behavior:'smooth'});
   });
-  menu.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){menu.classList.remove("open");burger.setAttribute("aria-expanded","false")})});
+  svcList.appendChild(b);
+
+  var o = document.createElement('option');
+  o.value = s.name; o.textContent = s.name;
+  selJenis.appendChild(o);
+});
+var optLain = document.createElement('option');
+optLain.value = 'Lainnya / belum tahu, minta saran';
+optLain.textContent = 'Lainnya / belum tahu, minta saran';
+selJenis.appendChild(optLain);
+
+function markService(){
+  var items = svcList.querySelectorAll('.svc-item');
+  items.forEach(function(el, i){
+    var on = SERVICES[i].name === selJenis.value;
+    el.classList.toggle('sel', on);
+    el.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
 }
 
-/* reveal saat scroll + angka beranimasi */
-function animateCount(el){
-  var target=parseInt(el.getAttribute("data-target"),10)||0;
-  if(reduced){el.textContent=target;return}
-  var start=null,dur=1300;
-  function tick(ts){
-    if(!start)start=ts;
-    var p=Math.min((ts-start)/dur,1);
-    el.textContent=Math.round(target*(1-Math.pow(1-p,3)));
-    if(p<1)requestAnimationFrame(tick);
-  }
-  requestAnimationFrame(tick);
-}
-var io=new IntersectionObserver(function(entries){
-  entries.forEach(function(e){
-    if(e.isIntersecting){
-      e.target.classList.add("in");
-      e.target.querySelectorAll(".count").forEach(animateCount);
-      if(e.target.classList.contains("count"))animateCount(e.target);
-      io.unobserve(e.target);
-    }
+var chipsWrap = document.getElementById('fFitur');
+var chosen = {'Tombol WhatsApp': true, 'Admin edit sendiri': true};
+FEATURES.forEach(function(f){
+  var c = document.createElement('button');
+  c.type = 'button';
+  c.className = 'chip';
+  c.textContent = f;
+  c.setAttribute('aria-pressed', chosen[f] ? 'true' : 'false');
+  c.addEventListener('click', function(){
+    chosen[f] = !chosen[f];
+    c.setAttribute('aria-pressed', chosen[f] ? 'true' : 'false');
+    updateMsg();
   });
-},{threshold:0.16,rootMargin:"0px 0px -6% 0px"});
-document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)});
+  chipsWrap.appendChild(c);
+});
 
-/* tilt 3D + sorotan kartu (desktop) */
-if(fine&&!reduced){
-  document.querySelectorAll(".tilt").forEach(function(card){
-    card.addEventListener("mousemove",function(ev){
-      var r=card.getBoundingClientRect();
-      var x=(ev.clientX-r.left)/r.width,y=(ev.clientY-r.top)/r.height;
-      card.style.setProperty("--mx",(x*100)+"%");
-      card.style.setProperty("--my",(y*100)+"%");
-      card.style.transform="perspective(900px) rotateX("+((0.5-y)*7)+"deg) rotateY("+((x-0.5)*9)+"deg) translateY(-5px)";
-    });
-    card.addEventListener("mouseleave",function(){card.style.transform=""});
-  });
-  /* tombol magnetik */
-  document.querySelectorAll(".magnetic").forEach(function(btn){
-    btn.addEventListener("mousemove",function(ev){
-      var r=btn.getBoundingClientRect();
-      btn.style.transform="translate("+((ev.clientX-r.left-r.width/2)*0.18)+"px,"+((ev.clientY-r.top-r.height/2)*0.28)+"px) scale(1.03)";
-    });
-    btn.addEventListener("mouseleave",function(){btn.style.transform=""});
-  });
-  /* kursor glow */
-  var glow=document.getElementById("cursor-glow"),gx=-600,gy=-600,tx=-600,ty=-600;
-  window.addEventListener("mousemove",function(ev){tx=ev.clientX;ty=ev.clientY},{passive:true});
-  (function loop(){
-    gx+=(tx-gx)*0.08;gy+=(ty-gy)*0.08;
-    if(glow){glow.style.left=gx+"px";glow.style.top=gy+"px"}
-    requestAnimationFrame(loop);
-  })();
-}
-
-/* ripple tombol */
-document.querySelectorAll(".btn").forEach(function(btn){
-  btn.addEventListener("click",function(ev){
-    if(reduced)return;
-    var r=btn.getBoundingClientRect(),d=Math.max(r.width,r.height);
-    var s=document.createElement("span");
-    s.className="ripple";
-    s.style.width=s.style.height=d+"px";
-    s.style.left=(ev.clientX-r.left-d/2)+"px";
-    s.style.top=(ev.clientY-r.top-d/2)+"px";
-    btn.appendChild(s);
-    setTimeout(function(){s.remove()},700);
+var paketDipilih = '';
+document.querySelectorAll('.plan-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    paketDipilih = btn.getAttribute('data-plan');
+    updateMsg();
+    document.getElementById('pesan').scrollIntoView({behavior:'smooth'});
   });
 });
 
-/* formulir penyusun pesan WA */
-var form=document.getElementById("order-form");
-if(form){
-  form.addEventListener("submit",function(ev){
-    ev.preventDefault();
-    var nama=document.getElementById("f-nama").value.trim();
-    var jenis=document.getElementById("f-jenis").value;
-    var paket=document.getElementById("f-paket").value;
-    var usaha=document.getElementById("f-usaha").value.trim();
-    var catatan=document.getElementById("f-catatan").value.trim();
-    var lines=["Assalamu'alaikum Mas Muzaini, saya mau pesan website."];
-    if(nama)lines.push("Nama: "+nama);
-    lines.push("Jenis website: "+jenis);
-    lines.push("Paket: "+paket);
-    if(usaha)lines.push("Nama usaha/sekolah: "+usaha);
-    if(catatan)lines.push("Catatan: "+catatan);
-    lines.push("Mohon info pengerjaan selanjutnya. Terima kasih.");
-    window.open("https://wa.me/6281977516556?text="+encodeURIComponent(lines.join("\n")),"_blank","noopener");
-  });
+var fNama = document.getElementById('fNama');
+var fKota = document.getElementById('fKota');
+var fCatatan = document.getElementById('fCatatan');
+var preview = document.getElementById('msgPreview');
+
+function buildMsg(){
+  var lines = ['Assalamu\u2019alaikum, Mas Muzaini. Saya mau konsultasi pembuatan website.'];
+  lines.push('');
+  lines.push('Jenis website: ' + selJenis.value);
+  if (paketDipilih) lines.push('Paket yang saya lihat: ' + paketDipilih);
+  if (fNama.value.trim()) lines.push('Nama sekolah/usaha/acara: ' + fNama.value.trim());
+  if (fKota.value.trim()) lines.push('Lokasi: ' + fKota.value.trim());
+  var feats = FEATURES.filter(function(f){ return chosen[f]; });
+  if (feats.length) lines.push('Fitur yang diinginkan: ' + feats.join(', '));
+  if (fCatatan.value.trim()) lines.push('Catatan: ' + fCatatan.value.trim());
+  lines.push('');
+  lines.push('Mohon info perkiraan harga dan lama pengerjaannya. Terima kasih.');
+  return lines.join('\n');
 }
+var waBtn = document.getElementById('waBtn');
+function updateMsg(){ var m = buildMsg(); preview.textContent = m; waBtn.href = 'https://wa.me/6281977516556?text=' + encodeURIComponent(m); }
+
+selJenis.addEventListener('change', function(){ markService(); updateMsg(); });
+[fNama, fKota, fCatatan].forEach(function(el){ el.addEventListener('input', updateMsg); });
+updateMsg();
+
+document.getElementById('copyBtn').addEventListener('click', function(){
+  var note = document.getElementById('copiedNote');
+  var msg = buildMsg();
+  function done(){ note.textContent = 'Pesan tersalin. Tinggal tempel (paste) di WhatsApp lalu kirim.'; }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(msg).then(done, function(){ fallback(); });
+  } else { fallback(); }
+  function fallback(){
+    var ta = document.createElement('textarea');
+    ta.value = msg; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); done(); }
+    catch(e){ note.textContent = 'Gagal menyalin otomatis — silakan salin teks pesan di atas secara manual.'; }
+    document.body.removeChild(ta);
+  }
+});
+
+/* animasi muncul saat scroll + angka berjalan */
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var targets = document.querySelectorAll('.sec-head, .svc-item, .work, .plan, .step, .order, .faq details, .final, .proof-grid > div');
+  if (reduce || !('IntersectionObserver' in window)) return;
+  targets.forEach(function(el, i){ el.classList.add('rv'); el.style.transitionDelay = (i % 4) * 70 + 'ms'; });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold: .12});
+  targets.forEach(function(el){ io.observe(el); });
+  document.querySelectorAll('[data-count]').forEach(function(el){
+    var end = parseInt(el.getAttribute('data-count'), 10), t0 = null;
+    function tick(t){ if (!t0) t0 = t; var k = Math.min((t - t0) / 1100, 1);
+      el.textContent = Math.round(end * (1 - Math.pow(1 - k, 3)));
+      if (k < 1) requestAnimationFrame(tick); }
+    requestAnimationFrame(tick);
+  });
 })();
 </script>
 </body>

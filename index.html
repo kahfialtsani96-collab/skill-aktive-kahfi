@@ -221,9 +221,40 @@ footer{padding:36px 0 116px;color:var(--muted);font-size:.92rem;border-top:1px s
 .sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 16px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:rgba(6,15,11,.88);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
 .sticky-cta .btn{width:100%}
 @media(min-width:760px){.sticky-cta{display:none}}
+
+/* ===== UPGRADE PREVIEW 22 Des 2026: efek modern halus ===== */
+#scrollProgress{position:fixed;top:0;left:0;height:3px;width:0;z-index:99;background:linear-gradient(90deg,var(--brand),var(--accent));box-shadow:0 0 12px rgba(43,215,154,.8)}
+.aurora{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;opacity:.55;will-change:transform}
+.aurora.a1{width:520px;height:520px;background:rgba(16,185,129,.35);top:-220px;right:-120px;animation:drift 14s ease-in-out infinite alternate}
+.aurora.a2{width:420px;height:420px;background:rgba(251,191,36,.20);bottom:-200px;left:-140px;animation:drift 18s ease-in-out infinite alternate-reverse}
+.aurora.a3{width:300px;height:300px;background:rgba(45,212,191,.25);top:38%;left:55%;animation:drift 11s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(-60px,50px) scale(1.15)}}
+.hero h1 .hl{background-size:200% 100%;animation:shineText 5s linear infinite}
+@keyframes shineText{to{background-position:200% 0}}
+.mock-wrap{perspective:1000px}
+.mock{transition:transform .35s ease}
+.svc-item,.work,.plan,.step{position:relative;overflow:hidden}
+.svc-item::before,.work::before,.plan::before,.step::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(43,215,154,.16),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
+.svc-item:hover::before,.work:hover::before,.plan:hover::before,.step:hover::before{opacity:1}
+.plan.hot{animation:hotGlow 3.2s ease-in-out infinite}
+@keyframes hotGlow{0%,100%{box-shadow:0 0 0 1px rgba(43,215,154,.35),0 24px 60px rgba(11,107,79,.35)}50%{box-shadow:0 0 0 1px rgba(251,191,36,.55),0 28px 70px rgba(11,107,79,.55)}}
+.rv{opacity:0}
+.rv.in{opacity:1}
+details{transition:background .25s}
+details[open]{background:rgba(43,215,154,.05);border-radius:14px;padding:0 14px}
+.final::after{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:rgba(251,191,36,.22);filter:blur(80px);top:-240px;right:-120px;animation:drift 12s ease-in-out infinite alternate}
+.badge{animation:badgeIn .8s cubic-bezier(.22,.8,.3,1) both}
+@keyframes badgeIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+/* Badge paket unggulan jangan terpotong overflow kartu */
+.price-grid{padding-top:18px}
+.plan.hot{overflow:visible}
+.plan::before{border-radius:inherit}
+.plan .flag{z-index:2;line-height:1.35;white-space:nowrap;max-width:calc(100% - 48px)}
+@media(max-width:640px){.aurora{filter:blur(50px);opacity:.4}section{padding:48px 0}.hero{padding:36px 0 56px}.plan .flag{left:20px;font-size:.74rem;padding:5px 12px;max-width:calc(100% - 40px)}}
 </style>
 </head>
 <body>
+<div id="scrollProgress" aria-hidden="true"></div>
 
 <header class="topbar">
   <div class="wrap topbar-in">
@@ -241,7 +272,7 @@ footer{padding:36px 0 116px;color:var(--muted);font-size:.92rem;border-top:1px s
 
 <main id="atas">
   <!-- HERO -->
-  <div class="hero">
+  <div class="hero"><div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div>
     <div class="wrap hero-grid">
       <div>
         <span class="badge"><i></i> Menerima pesanan — sekolah, UMKM, pesantren, desa</span>
@@ -344,12 +375,12 @@ footer{padding:36px 0 116px;color:var(--muted);font-size:.92rem;border-top:1px s
       <div style="margin-top:26px">
         <h3 style="margin-bottom:12px">Contoh tampilan — silakan dibuka</h3>
         <div style="display:flex;flex-wrap:wrap;gap:10px">
-          <a href="contoh/sekolah.html" style="padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none">Web Sekolah ↗</a>
-          <a href="contoh/pesantren.html" style="padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none">Web Pesantren ↗</a>
-          <a href="contoh/umkm.html" style="padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none">Katalog UMKM ↗</a>
-          <a href="contoh/undangan.html" style="padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none">Undangan Digital ↗</a>
-          <a href="contoh/desa.html" style="padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none">Web Desa ↗</a>
-          <a href="contoh/portofolio.html" style="padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none">Portofolio ↗</a>
+          <a href="https://kahfialtsani96-collab.github.io/skill-aktive-kahfi/contoh/sekolah.html" style="padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none">Web Sekolah ↗</a>
+          <a href="https://kahfialtsani96-collab.github.io/skill-aktive-kahfi/contoh/pesantren.html" style="padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none">Web Pesantren ↗</a>
+          <a href="https://kahfialtsani96-collab.github.io/skill-aktive-kahfi/contoh/umkm.html" style="padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none">Katalog UMKM ↗</a>
+          <a href="https://kahfialtsani96-collab.github.io/skill-aktive-kahfi/contoh/undangan.html" style="padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none">Undangan Digital ↗</a>
+          <a href="https://kahfialtsani96-collab.github.io/skill-aktive-kahfi/contoh/desa.html" style="padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none">Web Desa ↗</a>
+          <a href="https://kahfialtsani96-collab.github.io/skill-aktive-kahfi/contoh/portofolio.html" style="padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;text-decoration:none">Portofolio ↗</a>
         </div>
         <p class="muted" style="font-size:.9rem;margin-top:10px">Semua contoh memakai data contoh; data asli Bapak/Ibu yang akan dipasang.</p>
       </div>
@@ -659,6 +690,21 @@ document.getElementById('copyBtn').addEventListener('click', function(){
       if (k < 1) requestAnimationFrame(tick); }
     requestAnimationFrame(tick);
   });
+})();
+
+/* upgrade preview effects */
+(function(){
+ var bar=document.getElementById('scrollProgress');
+ function prog(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}
+ addEventListener('scroll',prog,{passive:true});prog();
+ if(matchMedia('(hover:hover) and (prefers-reduced-motion: no-preference)').matches){
+  document.querySelectorAll('.svc-item,.work,.plan,.step').forEach(function(el){
+   el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect();el.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');el.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');});
+  });
+  var mock=document.querySelector('.mock'),wrap=document.querySelector('.mock-wrap');
+  if(mock&&wrap){wrap.addEventListener('pointermove',function(e){var r=wrap.getBoundingClientRect();var x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;mock.style.transform='rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg)';});
+  wrap.addEventListener('pointerleave',function(){mock.style.transform='';});}
+ }
 })();
 </script>
 </body>

@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Token Muse ID — refill token Muse 1B sampai 30B. Order lewat WhatsApp, cukup kirim kode/link referral, tanpa password.">
+<link rel="icon" href="data:,">
+<title>Token Muse ID — Refill Token Muse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#04120d;
+    --bg2:#06231a;
+    --panel:#0a2e22;
+    --panel2:#0d3829;
+    --line:rgba(212,175,55,.22);
+    --line-soft:rgba(255,255,255,.08);
+    --gold:#d4af37;
+    --gold2:#f2d57e;
+    --gold-deep:#9a7b1e;
+    --emerald:#10b981;
+    --emerald2:#34d399;
+    --text:#f4f1e6;
+    --muted:#b9c9bf;
+    --muted2:#8fa79a;
+    --wa:#22c55e;
+    --wa-dark:#16a34a;
+    --radius:20px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    background:
+      radial-gradient(900px 520px at 85% -10%, rgba(16,185,129,.22), transparent 60%),
+      radial-gradient(700px 460px at -10% 30%, rgba(212,175,55,.10), transparent 55%),
+      linear-gradient(180deg, var(--bg2) 0%, var(--bg) 420px, var(--bg) 100%);
+    color:var(--text);
+    line-height:1.55;
+    padding-bottom:calc(92px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+    overflow-x:hidden;
+  }
+  a{color:inherit}
+  .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;padding:44px 0 26px;text-align:center}
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23d4af37' stroke-opacity='.13'%3E%3Cpath d='M36 6l7 15 16-6-6 16 15 7-15 7 6 16-16-6-7 15-7-15-16 6 6-16-15-7 15-7-6-16 16 6z'/%3E%3Ccircle cx='36' cy='36' r='7'/%3E%3C/g%3E%3C/svg%3E");
+    -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);
+            mask-image:linear-gradient(180deg,#000 55%,transparent);
+  }
+  .hero > *{position:relative}
+  .bismillah{
+    font-family:"Amiri",serif;font-size:clamp(26px,6vw,38px);line-height:1.5;
+    color:var(--gold2);margin:0 0 6px;
+  }
+  .bismillah-latin{margin:0 0 26px;color:var(--muted);font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+  .badge{
+    display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;
+    border:1px solid var(--line);background:rgba(212,175,55,.08);
+    color:var(--gold2);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  }
+  .badge .dot{width:7px;height:7px;border-radius:50%;background:var(--emerald2);box-shadow:0 0 10px var(--emerald2)}
+  h1{
+    margin:18px 0 12px;font-size:clamp(42px,11vw,76px);line-height:1.02;font-weight:800;letter-spacing:-.02em;
+  }
+  h1 .gold{
+    background:linear-gradient(100deg,var(--gold-deep),var(--gold2) 45%,var(--gold) 70%,var(--gold2));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero-sub{max-width:560px;margin:0 auto;color:var(--muted);font-size:clamp(15.5px,4vw,18px)}
+  .hero-sub strong{color:var(--text)}
+
+  /* coin */
+  .coin-stage{display:flex;flex-direction:column;align-items:center;gap:14px;margin:34px 0 8px}
+  .coin{
+    width:168px;height:168px;border-radius:50%;position:relative;
+    display:grid;place-items:center;text-align:center;
+    background:
+      radial-gradient(circle at 32% 28%, #ffeeb0 0%, var(--gold2) 26%, var(--gold) 55%, var(--gold-deep) 88%);
+    box-shadow:
+      0 24px 50px rgba(0,0,0,.55),
+      0 0 70px rgba(212,175,55,.28),
+      inset 0 -10px 24px rgba(90,64,0,.45),
+      inset 0 8px 18px rgba(255,255,255,.5);
+    animation:float 5s ease-in-out infinite;
+  }
+  .coin::before{
+    content:"";position:absolute;inset:11px;border-radius:50%;
+    border:2px dashed rgba(90,64,0,.45);
+  }
+  .coin::after{
+    content:"";position:absolute;inset:20px;border-radius:50%;
+    border:1.5px solid rgba(90,64,0,.35);
+    background:radial-gradient(circle at 38% 30%, rgba(255,255,255,.35), transparent 55%);
+  }
+  .coin-inner{position:relative;z-index:1;color:#4a3803}
+  .coin-amount{font-size:46px;font-weight:800;line-height:1;letter-spacing:-.02em}
+  .coin-label{font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;margin-top:5px}
+  .coin-price{font-size:15px;font-weight:700;margin-top:7px}
+  .coin-hint{color:var(--muted2);font-size:13px;margin:0}
+  @keyframes float{0%,100%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-11px) rotate(1.2deg)}}
+
+
+  .hero-points{
+    list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;
+    margin:26px 0 0;padding:0;color:var(--muted);font-size:14px;font-weight:600;
+  }
+  .hero-points li{display:flex;align-items:center;gap:8px}
+  .hero-points svg{flex:none}
+
+  /* ---------- sections ---------- */
+  section{padding:44px 0 6px}
+  .sec-head{text-align:center;max-width:600px;margin:0 auto 28px}
+  .sec-head h2{margin:0 0 8px;font-size:clamp(27px,6.5vw,38px);font-weight:800;letter-spacing:-.015em}
+  .sec-head h2 .gold{color:var(--gold2)}
+  .sec-head p{margin:0;color:var(--muted)}
+  .rule{width:64px;height:3px;border-radius:99px;margin:16px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+
+  /* packages */
+  .packs{display:grid;grid-template-columns:1fr;gap:16px}
+  .pack{
+    position:relative;border-radius:var(--radius);padding:24px 22px 22px;cursor:pointer;
+    background:linear-gradient(165deg,var(--panel2),var(--panel) 60%);
+    border:1px solid var(--line-soft);
+    transition:border-color .25s, transform .25s, box-shadow .25s;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .pack:hover{transform:translateY(-3px)}
+  .pack.selected{
+    border-color:var(--gold);
+    box-shadow:0 0 0 1px var(--gold), 0 18px 40px rgba(0,0,0,.45), 0 0 44px rgba(212,175,55,.16);
+  }
+  .pack-tag{
+    position:absolute;top:-12px;right:18px;padding:4px 12px;border-radius:999px;
+    background:linear-gradient(180deg,var(--gold2),var(--gold));color:#3d2f02;
+    font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+    box-shadow:0 6px 16px rgba(212,175,55,.35);
+  }
+  .pack-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+  .pack-size{font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1}
+  .pack-size small{font-size:15px;color:var(--muted);font-weight:600}
+  .pack-per{color:var(--muted2);font-size:13px;text-align:right}
+  .pack-price{margin:14px 0 4px;font-size:30px;font-weight:800;color:var(--gold2)}
+  .pack-note{margin:0 0 18px;color:var(--muted);font-size:14px;min-height:22px}
+  .btn-wa{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    min-height:52px;padding:13px 18px;border-radius:14px;width:100%;
+    background:linear-gradient(180deg,#2bd465,var(--wa-dark));color:#fff;
+    font-weight:800;font-size:15.5px;text-decoration:none;
+    box-shadow:0 10px 24px rgba(34,197,94,.28);
+    transition:transform .15s, box-shadow .2s;
+  }
+  .btn-wa:hover{box-shadow:0 14px 30px rgba(34,197,94,.4)}
+  .btn-wa:active{transform:scale(.985)}
+  .btn-wa svg{flex:none}
+  .packs-foot{text-align:center;color:var(--muted2);font-size:13.5px;margin:18px auto 0;max-width:520px}
+
+  /* steps */
+  .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:14px;counter-reset:step}
+  .step{
+    display:flex;gap:16px;align-items:flex-start;padding:20px;
+    border-radius:var(--radius);background:rgba(255,255,255,.03);border:1px solid var(--line-soft);
+  }
+  .step-num{
+    flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;
+    font-weight:800;font-size:17px;color:#3d2f02;
+    background:radial-gradient(circle at 34% 28%,#ffeeb0,var(--gold) 70%,var(--gold-deep));
+    box-shadow:0 6px 16px rgba(212,175,55,.30);
+  }
+  .step h3{margin:2px 0 4px;font-size:16.5px}
+  .step p{margin:0;color:var(--muted);font-size:14.5px}
+  .step p strong{color:var(--gold2)}
+
+  /* notes */
+  .notes{display:grid;grid-template-columns:1fr;gap:16px}
+  .note{
+    border-radius:var(--radius);padding:24px 22px;
+    background:linear-gradient(165deg,var(--panel2),var(--panel) 65%);
+    border:1px solid var(--line-soft);
+  }
+  .note .note-kicker{color:var(--emerald2);font-weight:800;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;margin:0 0 6px}
+  .note h3{margin:0 0 8px;font-size:22px}
+  .note h3 .gold{color:var(--gold2)}
+  .note p{margin:0;color:var(--muted);font-size:14.5px}
+  .note-wide{
+    margin-top:16px;padding:18px 22px;border-radius:var(--radius);text-align:center;
+    border:1px dashed var(--line);background:rgba(212,175,55,.06);color:var(--muted);font-size:15px;
+  }
+  .note-wide strong{color:var(--gold2)}
+
+  /* faq */
+  .faq{max-width:760px;margin:0 auto;display:grid;gap:12px}
+  details{
+    border-radius:16px;border:1px solid var(--line-soft);background:rgba(255,255,255,.03);
+    padding:4px 20px;
+  }
+  summary{
+    cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;
+    min-height:52px;padding:10px 0;font-weight:700;font-size:15.5px;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary .chev{flex:none;color:var(--gold);transition:transform .25s;font-size:18px;line-height:1}
+  details[open] summary .chev{transform:rotate(45deg)}
+  details p{margin:0 0 18px;color:var(--muted);font-size:14.5px}
+  details p strong{color:var(--text)}
+
+  /* final cta */
+  .final{
+    margin:52px 0 10px;padding:40px 24px;border-radius:26px;text-align:center;position:relative;overflow:hidden;
+    background:linear-gradient(150deg,#0e4d36,#07271b 70%);
+    border:1px solid var(--line);
+  }
+  .final::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23d4af37' stroke-opacity='.12'%3E%3Cpath d='M36 6l7 15 16-6-6 16 15 7-15 7 6 16-16-6-7 15-7-15-16 6 6-16-15-7 15-7-6-16 16 6z'/%3E%3C/g%3E%3C/svg%3E");
+  }
+  .final > *{position:relative}
+  .final h2{margin:0 0 10px;font-size:clamp(26px,6.5vw,36px);font-weight:800}
+  .final p{margin:0 auto 24px;color:var(--muted);max-width:480px}
+  .final .btn-wa{max-width:420px;margin:0 auto}
+  .final .wa-num{margin:16px 0 0;color:var(--muted2);font-size:14px}
+  .final .wa-num a{color:var(--gold2);font-weight:700;text-decoration:none;padding:6px 2px;display:inline-block}
+
+  footer{padding:30px 0 8px;text-align:center;color:var(--muted2);font-size:13.5px}
+  footer .f-name{color:var(--muted);font-weight:700}
+
+  /* sticky order bar */
+  .sticky-bar{
+    position:fixed;left:0;right:0;bottom:0;z-index:50;
+    padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+    background:rgba(4,18,13,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-top:1px solid var(--line);
+  }
+  .sticky-inner{width:min(1120px,100%);margin-inline:auto;display:flex;align-items:center;gap:14px}
+  .sticky-info{min-width:0;flex:1}
+  .sticky-info .s-pack{font-weight:800;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sticky-info .s-price{color:var(--gold2);font-weight:700;font-size:14px}
+  .sticky-bar .btn-wa{width:auto;flex:none;padding-inline:22px;min-height:52px}
+
+  /* reveal animation — content stays visible even if the animation never runs */
+  .reveal.in{animation:rise .65s ease both}
+  @keyframes rise{from{opacity:.35;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+  @media (min-width:640px){
+    .packs{grid-template-columns:repeat(2,1fr)}
+    .notes{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (min-width:960px){
+    .hero{padding-top:64px}
+    .packs{grid-template-columns:repeat(4,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .step:last-child{grid-column:1 / -1}
+    section{padding-top:60px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .coin{animation:none}
+    .reveal.in{animation:none}
+    .pack,.btn-wa{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+    <p class="bismillah-latin">Bismillahirrahmanirrahim</p>
+
+    <span class="badge"><span class="dot"></span> Refill Token Muse</span>
+    <h1>Token <span class="gold">Muse</span> ID</h1>
+    <p class="hero-sub">Isi ulang token Muse untuk akunmu, mulai <strong>Rp2.000</strong> saja.
+      Cukup kirim <strong>kode/link referral</strong> — <strong>tanpa password</strong>, tanpa ribet.</p>
+
+    <div class="coin-stage" aria-hidden="true">
+      <div class="coin">
+        <div class="coin-inner">
+          <div class="coin-amount" id="coinAmount">10B</div>
+          <div class="coin-label">Token Muse</div>
+          <div class="coin-price" id="coinPrice">Rp16.000</div>
+        </div>
+      </div>
+      <p class="coin-hint">Ketuk paket di bawah untuk melihatnya di koin ini</p>
+    </div>
+
+
+    <ul class="hero-points">
+      <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Tanpa password</li>
+      <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Bukti refill dikirim</li>
+      <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Slot dicek dulu</li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="paket">
+    <div class="sec-head reveal">
+      <h2>Pilih <span class="gold">Paket Refill</span></h2>
+      <p>Semua paket diisi ke akun Muse kamu lewat kode/link referral. Ketuk tombolnya, chat WhatsApp langsung terisi otomatis.</p>
+      <div class="rule"></div>
+    </div>
+
+    <div class="packs">
+      <article class="pack" data-size="1B" data-price="Rp2.000"
+        data-wa="https://wa.me/6281977516556?text=Bismillah%2C%20saya%20mau%20order%20refill%20Token%20Muse%201B%20seharga%20Rp2.000.%20Mohon%20info%20cek%20slotnya.">
+        <div class="pack-top">
+          <div class="pack-size">1B <small>token</small></div>
+          <div class="pack-per">Rp2.000 / B</div>
+        </div>
+        <div class="pack-price">Rp2.000</div>
+        <p class="pack-note">Buat coba dulu atau isi seperlunya.</p>
+        <a class="btn-wa" target="_blank" rel="noopener"
+           href="https://wa.me/6281977516556?text=Bismillah%2C%20saya%20mau%20order%20refill%20Token%20Muse%201B%20seharga%20Rp2.000.%20Mohon%20info%20cek%20slotnya.">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Order 1B via WA
+        </a>
+      </article>
+
+      <article class="pack" data-size="5B" data-price="Rp7.000"
+        data-wa="https://wa.me/6281977516556?text=Bismillah%2C%20saya%20mau%20order%20refill%20Token%20Muse%205B%20seharga%20Rp7.000.%20Mohon%20info%20cek%20slotnya.">
+        <div class="pack-top">
+          <div class="pack-size">5B <small>token</small></div>
+          <div class="pack-per">Rp1.400 / B</div>
+        </div>
+        <div class="pack-price">Rp7.000</div>
+        <p class="pack-note">Lebih hemat dari beli 1B berkali-kali.</p>
+        <a class="btn-wa" target="_blank" rel="noopener"
+           href="https://wa.me/6281977516556?text=Bismillah%2C%20saya%20mau%20order%20refill%20Token%20Muse%205B%20seharga%20Rp7.000.%20Mohon%20info%20cek%20slotnya.">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Order 5B via WA
+        </a>
+      </article>
+
+      <article class="pack selected" data-size="10B" data-price="Rp16.000"
+        data-wa="https://wa.me/6281977516556?text=Bismillah%2C%20saya%20mau%20order%20refill%20Token%20Muse%2010B%20seharga%20Rp16.000.%20Mohon%20info%20cek%20slotnya.">
+        <div class="pack-top">
+          <div class="pack-size">10B <small>token</small></div>
+          <div class="pack-per">Rp1.600 / B</div>
+        </div>
+        <div class="pack-price">Rp16.000</div>
+        <p class="pack-note">Pas buat pemakaian rutin tiap hari.</p>
+        <a class="btn-wa" target="_blank" rel="noopener"
+           href="https://wa.me/6281977516556?text=Bismillah%2C%20saya%20mau%20order%20refill%20Token%20Muse%2010B%20seharga%20Rp16.000.%20Mohon%20info%20cek%20slotnya.">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Order 10B via WA
+        </a>
+      </article>
+
+      <article class="pack" data-size="30B" data-price="Rp32.000"
+        data-wa="https://wa.me/6281977516556?text=Bismillah%2C%20saya%20mau%20order%20refill%20Token%20Muse%2030B%20seharga%20Rp32.000.%20Mohon%20info%20cek%20slotnya.">
+        <span class="pack-tag">Paling Hemat</span>
+        <div class="pack-top">
+          <div class="pack-size">30B <small>token</small></div>
+          <div class="pack-per">±Rp1.067 / B</div>
+        </div>
+        <div class="pack-price">Rp32.000</div>
+        <p class="pack-note">Harga per B termurah. Cek slot dulu ya.</p>
+        <a class="btn-wa" target="_blank" rel="noopener"
+           href="https://wa.me/6281977516556?text=Bismillah%2C%20saya%20mau%20order%20refill%20Token%20Muse%2030B%20seharga%20Rp32.000.%20Mohon%20info%20cek%20slotnya.">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Order 30B via WA
+        </a>
+      </article>
+    </div>
+  </section>
+
+  <section id="cara">
+    <div class="sec-head reveal">
+      <h2>Cara <span class="gold">Order</span></h2>
+      <p>Gampang, semua lewat WhatsApp. Akunmu tetap aman karena password tidak pernah diminta.</p>
+      <div class="rule"></div>
+    </div>
+    <ol class="steps">
+      <li class="step reveal">
+        <span class="step-num">1</span>
+        <div><h3>Pilih paket</h3><p>Tentukan mau refill 1B, 5B, 10B, atau 30B sesuai kebutuhanmu.</p></div>
+      </li>
+      <li class="step reveal">
+        <span class="step-num">2</span>
+        <div><h3>Chat WhatsApp</h3><p>Ketuk tombol order pada paket pilihanmu. Pesan chat sudah terisi otomatis, tinggal kirim.</p></div>
+      </li>
+      <li class="step reveal">
+        <span class="step-num">3</span>
+        <div><h3>Kirim kode/link referral</h3><p>Kirim kode atau link referral akun Muse kamu untuk dicek slotnya. <strong>Tanpa password</strong> — jangan pernah kirim password ke siapa pun.</p></div>
+      </li>
+      <li class="step reveal">
+        <span class="step-num">4</span>
+        <div><h3>Bayar</h3><p>Setelah slot dipastikan bisa, lakukan pembayaran sesuai arahan di chat WhatsApp.</p></div>
+      </li>
+      <li class="step reveal">
+        <span class="step-num">5</span>
+        <div><h3>Refill diproses, bukti dikirim</h3><p>Token diisi ke akunmu, lalu bukti refill dikirim ke WhatsApp kamu. Selesai, tinggal pakai.</p></div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="catatan">
+    <div class="sec-head reveal">
+      <h2>Catatan <span class="gold">Slot Akun</span></h2>
+      <p>Supaya refill lancar, kenali dulu batas slot akunmu.</p>
+      <div class="rule"></div>
+    </div>
+    <div class="notes">
+      <div class="note reveal">
+        <p class="note-kicker">Akun Baru</p>
+        <h3>Maksimal <span class="gold">3B</span></h3>
+        <p>Akun Muse yang masih baru hanya bisa di-refill sampai 3B. Jadi pilih paket 1B dulu, atau tanya di WA untuk jumlah pasnya.</p>
+      </div>
+      <div class="note reveal">
+        <p class="note-kicker">Akun Lama</p>
+        <h3>Sampai <span class="gold">30B</span></h3>
+        <p>Akun lama bisa di-refill sampai 30B, tergantung sisa slot yang masih tersedia di akunmu.</p>
+      </div>
+    </div>
+    <p class="note-wide reveal">Mau order paket besar? <strong>Cek slot dulu sebelum order</strong> — kirim kode/link referral kamu di WhatsApp, nanti dibantu cekkan.</p>
+  </section>
+
+  <section id="faq">
+    <div class="sec-head reveal">
+      <h2>Sering <span class="gold">Ditanyakan</span></h2>
+      <div class="rule"></div>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Apakah perlu kirim password akun?<span class="chev">+</span></summary>
+        <p><strong>Tidak perlu, dan jangan pernah kirim.</strong> Refill cukup memakai kode/link referral akun Muse kamu.</p>
+      </details>
+      <details>
+        <summary>Akunku masih baru, bisa order 30B?<span class="chev">+</span></summary>
+        <p>Belum bisa. Akun baru maksimal refill <strong>3B</strong>. Paket 30B untuk akun lama yang sisa slotnya masih cukup.</p>
+      </details>
+      <details>
+        <summary>Bagaimana tahu sisa slot akunku?<span class="chev">+</span></summary>
+        <p>Kirim kode/link referral kamu lewat WhatsApp sebelum order besar, nanti dibantu cekkan sisa slotnya.</p>
+      </details>
+      <details>
+        <summary>Setelah bayar, apa buktinya?<span class="chev">+</span></summary>
+        <p>Refill diproses ke akunmu dan <strong>bukti refill dikirim</strong> ke WhatsApp kamu.</p>
+      </details>
+    </div>
+  </section>
+
+  <div class="final">
+    <h2>Siap refill token Muse?</h2>
+    <p>Chat sekarang, kirim kode/link referral kamu, dan biar kami bantu cek slotnya dulu.</p>
+    <a class="btn-wa" target="_blank" rel="noopener"
+       href="https://wa.me/6281977516556?text=Bismillah%2C%20saya%20mau%20order%20refill%20Token%20Muse.%20Mohon%20info%20paket%20dan%20cek%20slotnya.">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+      Chat WhatsApp Sekarang
+    </a>
+    <p class="wa-num">atau hubungi langsung: <a href="https://wa.me/6281977516556" target="_blank" rel="noopener">0819-7751-6556</a></p>
+  </div>
+
+  <footer>
+    <p><span class="f-name">Token Muse ID</span> · Refill token Muse via WhatsApp 0819-7751-6556</p>
+    <p>Barakallahu fiikum — terima kasih sudah mampir.</p>
+  </footer>
+</main>
+
+<div class="sticky-bar">
+  <div class="sticky-inner">
+    <div class="sticky-info">
+      <div class="s-pack" id="stickyPack">Paket 10B</div>
+      <div class="s-price" id="stickyPrice">Rp16.000</div>
+    </div>
+    <a class="btn-wa" id="stickyBtn" target="_blank" rel="noopener"
+       href="https://wa.me/6281977516556?text=Bismillah%2C%20saya%20mau%20order%20refill%20Token%20Muse%2010B%20seharga%20Rp16.000.%20Mohon%20info%20cek%20slotnya.">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+      Order via WA
+    </a>
+  </div>
+</div>
+
+<script>
+(function(){
+  var packs = document.querySelectorAll('.pack');
+  var coinAmount = document.getElementById('coinAmount');
+  var coinPrice = document.getElementById('coinPrice');
+  var stickyPack = document.getElementById('stickyPack');
+  var stickyPrice = document.getElementById('stickyPrice');
+  var stickyBtn = document.getElementById('stickyBtn');
+
+  function select(pack){
+    packs.forEach(function(p){ p.classList.remove('selected'); });
+    pack.classList.add('selected');
+    coinAmount.textContent = pack.getAttribute('data-size');
+    coinPrice.textContent = pack.getAttribute('data-price');
+    stickyPack.textContent = 'Paket ' + pack.getAttribute('data-size');
+    stickyPrice.textContent = pack.getAttribute('data-price');
+    stickyBtn.href = pack.getAttribute('data-wa');
+  }
+
+  packs.forEach(function(pack){
+    pack.addEventListener('click', function(e){
+      select(pack);
+    });
+  });
+
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>

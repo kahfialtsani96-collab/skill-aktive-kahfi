@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin Rating — Token Muse ID</title>
+<style>
+  :root{
+    --bg:#04120d;--bg2:#06231a;--panel:#0a2e22;--panel2:#0d3829;
+    --line:rgba(212,175,55,.25);--line-soft:rgba(255,255,255,.09);
+    --gold:#d4af37;--gold2:#f2d57e;--emerald:#10b981;--emerald2:#34d399;
+    --text:#f4f1e6;--muted:#b9c9bf;--muted2:#8fa79a;--danger:#f87171;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);line-height:1.5;
+    background:radial-gradient(800px 480px at 85% -10%,rgba(16,185,129,.22),transparent 60%),
+      linear-gradient(180deg,var(--bg2),var(--bg) 420px);
+    min-height:100vh;padding:22px 16px 48px;
+  }
+  .wrap{width:min(920px,100%);margin-inline:auto}
+  header{text-align:center;margin:18px 0 24px}
+  .badge{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--gold2);
+    background:rgba(212,175,55,.08);font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+  h1{margin:14px 0 6px;font-size:clamp(32px,8vw,48px);line-height:1.05}
+  h1 span{color:var(--gold2)}
+  header p{margin:0;color:var(--muted)}
+  .panel{border:1px solid var(--line-soft);border-radius:20px;padding:22px;
+    background:linear-gradient(165deg,var(--panel2),var(--panel) 65%);box-shadow:0 18px 44px rgba(0,0,0,.32)}
+  .hidden{display:none!important}
+  label{display:block;font-weight:800;margin-bottom:8px}
+  input{width:100%;min-height:52px;padding:13px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.16);
+    background:rgba(0,0,0,.28);color:var(--text);font:inherit;font-size:16px;outline:none}
+  input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,175,55,.18)}
+  .hint{color:var(--muted2);font-size:13.5px}
+  button{font:inherit;font-weight:800;border-radius:13px;min-height:48px;padding:11px 16px;cursor:pointer}
+  button:disabled{opacity:.55;cursor:wait}
+  .primary{width:100%;border:0;background:linear-gradient(180deg,#2bd465,#16a34a);color:#fff;margin-top:14px}
+  .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:16px}
+  .tabs{display:flex;flex-wrap:wrap;gap:8px}
+  .tab{border:1px solid var(--line-soft);background:rgba(255,255,255,.04);color:var(--muted)}
+  .tab.active{border-color:var(--gold);color:var(--gold2);background:rgba(212,175,55,.12)}
+  .ghost{border:1px solid var(--line-soft);background:transparent;color:var(--text)}
+  .status{display:none;margin:14px 0;padding:13px 14px;border-radius:13px;font-weight:700;font-size:14px}
+  .status.show{display:block}
+  .status.success{background:rgba(16,185,129,.14);border:1px solid rgba(52,211,153,.4);color:#bbf7d0}
+  .status.error{background:rgba(248,113,113,.12);border:1px solid rgba(248,113,113,.4);color:#fecaca}
+  .status.info{background:rgba(212,175,55,.10);border:1px solid var(--line);color:var(--gold2)}
+  .list{display:grid;gap:14px}
+  .card{border:1px solid var(--line-soft);border-radius:17px;padding:18px;background:rgba(255,255,255,.035)}
+  .card-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+  .name{font-size:19px;font-weight:850;overflow-wrap:anywhere}
+  .pill{padding:3px 9px;border-radius:999px;font-size:11.5px;font-weight:850;text-transform:uppercase;letter-spacing:.05em}
+  .pill.pending{background:rgba(212,175,55,.15);color:var(--gold2);border:1px solid var(--line)}
+  .pill.approved{background:rgba(16,185,129,.16);color:var(--emerald2);border:1px solid rgba(52,211,153,.35)}
+  .pill.rejected{background:rgba(248,113,113,.13);color:#fca5a5;border:1px solid rgba(248,113,113,.35)}
+  .stars{color:var(--gold);font-size:20px;letter-spacing:2px;margin:7px 0 2px}
+  .meta{color:var(--muted2);font-size:13px;margin:0 0 10px}
+  .comment{margin:0;color:var(--muted);white-space:pre-line;overflow-wrap:anywhere}
+  .actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:16px}
+  .proof-btn{border:1px solid var(--line);background:rgba(212,175,55,.10);color:var(--gold2)}
+  .approve{border:0;background:linear-gradient(180deg,#2bd465,#16a34a);color:#fff}
+  .reject{border:1px solid rgba(248,113,113,.45);background:rgba(248,113,113,.10);color:#fecaca}
+  .empty{text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:16px;padding:26px 18px}
+  dialog{width:min(760px,calc(100% - 24px));border:1px solid var(--line);border-radius:20px;padding:16px;
+    background:#07271b;color:var(--text);box-shadow:0 28px 80px rgba(0,0,0,.6)}
+  dialog::backdrop{background:rgba(0,0,0,.72)}
+  dialog h2{margin:2px 0 12px;font-size:22px}
+  dialog img{display:block;width:100%;max-height:72vh;object-fit:contain;border-radius:14px;background:#000}
+  .dialog-actions{display:flex;justify-content:flex-end;margin-top:14px}
+
+  .crop-btn{border:1px solid rgba(52,211,153,.45);background:rgba(16,185,129,.12);color:#bbf7d0}
+  #editorDialog{width:min(860px,calc(100% - 16px));max-height:calc(100dvh - 16px);overflow:auto;padding:18px}
+  .editor-warning{display:none;margin:0 0 14px;padding:12px 13px;border-radius:13px;font-size:14px;font-weight:700;
+    background:rgba(248,113,113,.12);border:1px solid rgba(248,113,113,.42);color:#fecaca}
+  .editor-warning.show{display:block}
+  .editor-help{margin:0 0 14px;color:var(--muted);font-size:14px}
+  .crop-stage{position:relative;width:fit-content;max-width:100%;margin-inline:auto;overflow:hidden;border-radius:14px;background:#000;border:1px solid var(--line-soft);
+    touch-action:none;user-select:none;-webkit-user-select:none}
+  .crop-stage img{display:block;width:auto;max-width:100%;height:auto;max-height:58dvh;pointer-events:none}
+  .crop-box{position:absolute;border:3px solid var(--gold2);border-radius:4px;cursor:move;touch-action:none;
+    box-shadow:0 0 0 9999px rgba(0,0,0,.58);background:rgba(242,213,126,.05)}
+  .crop-handle{position:absolute;width:34px;height:34px;border-radius:50%;background:var(--gold2);border:3px solid #3d2f02;
+    box-shadow:0 3px 12px rgba(0,0,0,.5);touch-action:none;z-index:2}
+  .crop-handle[data-handle="nw"]{left:-8px;top:-8px;cursor:nwse-resize}
+  .crop-handle[data-handle="ne"]{right:-8px;top:-8px;cursor:nesw-resize}
+  .crop-handle[data-handle="sw"]{left:-8px;bottom:-8px;cursor:nesw-resize}
+  .crop-handle[data-handle="se"]{right:-8px;bottom:-8px;cursor:nwse-resize}
+  .preset-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:14px 0}
+  .preset-row button{border:1px solid var(--line);background:rgba(212,175,55,.10);color:var(--gold2);padding-inline:8px}
+  .sliders{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;margin:14px 0}
+  .slider-field label{display:flex;justify-content:space-between;gap:8px;margin-bottom:2px;font-size:14px}
+  .slider-field output{color:var(--gold2);font-weight:850}
+  .slider-field input{width:100%;min-height:44px;padding:0;border:0;background:transparent;accent-color:var(--gold)}
+  .editor-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:16px}
+  .editor-box{border:1px solid var(--line-soft);border-radius:16px;padding:16px;background:rgba(255,255,255,.03)}
+  .editor-box h3{margin:0 0 8px;font-size:18px}
+  .editor-box p{margin:0 0 12px;color:var(--muted);font-size:14px}
+  #cropPreview{display:block;width:100%;max-height:260px;object-fit:contain;background:#000;border-radius:12px;border:1px solid var(--line-soft)}
+  #replacementPreview{display:none;width:100%;max-height:260px;object-fit:contain;background:#000;border-radius:12px;border:1px solid var(--line-soft);margin-top:12px}
+  #replacementPreview.show{display:block}
+  .save-crop{width:100%;border:0;background:linear-gradient(180deg,#2bd465,#16a34a);color:#fff;margin-top:14px}
+  .save-replacement{width:100%;border:1px solid var(--line);background:rgba(212,175,55,.12);color:var(--gold2);margin-top:14px}
+  .editor-status{display:none;margin-top:14px;padding:12px 13px;border-radius:13px;font-weight:700;font-size:14px}
+  .editor-status.show{display:block}
+  .editor-status.success{background:rgba(16,185,129,.14);border:1px solid rgba(52,211,153,.4);color:#bbf7d0}
+  .editor-status.error{background:rgba(248,113,113,.12);border:1px solid rgba(248,113,113,.4);color:#fecaca}
+  .editor-status.info{background:rgba(212,175,55,.10);border:1px solid var(--line);color:var(--gold2)}
+  @media(min-width:720px){.editor-grid{grid-template-columns:1fr 1fr}.sliders{grid-template-columns:repeat(4,1fr)}}
+  footer{text-align:center;color:var(--muted2);font-size:13px;margin-top:22px}
+  @media(min-width:760px){.actions{grid-template-columns:repeat(4,1fr)}.panel{padding:28px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <span class="badge">Admin Rating</span>
+    <h1>Token <span>Muse</span> ID</h1>
+    <p>Verifikasi bukti chat pembeli, lalu setujui atau tolak komentar.</p>
+  </header>
+
+  <section class="panel" id="loginPanel">
+    <form id="loginForm">
+      <label for="adminToken">Token admin</label>
+      <input id="adminToken" type="password" autocomplete="current-password" placeholder="Masukkan token admin">
+      <p class="hint">Token hanya disimpan di sessionStorage tab ini dan hilang saat tab ditutup. Jangan bagikan token ke siapa pun.</p>
+      <button class="primary" type="submit">Masuk Admin</button>
+    </form>
+    <div class="status" id="loginStatus" role="status" aria-live="polite"></div>
+  </section>
+
+  <section class="panel hidden" id="adminPanel" aria-label="Daftar ulasan">
+    <div class="toolbar">
+      <div class="tabs" role="tablist" aria-label="Status ulasan">
+        <button class="tab active" type="button" data-status="pending">Menunggu</button>
+        <button class="tab" type="button" data-status="approved">Disetujui</button>
+        <button class="tab" type="button" data-status="rejected">Ditolak</button>
+      </div>
+      <div>
+        <button class="ghost" id="refreshBtn" type="button">Refresh</button>
+        <button class="ghost" id="logoutBtn" type="button">Logout</button>
+      </div>
+    </div>
+    <div class="status show info" role="note"><strong>Wajib cek sebelum Setujui:</strong> bukti yang disetujui akan tampil publik bersama komentar. Pastikan tidak terlihat nomor WhatsApp, kode/link referral, data pembayaran, alamat, atau data pribadi lain. Bila data sensitif terlihat, gunakan Crop / Ganti Foto untuk memotong/mengganti buktinya sebelum Setujui, atau klik Tolak dan minta pembeli upload ulang.</div>
+    <div class="status" id="adminStatus" role="status" aria-live="polite"></div>
+    <div class="list" id="reviewList"></div>
+  </section>
+
+  <footer>Bukti pending/ditolak hanya bisa dibuka admin. Bukti yang disetujui tampil publik; admin bisa crop/ganti foto sebelum approve, dan perubahan foto approved langsung tampil publik.</footer>
+</main>
+
+<dialog id="proofDialog">
+  <h2>Bukti chat/order</h2>
+  <img id="proofImg" alt="Screenshot bukti chat/order pembeli">
+  <div class="dialog-actions">
+    <button class="ghost" id="closeProofBtn" type="button">Tutup</button>
+  </div>
+</dialog>
+
+<dialog id="editorDialog" aria-labelledby="editorTitle">
+  <h2 id="editorTitle">Crop / Ganti Foto Bukti</h2>
+  <p class="editor-warning" id="editorApprovedWarning"><strong>Perhatian:</strong> ulasan ini sudah disetujui. Foto hasil crop/pengganti yang disimpan akan <strong>langsung tampil publik</strong> menggantikan foto lama.</p>
+  <p class="editor-help">Geser kotak emas untuk memindahkan area crop. Tarik lingkaran di sudut untuk mengubah ukuran, atau pakai slider agar presisi di HP. Pastikan nomor WhatsApp, kode referral, data pembayaran, dan data pribadi lain berada di luar kotak.</p>
+
+  <div class="crop-stage" id="cropStage">
+    <img id="editorImg" alt="Foto bukti chat/order yang sedang dicrop admin">
+    <div class="crop-box" id="cropBox" aria-label="Area crop foto bukti">
+      <span class="crop-handle" data-handle="nw" aria-hidden="true"></span>
+      <span class="crop-handle" data-handle="ne" aria-hidden="true"></span>
+      <span class="crop-handle" data-handle="sw" aria-hidden="true"></span>
+      <span class="crop-handle" data-handle="se" aria-hidden="true"></span>
+    </div>
+  </div>
+
+  <div class="preset-row">
+    <button type="button" data-preset="top">Potong atas 15%</button>
+    <button type="button" data-preset="bottom">Potong bawah 15%</button>
+    <button type="button" data-preset="reset">Reset</button>
+  </div>
+
+  <div class="sliders">
+    <div class="slider-field"><label for="cropTop">Atas <output id="cropTopOut">0%</output></label><input id="cropTop" type="range" min="0" max="85" step="1" value="0"></div>
+    <div class="slider-field"><label for="cropBottom">Bawah <output id="cropBottomOut">0%</output></label><input id="cropBottom" type="range" min="0" max="85" step="1" value="0"></div>
+    <div class="slider-field"><label for="cropLeft">Kiri <output id="cropLeftOut">0%</output></label><input id="cropLeft" type="range" min="0" max="85" step="1" value="0"></div>
+    <div class="slider-field"><label for="cropRight">Kanan <output id="cropRightOut">0%</output></label><input id="cropRight" type="range" min="0" max="85" step="1" value="0"></div>
+  </div>
+
+  <div class="editor-grid">
+    <section class="editor-box">
+      <h3>Pratinjau hasil crop</h3>
+      <p>Ini foto yang akan disimpan bila tombol hijau ditekan.</p>
+      <canvas id="cropPreview" width="640" height="360" aria-label="Pratinjau hasil crop"></canvas>
+      <button class="save-crop" id="saveCropBtn" type="button">Simpan Foto Hasil Crop</button>
+    </section>
+
+    <section class="editor-box">
+      <h3>Ganti dengan foto lain</h3>
+      <p>Pilih foto yang sudah dicrop dari HP/komputer. Gambar JPEG/PNG/WebP akan dikompres menjadi JPEG lebar maksimal 1400px.</p>
+      <label for="replacementFile">Foto pengganti</label>
+      <input id="replacementFile" type="file" accept="image/jpeg,image/png,image/webp">
+      <img id="replacementPreview" alt="Pratinjau foto bukti pengganti">
+      <button class="save-replacement" id="saveReplacementBtn" type="button" disabled>Simpan Foto Pengganti</button>
+    </section>
+  </div>
+
+  <div class="editor-status" id="editorStatus" role="status" aria-live="polite"></div>
+  <div class="dialog-actions">
+    <button class="ghost" id="closeEditorBtn" type="button">Tutup</button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  "use strict";
+
+  // Ganti sesudah Worker dideploy. Nilai ini harus sama dengan REVIEW_API_BASE di token.html.
+  var REVIEW_API_BASE = "https://token-muse-id-reviews.kahfi-altsani96.workers.dev";
+  var TOKEN_KEY = "tokenMuseIdAdminToken";
+
+  var loginPanel = document.getElementById("loginPanel");
+  var adminPanel = document.getElementById("adminPanel");
+  var loginForm = document.getElementById("loginForm");
+  var tokenInput = document.getElementById("adminToken");
+  var loginStatus = document.getElementById("loginStatus");
+  var adminStatus = document.getElementById("adminStatus");
+  var listEl = document.getElementById("reviewList");
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+  var currentStatus = "pending";
+  var proofObjectUrl = "";
+  var editor = {
+    id: "", status: "", objectUrl: "", replacementUrl: "", replacementFile: null,
+    crop: { x: 0, y: 0, w: 1, h: 1 }, dirty: false, saving: false
+  };
+  var cropDrag = null;
+
+  function apiBase(){
+    return REVIEW_API_BASE.replace(/\/+$/, "");
+  }
+  function apiReady(){
+    return REVIEW_API_BASE && REVIEW_API_BASE.indexOf("REPLACE") === -1;
+  }
+  function token(){
+    return sessionStorage.getItem(TOKEN_KEY) || "";
+  }
+  function setStatus(el, type, message){
+    el.className = "status" + (message ? " show " + type : "");
+    el.textContent = message || "";
+  }
+  function escapeHtml(value){
+    return String(value == null ? "" : value)
+      .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+      .replace(/"/g,"&quot;").replace(/'/g,"&#039;");
+  }
+  function starText(rating){
+    var full = Math.max(0, Math.min(5, Math.round(Number(rating) || 0)));
+    return "★★★★★".slice(0, full) + "☆☆☆☆☆".slice(0, 5 - full);
+  }
+  function formatDate(value){
+    if (!value) return "-";
+    var date = new Date(value);
+    if (isNaN(date.getTime())) return String(value);
+    return date.toLocaleString("id-ID", {
+      day:"numeric", month:"long", year:"numeric", hour:"2-digit", minute:"2-digit"
+    }) + " WIB";
+  }
+  function formatBytes(bytes){
+    var size = Number(bytes || 0);
+    if (!size) return "";
+    if (size < 1024) return size + " B";
+    if (size < 1024 * 1024) return Math.round(size / 1024) + " KB";
+    return (size / 1024 / 1024).toFixed(1).replace(".", ",") + " MB";
+  }
+
+  async function apiFetch(path, options){
+    options = options || {};
+    options.headers = Object.assign({}, options.headers || {}, {
+      "Authorization": "Bearer " + token()
+    });
+    var response = await fetch(apiBase() + path, options);
+    if (response.status === 401) {
+      sessionStorage.removeItem(TOKEN_KEY);
+      showLogin("Token admin tidak valid atau sudah diganti. Masukkan token terbaru.");
+      throw new Error("Token admin tidak valid.");
+    }
+    return response;
+  }
+
+  async function readJson(response){
+    var data = null;
+    try { data = await response.json(); } catch (e) {}
+    if (!response.ok) {
+      throw new Error((data && data.message) || "Permintaan ke server gagal.");
+    }
+    return data || {};
+  }
+
+  function showLogin(message){
+    adminPanel.classList.add("hidden");
+    loginPanel.classList.remove("hidden");
+    if (message) setStatus(loginStatus, "error", message);
+  }
+  function showAdmin(){
+    loginPanel.classList.add("hidden");
+    adminPanel.classList.remove("hidden");
+  }
+
+  function renderReviews(reviews){
+    if (!reviews.length) {
+      var label = currentStatus === "pending" ? "menunggu verifikasi" :
+        currentStatus === "approved" ? "yang disetujui" : "yang ditolak";
+      listEl.innerHTML = '<div class="empty">Belum ada ulasan ' + label + '.</div>';
+      return;
+    }
+
+    listEl.innerHTML = reviews.map(function(review){
+      var statusLabel = review.status === "pending" ? "Menunggu" :
+        review.status === "approved" ? "Disetujui" : "Ditolak";
+      var meta = [
+        "Paket " + (review.package || "-"),
+        formatDate(review.created_at)
+      ];
+      if (review.proof_size) meta.push("Bukti " + formatBytes(review.proof_size));
+      return '<article class="card" data-review-id="' + escapeHtml(review.id) + '">' +
+        '<div class="card-head"><span class="name">' + escapeHtml(review.name) + '</span>' +
+        '<span class="pill ' + escapeHtml(review.status) + '">' + statusLabel + '</span></div>' +
+        '<div class="stars" aria-label="Rating ' + escapeHtml(review.rating) + ' dari 5 bintang">' + starText(review.rating) + '</div>' +
+        '<p class="meta" data-meta>' + escapeHtml(meta.join(" · ")) + '</p>' +
+        '<p class="comment">' + escapeHtml(review.comment) + '</p>' +
+        '<div class="actions">' +
+          '<button class="proof-btn" type="button" data-action="proof" data-id="' + escapeHtml(review.id) + '">Lihat Bukti</button>' +
+          '<button class="crop-btn" type="button" data-action="crop" data-status="' + escapeHtml(review.status) + '" data-id="' + escapeHtml(review.id) + '">Crop / Ganti Foto</button>' +
+          '<button class="approve" type="button" data-action="approve" data-id="' + escapeHtml(review.id) + '"' +
+            (review.status === "approved" ? " disabled" : "") + '>Setujui</button>' +
+          '<button class="reject" type="button" data-action="reject" data-id="' + escapeHtml(review.id) + '"' +
+            (review.status === "rejected" ? " disabled" : "") + '>Tolak</button>' +
+        '</div></article>';
+    }).join("");
+  }
+
+  async function loadReviews(){
+    if (!apiReady()) {
+      showAdmin();
+      setStatus(adminStatus, "error", "API rating belum aktif. Ganti REVIEW_API_BASE di admin.html sesudah Worker dideploy.");
+      listEl.innerHTML = '<div class="empty">Belum bisa memuat ulasan karena API belum dikonfigurasi.</div>';
+      return;
+    }
+    setStatus(adminStatus, "info", "Memuat ulasan...");
+    try {
+      var response = await apiFetch("/api/admin/reviews?status=" + encodeURIComponent(currentStatus));
+      var data = await readJson(response);
+      renderReviews(data.reviews || []);
+      setStatus(adminStatus, "", "");
+    } catch (error) {
+      if (token()) setStatus(adminStatus, "error", error.message || "Gagal memuat ulasan.");
+    }
+  }
+
+  async function viewProof(id, button){
+    button.disabled = true;
+    try {
+      var response = await apiFetch("/api/admin/reviews/" + encodeURIComponent(id) + "/proof");
+      if (!response.ok) {
+        var data = null;
+        try { data = await response.json(); } catch (e) {}
+        throw new Error((data && data.message) || "Bukti tidak bisa dibuka.");
+      }
+      var blob = await response.blob();
+      if (proofObjectUrl) URL.revokeObjectURL(proofObjectUrl);
+      proofObjectUrl = URL.createObjectURL(blob);
+      document.getElementById("proofImg").src = proofObjectUrl;
+      var dialog = document.getElementById("proofDialog");
+      if (typeof dialog.showModal === "function") dialog.showModal();
+      else window.open(proofObjectUrl, "_blank", "noopener");
+    } catch (error) {
+      setStatus(adminStatus, "error", error.message || "Bukti tidak bisa dibuka.");
+    } finally {
+      button.disabled = false;
+    }
+  }
+
+
+  function clamp(value, min, max){
+    return Math.max(min, Math.min(max, value));
+  }
+  function editorEl(id){ return document.getElementById(id); }
+  function setEditorStatus(type, message){
+    var el = editorEl("editorStatus");
+    el.className = "editor-status" + (message ? " show " + type : "");
+    el.textContent = message || "";
+  }
+  function cleanupEditorUrls(){
+    if (editor.objectUrl) URL.revokeObjectURL(editor.objectUrl);
+    if (editor.replacementUrl) URL.revokeObjectURL(editor.replacementUrl);
+    editor.objectUrl = "";
+    editor.replacementUrl = "";
+    editor.replacementFile = null;
+    var input = editorEl("replacementFile");
+    if (input) input.value = "";
+    var preview = editorEl("replacementPreview");
+    if (preview) { preview.removeAttribute("src"); preview.classList.remove("show"); }
+    var saveReplacement = editorEl("saveReplacementBtn");
+    if (saveReplacement) saveReplacement.disabled = true;
+  }
+  function normalizeCrop(){
+    var c = editor.crop;
+    c.w = clamp(c.w, 0.08, 1);
+    c.h = clamp(c.h, 0.08, 1);
+    c.x = clamp(c.x, 0, 1 - c.w);
+    c.y = clamp(c.y, 0, 1 - c.h);
+  }
+  function drawCropPreview(){
+    var img = editorEl("editorImg");
+    var canvas = editorEl("cropPreview");
+    if (!img.naturalWidth || !img.naturalHeight) return;
+    var sx = editor.crop.x * img.naturalWidth;
+    var sy = editor.crop.y * img.naturalHeight;
+    var sw = Math.max(1, editor.crop.w * img.naturalWidth);
+    var sh = Math.max(1, editor.crop.h * img.naturalHeight);
+    var scale = Math.min(1, 720 / sw, 520 / sh);
+    canvas.width = Math.max(1, Math.round(sw * scale));
+    canvas.height = Math.max(1, Math.round(sh * scale));
+    var ctx = canvas.getContext("2d");
+    ctx.fillStyle = "#000";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.drawImage(img, sx, sy, sw, sh, 0, 0, canvas.width, canvas.height);
+  }
+  function syncCropUI(){
+    normalizeCrop();
+    var c = editor.crop;
+    var box = editorEl("cropBox");
+    box.style.left = (c.x * 100) + "%";
+    box.style.top = (c.y * 100) + "%";
+    box.style.width = (c.w * 100) + "%";
+    box.style.height = (c.h * 100) + "%";
+    var insets = {
+      Top: Math.round(c.y * 100),
+      Bottom: Math.round((1 - c.y - c.h) * 100),
+      Left: Math.round(c.x * 100),
+      Right: Math.round((1 - c.x - c.w) * 100)
+    };
+    Object.keys(insets).forEach(function(key){
+      editorEl("crop" + key).value = insets[key];
+      editorEl("crop" + key + "Out").textContent = insets[key] + "%";
+    });
+    drawCropPreview();
+  }
+  function setCropFromSliders(changedId){
+    var top = Number(editorEl("cropTop").value) || 0;
+    var bottom = Number(editorEl("cropBottom").value) || 0;
+    var left = Number(editorEl("cropLeft").value) || 0;
+    var right = Number(editorEl("cropRight").value) || 0;
+    if (top + bottom > 92) {
+      if (changedId === "cropTop") bottom = 92 - top; else top = 92 - bottom;
+    }
+    if (left + right > 92) {
+      if (changedId === "cropLeft") right = 92 - left; else left = 92 - right;
+    }
+    editor.crop = {
+      x: left / 100,
+      y: top / 100,
+      w: Math.max(0.08, 1 - (left + right) / 100),
+      h: Math.max(0.08, 1 - (top + bottom) / 100)
+    };
+    syncCropUI();
+  }
+  function waitImageLoad(img){
+    return new Promise(function(resolve, reject){
+      if (img.complete && img.naturalWidth) { resolve(); return; }
+      img.onload = function(){ resolve(); };
+      img.onerror = function(){ reject(new Error("Gambar bukti tidak bisa dimuat.")); };
+    });
+  }
+  async function loadEditorBlob(blob){
+    cleanupEditorUrls();
+    editor.objectUrl = URL.createObjectURL(blob);
+    var img = editorEl("editorImg");
+    img.removeAttribute("src");
+    img.src = editor.objectUrl;
+    await waitImageLoad(img);
+    editor.crop = { x: 0, y: 0, w: 1, h: 1 };
+    syncCropUI();
+  }
+  async function openEditor(id, status, button){
+    button.disabled = true;
+    setStatus(adminStatus, "info", "Memuat foto bukti untuk dicrop...");
+    try {
+      var response = await apiFetch("/api/admin/reviews/" + encodeURIComponent(id) + "/proof");
+      if (!response.ok) {
+        var data = null;
+        try { data = await response.json(); } catch (e) {}
+        throw new Error((data && data.message) || "Foto bukti tidak bisa dibuka.");
+      }
+      var blob = await response.blob();
+      editor.id = id;
+      editor.status = status || currentStatus;
+      editor.dirty = false;
+      editorEl("editorApprovedWarning").classList.toggle("show", editor.status === "approved");
+      setEditorStatus("", "");
+      await loadEditorBlob(blob);
+      var dialog = editorEl("editorDialog");
+      if (typeof dialog.showModal === "function") dialog.showModal();
+      else dialog.setAttribute("open", "");
+      requestAnimationFrame(syncCropUI);
+      setStatus(adminStatus, "", "");
+    } catch (error) {
+      setStatus(adminStatus, "error", error.message || "Foto bukti tidak bisa dibuka.");
+    } finally {
+      button.disabled = false;
+    }
+  }
+  function closeEditor(){
+    var dialog = editorEl("editorDialog");
+    if (dialog.open && typeof dialog.close === "function") dialog.close();
+    else dialog.removeAttribute("open");
+  }
+  function canvasToBlob(canvas, quality){
+    return new Promise(function(resolve){
+      canvas.toBlob(function(blob){ resolve(blob); }, "image/jpeg", quality);
+    });
+  }
+  async function canvasToJpegFile(canvas, filename){
+    var quality = 0.88;
+    var blob = await canvasToBlob(canvas, quality);
+    while (blob && blob.size > 1.2 * 1024 * 1024 && quality > 0.56) {
+      quality -= 0.1;
+      blob = await canvasToBlob(canvas, quality);
+    }
+    var currentCanvas = canvas;
+    while (blob && blob.size > 1.45 * 1024 * 1024 && currentCanvas.width > 480) {
+      var smaller = document.createElement("canvas");
+      smaller.width = Math.round(currentCanvas.width * 0.82);
+      smaller.height = Math.round(currentCanvas.height * 0.82);
+      smaller.getContext("2d").drawImage(currentCanvas, 0, 0, smaller.width, smaller.height);
+      currentCanvas = smaller;
+      blob = await canvasToBlob(currentCanvas, 0.72);
+    }
+    if (!blob) throw new Error("Gagal membuat file JPEG hasil crop.");
+    if (blob.size > 1.5 * 1024 * 1024) throw new Error("Hasil foto masih di atas 1,5 MB. Crop lebih kecil lalu coba lagi.");
+    return new File([blob], filename, { type: "image/jpeg", lastModified: Date.now() });
+  }
+  async function makeCropFile(){
+    var img = editorEl("editorImg");
+    if (!img.naturalWidth) throw new Error("Foto bukti belum termuat.");
+    var sx = editor.crop.x * img.naturalWidth;
+    var sy = editor.crop.y * img.naturalHeight;
+    var sw = Math.max(1, editor.crop.w * img.naturalWidth);
+    var sh = Math.max(1, editor.crop.h * img.naturalHeight);
+    var scale = Math.min(1, 1400 / sw, 4200 / sh);
+    var canvas = document.createElement("canvas");
+    canvas.width = Math.max(1, Math.round(sw * scale));
+    canvas.height = Math.max(1, Math.round(sh * scale));
+    var ctx = canvas.getContext("2d");
+    ctx.fillStyle = "#fff";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.drawImage(img, sx, sy, sw, sh, 0, 0, canvas.width, canvas.height);
+    return canvasToJpegFile(canvas, "bukti-chat-crop-admin.jpg");
+  }
+  async function compressReplacementFile(file){
+    if (!file) throw new Error("Pilih foto pengganti dulu.");
+    if (["image/jpeg", "image/png", "image/webp"].indexOf(file.type) === -1) {
+      throw new Error("Foto pengganti harus JPEG, PNG, atau WebP.");
+    }
+    if (file.size > 15 * 1024 * 1024) throw new Error("Foto pengganti maksimal 15 MB sebelum dikompres.");
+    var url = URL.createObjectURL(file);
+    try {
+      var img = new Image();
+      img.src = url;
+      await waitImageLoad(img);
+      var scale = Math.min(1, 1400 / img.naturalWidth, 4200 / img.naturalHeight);
+      var canvas = document.createElement("canvas");
+      canvas.width = Math.max(1, Math.round(img.naturalWidth * scale));
+      canvas.height = Math.max(1, Math.round(img.naturalHeight * scale));
+      var ctx = canvas.getContext("2d");
+      ctx.fillStyle = "#fff";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+      return await canvasToJpegFile(canvas, "bukti-chat-pengganti-admin.jpg");
+    } finally {
+      URL.revokeObjectURL(url);
+    }
+  }
+  function updateCardProofSize(review){
+    if (!review || !review.id) return;
+    var card = listEl.querySelector('[data-review-id="' + CSS.escape(String(review.id)) + '"]');
+    if (!card) return;
+    var meta = card.querySelector("[data-meta]");
+    if (!meta || !review.proof_size) return;
+    var sizeText = "Bukti " + formatBytes(review.proof_size);
+    meta.textContent = /Bukti [^·]+$/.test(meta.textContent)
+      ? meta.textContent.replace(/Bukti [^·]+$/, sizeText)
+      : meta.textContent + " · " + sizeText;
+  }
+  async function uploadEditorProof(file, label){
+    if (!editor.id) throw new Error("Ulasan belum dipilih.");
+    if (editor.status === "approved" && !window.confirm(
+      "Ulasan ini sudah disetujui. Foto baru akan langsung tampil publik. Lanjutkan menyimpan " + label + "?"
+    )) return false;
+    editor.saving = true;
+    editorEl("saveCropBtn").disabled = true;
+    editorEl("saveReplacementBtn").disabled = true;
+    setEditorStatus("info", "Menyimpan foto bukti...");
+    try {
+      var form = new FormData();
+      form.append("proof", file);
+      var response = await apiFetch(
+        "/api/admin/reviews/" + encodeURIComponent(editor.id) + "/proof",
+        { method: "POST", body: form }
+      );
+      var data = await readJson(response);
+      if (data.review && data.review.status) editor.status = data.review.status;
+      editorEl("editorApprovedWarning").classList.toggle("show", editor.status === "approved");
+      updateCardProofSize(data.review);
+      editor.dirty = true;
+      await loadEditorBlob(file);
+      setEditorStatus("success", data.message || "Foto bukti berhasil diganti.");
+      setStatus(adminStatus, "success", data.message || "Foto bukti berhasil diganti.");
+      return true;
+    } finally {
+      editor.saving = false;
+      editorEl("saveCropBtn").disabled = false;
+      editorEl("saveReplacementBtn").disabled = !editor.replacementFile;
+    }
+  }
+
+  async function moderate(id, action, button){
+    var verb = action === "approve" ? "menyetujui" : "menolak";
+    if (!window.confirm("Yakin " + verb + " ulasan ini?")) return;
+    button.disabled = true;
+    try {
+      var response = await apiFetch(
+        "/api/admin/reviews/" + encodeURIComponent(id) + "/" + action,
+        { method: "POST" }
+      );
+      var data = await readJson(response);
+      setStatus(adminStatus, "success", data.message || "Status ulasan diperbarui.");
+      await loadReviews();
+    } catch (error) {
+      setStatus(adminStatus, "error", error.message || "Gagal memperbarui ulasan.");
+      button.disabled = false;
+    }
+  }
+
+  loginForm.addEventListener("submit", function(event){
+    event.preventDefault();
+    var value = tokenInput.value.trim();
+    if (!value) {
+      setStatus(loginStatus, "error", "Masukkan token admin dulu.");
+      tokenInput.focus();
+      return;
+    }
+    sessionStorage.setItem(TOKEN_KEY, value);
+    tokenInput.value = "";
+    setStatus(loginStatus, "", "");
+    showAdmin();
+    loadReviews();
+  });
+
+  tabs.forEach(function(tab){
+    tab.addEventListener("click", function(){
+      currentStatus = tab.getAttribute("data-status");
+      tabs.forEach(function(item){ item.classList.toggle("active", item === tab); });
+      loadReviews();
+    });
+  });
+
+  document.getElementById("refreshBtn").addEventListener("click", loadReviews);
+  document.getElementById("logoutBtn").addEventListener("click", function(){
+    sessionStorage.removeItem(TOKEN_KEY);
+    closeEditor();
+    cleanupEditorUrls();
+    listEl.innerHTML = "";
+    showLogin("");
+    setStatus(loginStatus, "success", "Sudah logout dari tab ini.");
+  });
+
+  listEl.addEventListener("click", function(event){
+    var button = event.target.closest("button[data-action]");
+    if (!button) return;
+    var id = button.getAttribute("data-id");
+    var action = button.getAttribute("data-action");
+    if (action === "proof") viewProof(id, button);
+    else if (action === "crop") openEditor(id, button.getAttribute("data-status"), button);
+    else moderate(id, action, button);
+  });
+
+
+  ["cropTop", "cropBottom", "cropLeft", "cropRight"].forEach(function(id){
+    editorEl(id).addEventListener("input", function(){ setCropFromSliders(id); });
+  });
+  document.querySelectorAll("[data-preset]").forEach(function(button){
+    button.addEventListener("click", function(){
+      var preset = button.getAttribute("data-preset");
+      if (preset === "top") editor.crop = { x: 0, y: 0.15, w: 1, h: 0.85 };
+      else if (preset === "bottom") editor.crop = { x: 0, y: 0, w: 1, h: 0.85 };
+      else editor.crop = { x: 0, y: 0, w: 1, h: 1 };
+      syncCropUI();
+    });
+  });
+
+  editorEl("cropBox").addEventListener("pointerdown", function(event){
+    var stage = editorEl("cropStage");
+    var rect = stage.getBoundingClientRect();
+    var handle = event.target.closest("[data-handle]");
+    cropDrag = {
+      mode: handle ? handle.getAttribute("data-handle") : "move",
+      startX: event.clientX,
+      startY: event.clientY,
+      rect: rect,
+      crop: { x: editor.crop.x, y: editor.crop.y, w: editor.crop.w, h: editor.crop.h }
+    };
+    event.preventDefault();
+    if (editorEl("cropBox").setPointerCapture) {
+      try { editorEl("cropBox").setPointerCapture(event.pointerId); } catch (e) {}
+    }
+  });
+  window.addEventListener("pointermove", function(event){
+    if (!cropDrag) return;
+    var dx = (event.clientX - cropDrag.startX) / cropDrag.rect.width;
+    var dy = (event.clientY - cropDrag.startY) / cropDrag.rect.height;
+    var start = cropDrag.crop;
+    var c = { x: start.x, y: start.y, w: start.w, h: start.h };
+    if (cropDrag.mode === "move") {
+      c.x = start.x + dx;
+      c.y = start.y + dy;
+    } else {
+      var left = start.x;
+      var top = start.y;
+      var right = start.x + start.w;
+      var bottom = start.y + start.h;
+      if (cropDrag.mode.indexOf("w") !== -1) left = clamp(start.x + dx, 0, right - 0.08);
+      if (cropDrag.mode.indexOf("e") !== -1) right = clamp(start.x + start.w + dx, left + 0.08, 1);
+      if (cropDrag.mode.indexOf("n") !== -1) top = clamp(start.y + dy, 0, bottom - 0.08);
+      if (cropDrag.mode.indexOf("s") !== -1) bottom = clamp(start.y + start.h + dy, top + 0.08, 1);
+      c = { x: left, y: top, w: right - left, h: bottom - top };
+    }
+    editor.crop = c;
+    syncCropUI();
+    event.preventDefault();
+  }, { passive: false });
+  window.addEventListener("pointerup", function(){ cropDrag = null; });
+  window.addEventListener("pointercancel", function(){ cropDrag = null; });
+
+  editorEl("replacementFile").addEventListener("change", function(event){
+    var file = event.target.files && event.target.files[0];
+    if (editor.replacementUrl) URL.revokeObjectURL(editor.replacementUrl);
+    editor.replacementUrl = "";
+    editor.replacementFile = null;
+    var preview = editorEl("replacementPreview");
+    preview.removeAttribute("src");
+    preview.classList.remove("show");
+    editorEl("saveReplacementBtn").disabled = true;
+    if (!file) return;
+    if (["image/jpeg", "image/png", "image/webp"].indexOf(file.type) === -1) {
+      setEditorStatus("error", "Foto pengganti harus JPEG, PNG, atau WebP.");
+      event.target.value = "";
+      return;
+    }
+    if (file.size > 15 * 1024 * 1024) {
+      setEditorStatus("error", "Foto pengganti maksimal 15 MB sebelum dikompres.");
+      event.target.value = "";
+      return;
+    }
+    editor.replacementFile = file;
+    editor.replacementUrl = URL.createObjectURL(file);
+    preview.src = editor.replacementUrl;
+    preview.classList.add("show");
+    editorEl("saveReplacementBtn").disabled = false;
+    setEditorStatus("info", "Foto pengganti siap. Periksa pratinjau, lalu klik Simpan Foto Pengganti.");
+  });
+
+  editorEl("saveCropBtn").addEventListener("click", async function(){
+    try {
+      var file = await makeCropFile();
+      await uploadEditorProof(file, "foto hasil crop");
+    } catch (error) {
+      setEditorStatus("error", error.message || "Gagal menyimpan foto hasil crop.");
+    }
+  });
+  editorEl("saveReplacementBtn").addEventListener("click", async function(){
+    try {
+      var file = await compressReplacementFile(editor.replacementFile);
+      await uploadEditorProof(file, "foto pengganti");
+    } catch (error) {
+      setEditorStatus("error", error.message || "Gagal menyimpan foto pengganti.");
+    }
+  });
+  editorEl("closeEditorBtn").addEventListener("click", closeEditor);
+  editorEl("editorDialog").addEventListener("close", function(){
+    var wasDirty = editor.dirty;
+    cleanupEditorUrls();
+    editor.id = "";
+    editor.status = "";
+    editor.dirty = false;
+    cropDrag = null;
+    if (wasDirty && token()) loadReviews();
+  });
+
+  document.getElementById("closeProofBtn").addEventListener("click", function(){
+    document.getElementById("proofDialog").close();
+  });
+
+  if (token()) {
+    showAdmin();
+    loadReviews();
+  }
+})();
+</script>
+</body>
+</html>

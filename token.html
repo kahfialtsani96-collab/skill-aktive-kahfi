@@ -195,6 +195,91 @@
   }
   .note-wide strong{color:var(--gold2)}
 
+  /* rating pembeli */
+  .reviews-layout{display:grid;grid-template-columns:1fr;gap:16px;align-items:start}
+  .review-panel{
+    border-radius:var(--radius);padding:24px 22px;
+    background:linear-gradient(165deg,var(--panel2),var(--panel) 65%);
+    border:1px solid var(--line-soft);
+  }
+  .review-summary{text-align:center;border-color:var(--line)}
+  .review-average{font-size:52px;line-height:1;font-weight:800;color:var(--gold2)}
+  .review-stars-display{font-size:30px;letter-spacing:4px;color:var(--gold);line-height:1.25;margin:8px 0 4px}
+  .review-count{margin:0;color:var(--muted);font-weight:700}
+  .review-empty{
+    margin-top:18px;padding:18px;border:1px dashed var(--line);border-radius:16px;
+    background:rgba(212,175,55,.06);color:var(--muted);font-size:14.5px;
+  }
+  .review-list{display:grid;gap:12px;margin-top:16px;text-align:left}
+  .review-card{padding:18px;border-radius:16px;background:rgba(255,255,255,.035);border:1px solid var(--line-soft)}
+  .review-card-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+  .review-name{font-weight:800;overflow-wrap:anywhere}
+  .review-badge{
+    padding:3px 9px;border-radius:999px;background:rgba(16,185,129,.16);color:var(--emerald2);
+    border:1px solid rgba(52,211,153,.35);font-size:11.5px;font-weight:800;
+  }
+  .review-card-stars{color:var(--gold);letter-spacing:2px;font-size:18px;margin:6px 0 2px}
+  .review-meta{color:var(--muted2);font-size:13px;margin:0 0 8px}
+  .review-comment{margin:0;color:var(--muted);overflow-wrap:anywhere;white-space:pre-line}
+  .review-proof{display:block;margin-top:14px;border-radius:14px;overflow:hidden;border:1px solid var(--line-soft);background:rgba(0,0,0,.25)}
+  .review-proof img{display:block;width:100%;max-height:320px;object-fit:cover}
+  .review-proof span{display:block;padding:9px 12px;color:var(--gold2);font-size:13px;font-weight:800}
+  .review-form h3{margin:0 0 6px;font-size:24px}
+  .review-form-intro{margin:0 0 20px;color:var(--muted);font-size:14.5px}
+  .field{margin-bottom:18px}
+  .field label,.field legend{display:block;font-weight:800;margin-bottom:8px;font-size:15px}
+  .field .hint{color:var(--muted2);font-size:13px;margin:-2px 0 9px}
+  .field input[type="text"],.field select,.field textarea{
+    width:100%;min-height:52px;padding:13px 14px;border-radius:14px;
+    border:1px solid rgba(255,255,255,.16);background:rgba(0,0,0,.28);color:var(--text);
+    font:inherit;font-size:16px;outline:none;
+  }
+  .field textarea{min-height:118px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,175,55,.18)}
+  .field [aria-invalid="true"]{border-color:#f87171!important}
+  .field-error{display:none;margin:8px 0 0;color:#fca5a5;font-size:13.5px;font-weight:700}
+  .field-error.show{display:block}
+  fieldset.field{border:0;padding:0}
+  .star-rating{display:flex;gap:6px;flex-wrap:wrap}
+  .star-btn{
+    width:52px;height:52px;border-radius:14px;border:1px solid rgba(255,255,255,.14);
+    background:rgba(0,0,0,.24);color:#64766c;font-size:34px;line-height:1;cursor:pointer;
+    display:grid;place-items:center;-webkit-tap-highlight-color:transparent;
+  }
+  .star-btn:hover,.star-btn:focus-visible{border-color:var(--gold);outline:none;box-shadow:0 0 0 3px rgba(212,175,55,.18)}
+  .star-btn.active{color:var(--gold);background:rgba(212,175,55,.12);border-color:var(--gold)}
+  .rating-value{color:var(--gold2);font-weight:800;margin:8px 0 0;min-height:24px}
+  .file-box{
+    border:1.5px dashed rgba(212,175,55,.45);border-radius:16px;padding:16px;
+    background:rgba(212,175,55,.05);
+  }
+  .file-box input[type="file"]{width:100%;min-height:48px;color:var(--muted);font:inherit;font-size:15px}
+  .file-preview{display:none;margin-top:14px;align-items:center;gap:14px}
+  .file-preview.show{display:flex}
+  .file-preview img{width:76px;height:76px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+  .file-name{color:var(--muted);font-size:13.5px;overflow-wrap:anywhere}
+  .privacy-note{
+    margin:14px 0 0;padding:13px 14px;border-radius:13px;background:rgba(34,197,94,.10);
+    border:1px solid rgba(52,211,153,.28);color:#bbf7d0;font-size:13.5px;
+  }
+  .consent{display:flex;gap:12px;align-items:flex-start;cursor:pointer;color:var(--muted);font-size:14px}
+  .consent input{flex:none;width:24px;height:24px;margin-top:1px;accent-color:var(--emerald)}
+  .review-submit{
+    width:100%;min-height:56px;border:0;border-radius:14px;cursor:pointer;
+    background:linear-gradient(180deg,#2bd465,var(--wa-dark));color:#fff;
+    font:inherit;font-size:16px;font-weight:800;box-shadow:0 10px 24px rgba(34,197,94,.28);
+  }
+  .review-submit:active{transform:scale(.99)}
+  .review-submit:disabled{opacity:.6;cursor:wait}
+  .review-status{display:none;margin-top:16px;padding:14px;border-radius:14px;font-size:14px;font-weight:700}
+  .review-status.show{display:block}
+  .review-status.success{background:rgba(16,185,129,.14);border:1px solid rgba(52,211,153,.4);color:#bbf7d0}
+  .review-status.error{background:rgba(248,113,113,.12);border:1px solid rgba(248,113,113,.4);color:#fecaca}
+  @media (min-width:900px){
+    .reviews-layout{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr)}
+    .review-panel{padding:28px}
+  }
+
   /* faq */
   .faq{max-width:760px;margin:0 auto;display:grid;gap:12px}
   details{
@@ -423,6 +508,106 @@
     <p class="note-wide reveal">Mau order paket besar? <strong>Cek slot dulu sebelum order</strong> — kirim kode/link referral kamu di WhatsApp, nanti dibantu cekkan.</p>
   </section>
 
+  <section id="rating">
+    <div class="sec-head reveal">
+      <h2>Rating <span class="gold">Pembeli</span></h2>
+      <p>Ulasan dan potongan bukti chat hanya tampil setelah admin memverifikasi. Sembunyikan nomor dan data pribadi pada screenshot.</p>
+      <div class="rule"></div>
+    </div>
+
+    <div class="reviews-layout">
+      <div class="review-panel review-summary reveal" aria-labelledby="reviewSummaryTitle">
+        <h3 id="reviewSummaryTitle" class="sr-only" style="position:absolute;left:-9999px">Ringkasan rating pembeli</h3>
+        <div class="review-average" id="reviewAverage">—</div>
+        <div class="review-stars-display" id="reviewStarsDisplay" aria-label="Belum ada rating">☆☆☆☆☆</div>
+        <p class="review-count" id="reviewCount">0 ulasan terverifikasi</p>
+        <div class="review-empty" id="reviewEmpty">
+          Belum ada ulasan terverifikasi yang tampil. Jadi pembeli pertama yang berbagi pengalaman.
+        </div>
+        <div class="review-list" id="reviewList" aria-live="polite"></div>
+      </div>
+
+      <div class="review-panel review-form reveal">
+        <h3>Tulis Komentar</h3>
+        <p class="review-form-intro">Sudah beli refill dari kami? Isi form dan unggah screenshot bukti chat/order langsung di web ini. Komentar tampil setelah diverifikasi admin.</p>
+
+        <form id="reviewForm" novalidate>
+          <div class="field">
+            <label for="reviewName">Nama *</label>
+            <input id="reviewName" name="name" type="text" autocomplete="name" maxlength="60"
+                   placeholder="Nama yang akan tampil di ulasan" aria-describedby="reviewNameError">
+            <p class="field-error" id="reviewNameError" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="reviewPackage">Paket yang dibeli *</label>
+            <select id="reviewPackage" name="package" aria-describedby="reviewPackageError">
+              <option value="">Pilih paket</option>
+              <option value="1B">1B</option>
+              <option value="5B">5B</option>
+              <option value="10B">10B</option>
+              <option value="30B">30B</option>
+              <option value="Lainnya">Lainnya</option>
+            </select>
+            <p class="field-error" id="reviewPackageError" role="alert"></p>
+          </div>
+
+          <fieldset class="field">
+            <legend>Rating bintang *</legend>
+            <div class="star-rating" id="starRating" role="radiogroup" aria-label="Pilih rating 1 sampai 5 bintang" aria-describedby="reviewRatingError">
+              <button class="star-btn" type="button" role="radio" aria-checked="false" aria-label="1 bintang" data-rating="1">★</button>
+              <button class="star-btn" type="button" role="radio" aria-checked="false" aria-label="2 bintang" data-rating="2">★</button>
+              <button class="star-btn" type="button" role="radio" aria-checked="false" aria-label="3 bintang" data-rating="3">★</button>
+              <button class="star-btn" type="button" role="radio" aria-checked="false" aria-label="4 bintang" data-rating="4">★</button>
+              <button class="star-btn" type="button" role="radio" aria-checked="false" aria-label="5 bintang" data-rating="5">★</button>
+            </div>
+            <p class="rating-value" id="ratingValue" aria-live="polite">Belum memilih rating</p>
+            <p class="field-error" id="reviewRatingError" role="alert"></p>
+          </fieldset>
+
+          <div class="field">
+            <label for="reviewComment">Komentar *</label>
+            <textarea id="reviewComment" name="comment" maxlength="600"
+                      placeholder="Ceritakan pengalamanmu, misalnya proses refill dan buktinya."
+                      aria-describedby="reviewCommentHint reviewCommentError"></textarea>
+            <p class="hint" id="reviewCommentHint">Minimal 5 karakter, maksimal 600 karakter.</p>
+            <p class="field-error" id="reviewCommentError" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="reviewProof">Screenshot bukti chat/order dengan admin *</label>
+            <p class="hint">Upload potongan screenshot bukti chat/order. Sembunyikan nomor WhatsApp, kode/link referral, data pembayaran, dan data pribadi lain. Bukti yang disetujui admin akan ditampilkan publik bersama komentar. Gambar JPEG, PNG, atau WebP; foto besar otomatis dikompres di browser.</p>
+            <div class="file-box">
+              <input id="reviewProof" name="proof" type="file" accept="image/jpeg,image/png,image/webp" aria-describedby="reviewProofError">
+              <div class="file-preview" id="filePreview">
+                <img id="filePreviewImg" alt="Pratinjau screenshot bukti chat/order">
+                <div class="file-name" id="fileName"></div>
+              </div>
+            </div>
+            <p class="field-error" id="reviewProofError" role="alert"></p>
+            <p class="privacy-note"><strong>Penting:</strong> upload potongan screenshot saja dan pastikan nomor WhatsApp, kode/link referral, data pembayaran, serta data pribadi lain tidak terlihat. Bukti yang disetujui admin akan ditampilkan publik bersama komentar.</p>
+          </div>
+
+          <div class="field">
+            <label class="consent" for="reviewConsent">
+              <input id="reviewConsent" name="consent" type="checkbox" aria-describedby="reviewConsentError">
+              <span>Saya setuju nama, paket, rating, komentar, dan potongan bukti chat/order saya ditampilkan publik di web setelah diverifikasi admin. Saya sudah menyembunyikan nomor WhatsApp, kode/link referral, data pembayaran, dan data pribadi lain dari screenshot. *</span>
+            </label>
+            <p class="field-error" id="reviewConsentError" role="alert"></p>
+          </div>
+
+          <div class="field" aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden">
+            <label for="reviewWebsite">Website</label>
+            <input id="reviewWebsite" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <button class="review-submit" id="reviewSubmit" type="submit">Kirim Komentar</button>
+          <div class="review-status" id="reviewStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
   <section id="faq">
     <div class="sec-head reveal">
       <h2>Sering <span class="gold">Ditanyakan</span></h2>
@@ -518,6 +703,364 @@
   } else {
     revealEls.forEach(function(el){ el.classList.add('in'); });
   }
+})();
+</script>
+<script>
+(function(){
+  "use strict";
+
+  // Ganti sesudah Worker dideploy, contoh hasil deploy Cloudflare Workers.
+  // Nilai ini harus sama dengan REVIEW_API_BASE di admin.html.
+  var REVIEW_API_BASE = "https://token-muse-id-reviews.kahfi-altsani96.workers.dev";
+
+  function apiBase(){
+    return REVIEW_API_BASE.replace(/\/+$/, "");
+  }
+  function apiReady(){
+    return REVIEW_API_BASE && REVIEW_API_BASE.indexOf("REPLACE") === -1;
+  }
+  function escapeHtml(value){
+    return String(value == null ? "" : value)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#039;");
+  }
+  function starText(rating){
+    var full = Math.max(0, Math.min(5, Math.round(Number(rating) || 0)));
+    return "★★★★★".slice(0, full) + "☆☆☆☆☆".slice(0, 5 - full);
+  }
+  function formatDate(value){
+    if (!value) return "";
+    var date = new Date(value);
+    if (isNaN(date.getTime())) return String(value);
+    return date.toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
+  }
+
+  var averageEl = document.getElementById("reviewAverage");
+  var starsEl = document.getElementById("reviewStarsDisplay");
+  var countEl = document.getElementById("reviewCount");
+  var emptyEl = document.getElementById("reviewEmpty");
+  var listEl = document.getElementById("reviewList");
+
+  function renderReviews(reviews, emptyMessage){
+    reviews = (reviews || []).filter(function(review){
+      return review && review.name && review.comment &&
+        Number(review.rating) >= 1 && Number(review.rating) <= 5;
+    });
+
+    if (!reviews.length) {
+      averageEl.textContent = "—";
+      starsEl.textContent = "☆☆☆☆☆";
+      starsEl.setAttribute("aria-label", "Belum ada rating");
+      countEl.textContent = "0 ulasan terverifikasi";
+      emptyEl.textContent = emptyMessage ||
+        "Belum ada ulasan terverifikasi yang tampil. Jadi pembeli pertama yang berbagi pengalaman.";
+      emptyEl.hidden = false;
+      listEl.innerHTML = "";
+      return;
+    }
+
+    var total = reviews.reduce(function(sum, review){ return sum + Number(review.rating); }, 0);
+    var average = total / reviews.length;
+    averageEl.textContent = average.toFixed(1).replace(".", ",");
+    starsEl.textContent = starText(average);
+    starsEl.setAttribute("aria-label", "Rata-rata rating " + average.toFixed(1).replace(".", ",") + " dari 5 bintang");
+    countEl.textContent = reviews.length + " ulasan terverifikasi";
+    emptyEl.hidden = true;
+
+    listEl.innerHTML = reviews.map(function(review){
+      var meta = [];
+      if (review.package) meta.push("Paket " + review.package);
+      var date = formatDate(review.approved_at || review.created_at);
+      if (date) meta.push(date);
+      return '<article class="review-card">' +
+        '<div class="review-card-head">' +
+          '<span class="review-name">' + escapeHtml(review.name) + '</span>' +
+          '<span class="review-badge">✓ Pembeli terverifikasi</span>' +
+        '</div>' +
+        '<div class="review-card-stars" aria-label="Rating ' + escapeHtml(review.rating) + ' dari 5 bintang">' + starText(review.rating) + '</div>' +
+        (meta.length ? '<p class="review-meta">' + escapeHtml(meta.join(" · ")) + '</p>' : '') +
+        '<p class="review-comment">' + escapeHtml(review.comment) + '</p>' +
+        (review.proof_url ?
+          '<a class="review-proof" href="' + escapeHtml(review.proof_url) + '" target="_blank" rel="noopener noreferrer" aria-label="Perbesar potongan bukti chat/order pembeli terverifikasi">' +
+            '<img src="' + escapeHtml(review.proof_url) + '" alt="Potongan bukti chat/order dari pembeli terverifikasi" loading="lazy">' +
+            '<span>Lihat bukti chat/order</span></a>' : '') +
+      '</article>';
+    }).join("");
+  }
+
+  async function loadReviews(){
+    if (!apiReady()) {
+      renderReviews([], "Fitur rating langsung sedang disiapkan. Belum ada ulasan yang ditampilkan.");
+      return;
+    }
+    emptyEl.textContent = "Memuat ulasan terverifikasi...";
+    emptyEl.hidden = false;
+    try {
+      var response = await fetch(apiBase() + "/api/reviews", {
+        headers: { "Accept": "application/json" }
+      });
+      var data = null;
+      try { data = await response.json(); } catch (e) {}
+      if (!response.ok) throw new Error((data && data.message) || "Gagal memuat ulasan.");
+      renderReviews(data.reviews || []);
+    } catch (error) {
+      renderReviews([], "Ulasan belum bisa dimuat saat ini. Silakan coba lagi sebentar lagi.");
+    }
+  }
+  loadReviews();
+
+  var form = document.getElementById("reviewForm");
+  var nameInput = document.getElementById("reviewName");
+  var packageInput = document.getElementById("reviewPackage");
+  var commentInput = document.getElementById("reviewComment");
+  var proofInput = document.getElementById("reviewProof");
+  var consentInput = document.getElementById("reviewConsent");
+  var websiteInput = document.getElementById("reviewWebsite");
+  var submitButton = document.getElementById("reviewSubmit");
+  var ratingGroup = document.getElementById("starRating");
+  var starButtons = Array.prototype.slice.call(ratingGroup.querySelectorAll(".star-btn"));
+  var ratingValue = document.getElementById("ratingValue");
+  var statusEl = document.getElementById("reviewStatus");
+  var filePreview = document.getElementById("filePreview");
+  var filePreviewImg = document.getElementById("filePreviewImg");
+  var fileName = document.getElementById("fileName");
+  var selectedRating = 0;
+  var previewUrl = "";
+
+  function setError(input, errorId, message){
+    var errorEl = document.getElementById(errorId);
+    errorEl.textContent = message || "";
+    errorEl.classList.toggle("show", Boolean(message));
+    if (input) input.setAttribute("aria-invalid", message ? "true" : "false");
+    return !message;
+  }
+  function validateName(){
+    var length = nameInput.value.trim().length;
+    return setError(nameInput, "reviewNameError",
+      length >= 2 && length <= 60 ? "" : "Isi nama 2 sampai 60 karakter.");
+  }
+  function validatePackage(){
+    return setError(packageInput, "reviewPackageError",
+      packageInput.value ? "" : "Pilih paket yang kamu beli.");
+  }
+  function validateRating(){
+    var ok = selectedRating >= 1 && selectedRating <= 5;
+    ratingGroup.setAttribute("aria-invalid", ok ? "false" : "true");
+    return setError(null, "reviewRatingError", ok ? "" : "Pilih rating bintang 1 sampai 5.");
+  }
+  function validateComment(){
+    var length = commentInput.value.trim().length;
+    return setError(commentInput, "reviewCommentError",
+      length >= 5 && length <= 600 ? "" : "Isi komentar 5 sampai 600 karakter.");
+  }
+  function validateProof(){
+    var file = proofInput.files && proofInput.files[0];
+    var message = "";
+    if (!file) message = "Pilih screenshot bukti chat/order dengan admin.";
+    else if (["image/jpeg", "image/png", "image/webp"].indexOf(file.type) === -1) {
+      message = "File bukti harus gambar JPEG, PNG, atau WebP.";
+    } else if (file.size > 15 * 1024 * 1024) {
+      message = "File asli terlalu besar. Pilih screenshot maksimal 15 MB, nanti dikompres otomatis.";
+    }
+    return setError(proofInput, "reviewProofError", message);
+  }
+  function validateConsent(){
+    return setError(consentInput, "reviewConsentError",
+      consentInput.checked ? "" : "Centang persetujuan dulu agar ulasan bisa diverifikasi dan ditampilkan.");
+  }
+
+  function chooseRating(value, focusButton){
+    selectedRating = value;
+    starButtons.forEach(function(button){
+      var buttonRating = Number(button.getAttribute("data-rating"));
+      button.classList.toggle("active", buttonRating <= selectedRating);
+      button.setAttribute("aria-checked", buttonRating === selectedRating ? "true" : "false");
+    });
+    ratingValue.textContent = selectedRating ? selectedRating + " dari 5 bintang" : "Belum memilih rating";
+    validateRating();
+    if (focusButton && selectedRating) starButtons[selectedRating - 1].focus();
+  }
+
+  starButtons.forEach(function(button){
+    button.addEventListener("click", function(){
+      chooseRating(Number(button.getAttribute("data-rating")), false);
+    });
+    button.addEventListener("keydown", function(event){
+      var current = Number(button.getAttribute("data-rating"));
+      if (event.key === "ArrowRight" || event.key === "ArrowDown") {
+        event.preventDefault();
+        chooseRating(Math.min(5, current + 1), true);
+      } else if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
+        event.preventDefault();
+        chooseRating(Math.max(1, current - 1), true);
+      }
+    });
+  });
+
+  nameInput.addEventListener("input", validateName);
+  packageInput.addEventListener("change", validatePackage);
+  commentInput.addEventListener("input", validateComment);
+  consentInput.addEventListener("change", validateConsent);
+
+  proofInput.addEventListener("change", function(){
+    var file = proofInput.files && proofInput.files[0];
+    if (previewUrl) URL.revokeObjectURL(previewUrl);
+    previewUrl = "";
+    filePreview.classList.remove("show");
+    filePreviewImg.removeAttribute("src");
+    fileName.textContent = "";
+
+    if (file && ["image/jpeg", "image/png", "image/webp"].indexOf(file.type) !== -1 &&
+        file.size <= 15 * 1024 * 1024) {
+      previewUrl = URL.createObjectURL(file);
+      filePreviewImg.src = previewUrl;
+      fileName.textContent = file.name + " (" + Math.max(1, Math.round(file.size / 1024)) +
+        " KB) — akan dikompres otomatis sebelum dikirim.";
+      filePreview.classList.add("show");
+    }
+    validateProof();
+  });
+
+  function canvasToBlob(canvas, quality){
+    return new Promise(function(resolve){
+      canvas.toBlob(resolve, "image/jpeg", quality);
+    });
+  }
+
+  async function loadBitmap(file){
+    if ("createImageBitmap" in window) {
+      try { return await createImageBitmap(file); } catch (e) {}
+    }
+    return new Promise(function(resolve, reject){
+      var url = URL.createObjectURL(file);
+      var image = new Image();
+      image.onload = function(){
+        URL.revokeObjectURL(url);
+        resolve(image);
+      };
+      image.onerror = function(){
+        URL.revokeObjectURL(url);
+        reject(new Error("Gambar bukti tidak bisa dibaca browser."));
+      };
+      image.src = url;
+    });
+  }
+
+  async function compressProof(file){
+    var bitmap = await loadBitmap(file);
+    var sourceWidth = bitmap.width || bitmap.naturalWidth;
+    var sourceHeight = bitmap.height || bitmap.naturalHeight;
+    if (!sourceWidth || !sourceHeight) throw new Error("Ukuran gambar bukti tidak terbaca.");
+
+    var scale = Math.min(1, 1400 / sourceWidth);
+    var width = Math.max(1, Math.round(sourceWidth * scale));
+    var height = Math.max(1, Math.round(sourceHeight * scale));
+    var canvas = document.createElement("canvas");
+    canvas.width = width;
+    canvas.height = height;
+    var context = canvas.getContext("2d");
+    context.fillStyle = "#ffffff";
+    context.fillRect(0, 0, width, height);
+    context.drawImage(bitmap, 0, 0, width, height);
+    if (bitmap.close) bitmap.close();
+
+    var qualities = [0.84, 0.74, 0.64, 0.54, 0.44, 0.36];
+    var blob = null;
+    for (var i = 0; i < qualities.length; i += 1) {
+      blob = await canvasToBlob(canvas, qualities[i]);
+      if (blob && blob.size <= 1.2 * 1024 * 1024) break;
+    }
+    if (!blob) throw new Error("Browser gagal mengompres gambar bukti.");
+    if (blob.size > 1.5 * 1024 * 1024) {
+      throw new Error("Screenshot masih terlalu besar sesudah dikompres. Crop bagian chat pentingnya lalu coba lagi.");
+    }
+    return new File([blob], "bukti-chat.jpg", { type: "image/jpeg" });
+  }
+
+  function resetForm(){
+    form.reset();
+    chooseRating(0, false);
+    ratingValue.textContent = "Belum memilih rating";
+    if (previewUrl) URL.revokeObjectURL(previewUrl);
+    previewUrl = "";
+    filePreview.classList.remove("show");
+    filePreviewImg.removeAttribute("src");
+    fileName.textContent = "";
+    ["reviewNameError","reviewPackageError","reviewRatingError","reviewCommentError",
+     "reviewProofError","reviewConsentError"].forEach(function(id){
+      var el = document.getElementById(id);
+      el.textContent = "";
+      el.classList.remove("show");
+    });
+  }
+
+  form.addEventListener("submit", async function(event){
+    event.preventDefault();
+    statusEl.className = "review-status";
+    statusEl.textContent = "";
+
+    var checks = [
+      { ok: validateName(), focus: nameInput },
+      { ok: validatePackage(), focus: packageInput },
+      { ok: validateRating(), focus: starButtons[0] },
+      { ok: validateComment(), focus: commentInput },
+      { ok: validateProof(), focus: proofInput },
+      { ok: validateConsent(), focus: consentInput }
+    ];
+    var firstInvalid = checks.filter(function(check){ return !check.ok; })[0];
+    if (firstInvalid) {
+      statusEl.className = "review-status error show";
+      statusEl.textContent = "Ada kolom yang belum benar. Periksa pesan merah di bawah kolom, lalu coba lagi.";
+      firstInvalid.focus.focus();
+      return;
+    }
+
+    if (!apiReady()) {
+      statusEl.className = "review-status error show";
+      statusEl.textContent = "Fitur kirim komentar langsung belum aktif karena server rating belum dideploy. Coba lagi nanti.";
+      return;
+    }
+
+    submitButton.disabled = true;
+    submitButton.textContent = "Mengompres bukti & mengirim...";
+    try {
+      var proofFile = await compressProof(proofInput.files[0]);
+      var data = new FormData();
+      data.append("name", nameInput.value.trim());
+      data.append("package", packageInput.value);
+      data.append("rating", String(selectedRating));
+      data.append("comment", commentInput.value.trim());
+      data.append("consent", "true");
+      data.append("website", websiteInput ? websiteInput.value : "");
+      data.append("proof", proofFile);
+
+      var response = await fetch(apiBase() + "/api/reviews", {
+        method: "POST",
+        body: data,
+        headers: { "Accept": "application/json" }
+      });
+      var result = null;
+      try { result = await response.json(); } catch (e) {}
+      if (!response.ok) {
+        throw new Error((result && result.message) || "Komentar gagal dikirim. Coba lagi sebentar lagi.");
+      }
+
+      resetForm();
+      statusEl.className = "review-status success show";
+      statusEl.textContent = "Terima kasih. Komentar dan bukti chat sudah masuk dan menunggu verifikasi admin. Setelah disetujui, komentar akan tampil di web.";
+    } catch (error) {
+      statusEl.className = "review-status error show";
+      statusEl.textContent = error && error.message
+        ? error.message
+        : "Komentar gagal dikirim. Periksa koneksi internet lalu coba lagi.";
+    } finally {
+      submitButton.disabled = false;
+      submitButton.textContent = "Kirim Komentar";
+    }
+  });
 })();
 </script>
 </body>

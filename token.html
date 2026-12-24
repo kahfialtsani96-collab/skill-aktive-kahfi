@@ -195,89 +195,133 @@
   }
   .note-wide strong{color:var(--gold2)}
 
-  /* rating pembeli */
-  .reviews-layout{display:grid;grid-template-columns:1fr;gap:16px;align-items:start}
+  /* rating pembeli — ringkas */
+  #rating{padding-top:34px}
+  #rating .sec-head{margin-bottom:18px}
+  .reviews-shell{max-width:980px;margin:0 auto}
   .review-panel{
-    border-radius:var(--radius);padding:24px 22px;
+    border-radius:var(--radius);padding:20px;
     background:linear-gradient(165deg,var(--panel2),var(--panel) 65%);
     border:1px solid var(--line-soft);
   }
-  .review-summary{text-align:center;border-color:var(--line)}
-  .review-average{font-size:52px;line-height:1;font-weight:800;color:var(--gold2)}
-  .review-stars-display{font-size:30px;letter-spacing:4px;color:var(--gold);line-height:1.25;margin:8px 0 4px}
-  .review-count{margin:0;color:var(--muted);font-weight:700}
-  .review-empty{
-    margin-top:18px;padding:18px;border:1px dashed var(--line);border-radius:16px;
-    background:rgba(212,175,55,.06);color:var(--muted);font-size:14.5px;
+  .review-toolbar{
+    display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
+    padding:14px 16px;border-radius:16px;border:1px solid var(--line-soft);
+    background:linear-gradient(165deg,var(--panel2),var(--panel) 65%);
   }
-  .review-list{display:grid;gap:12px;margin-top:16px;text-align:left}
-  .review-card{padding:18px;border-radius:16px;background:rgba(255,255,255,.035);border:1px solid var(--line-soft)}
-  .review-card-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+  .review-score{display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+  .review-average{font-size:34px;line-height:1;font-weight:800;color:var(--gold2)}
+  .review-stars-display{font-size:21px;letter-spacing:2px;color:var(--gold);line-height:1}
+  .review-count{margin:0;color:var(--muted);font-size:14px;font-weight:700}
+  .review-write-btn,.review-more-btn,.review-readmore{
+    font:inherit;font-weight:800;cursor:pointer;border-radius:999px;
+  }
+  .review-write-btn{
+    min-height:44px;padding:10px 17px;border:1px solid rgba(212,175,55,.55);
+    background:rgba(212,175,55,.12);color:var(--gold2);
+  }
+  .review-write-btn:hover,.review-write-btn:focus-visible{border-color:var(--gold);outline:none;box-shadow:0 0 0 3px rgba(212,175,55,.16)}
+  .review-empty{
+    margin-top:12px;padding:14px;border:1px dashed var(--line);border-radius:14px;
+    background:rgba(212,175,55,.06);color:var(--muted);font-size:14px;text-align:center;
+  }
+  .review-list{display:grid;grid-template-columns:1fr;gap:10px;margin-top:12px;text-align:left}
+  .review-card{
+    display:grid;grid-template-columns:88px minmax(0,1fr);gap:13px;align-items:stretch;
+    padding:12px;border-radius:16px;background:rgba(255,255,255,.035);border:1px solid var(--line-soft);
+  }
+  .review-card.no-proof{grid-template-columns:minmax(0,1fr)}
+  .review-proof{display:block;min-height:112px;border-radius:12px;overflow:hidden;border:1px solid var(--line-soft);background:rgba(0,0,0,.25)}
+  .review-proof img{display:block;width:100%;height:100%;min-height:112px;object-fit:cover}
+  .review-card-body{min-width:0;align-self:center}
+  .review-card-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
   .review-name{font-weight:800;overflow-wrap:anywhere}
   .review-badge{
-    padding:3px 9px;border-radius:999px;background:rgba(16,185,129,.16);color:var(--emerald2);
-    border:1px solid rgba(52,211,153,.35);font-size:11.5px;font-weight:800;
+    padding:2px 8px;border-radius:999px;background:rgba(16,185,129,.16);color:var(--emerald2);
+    border:1px solid rgba(52,211,153,.35);font-size:11px;font-weight:800;white-space:nowrap;
   }
-  .review-card-stars{color:var(--gold);letter-spacing:2px;font-size:18px;margin:6px 0 2px}
-  .review-meta{color:var(--muted2);font-size:13px;margin:0 0 8px}
-  .review-comment{margin:0;color:var(--muted);overflow-wrap:anywhere;white-space:pre-line}
-  .review-proof{display:block;margin-top:14px;border-radius:14px;overflow:hidden;border:1px solid var(--line-soft);background:rgba(0,0,0,.25)}
-  .review-proof img{display:block;width:100%;max-height:320px;object-fit:cover}
-  .review-proof span{display:block;padding:9px 12px;color:var(--gold2);font-size:13px;font-weight:800}
-  .review-form h3{margin:0 0 6px;font-size:24px}
-  .review-form-intro{margin:0 0 20px;color:var(--muted);font-size:14.5px}
-  .field{margin-bottom:18px}
-  .field label,.field legend{display:block;font-weight:800;margin-bottom:8px;font-size:15px}
-  .field .hint{color:var(--muted2);font-size:13px;margin:-2px 0 9px}
+  .review-meta{color:var(--muted2);font-size:12.5px;margin:4px 0 6px}
+  .review-meta .review-card-stars{color:var(--gold);letter-spacing:1px;font-size:15px}
+  .review-comment{
+    margin:0;color:var(--muted);font-size:14.5px;line-height:1.5;overflow-wrap:anywhere;white-space:pre-line;
+    display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;
+  }
+  .review-card.expanded .review-comment{-webkit-line-clamp:unset;overflow:visible}
+  .review-readmore{margin-top:5px;padding:0;border:0;background:none;color:var(--gold2);font-size:13px}
+  .review-proof-link{display:inline-block;margin-top:6px;color:var(--gold2);font-size:12.5px;font-weight:800;text-decoration:none}
+  .review-more-btn{
+    display:block;margin:14px auto 0;min-height:44px;padding:10px 18px;
+    border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--text);
+  }
+  .review-more-btn[hidden]{display:none}
+  .review-form{margin-top:12px}
+  .review-form[hidden]{display:none}
+  .review-form h3{margin:0 0 4px;font-size:22px}
+  .review-form-intro{margin:0 0 16px;color:var(--muted);font-size:14px}
+  .review-form-grid{display:grid;grid-template-columns:1fr;gap:0 14px}
+  .field{margin-bottom:14px}
+  .field label,.field legend{display:block;font-weight:800;margin-bottom:7px;font-size:14.5px}
+  .field .hint{color:var(--muted2);font-size:12.5px;margin:-2px 0 8px}
   .field input[type="text"],.field select,.field textarea{
-    width:100%;min-height:52px;padding:13px 14px;border-radius:14px;
+    width:100%;min-height:48px;padding:11px 13px;border-radius:13px;
     border:1px solid rgba(255,255,255,.16);background:rgba(0,0,0,.28);color:var(--text);
     font:inherit;font-size:16px;outline:none;
   }
-  .field textarea{min-height:118px;resize:vertical}
+  .field textarea{min-height:92px;resize:vertical}
   .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,175,55,.18)}
   .field [aria-invalid="true"]{border-color:#f87171!important}
-  .field-error{display:none;margin:8px 0 0;color:#fca5a5;font-size:13.5px;font-weight:700}
+  .field-error{display:none;margin:7px 0 0;color:#fca5a5;font-size:13px;font-weight:700}
   .field-error.show{display:block}
   fieldset.field{border:0;padding:0}
   .star-rating{display:flex;gap:6px;flex-wrap:wrap}
   .star-btn{
-    width:52px;height:52px;border-radius:14px;border:1px solid rgba(255,255,255,.14);
-    background:rgba(0,0,0,.24);color:#64766c;font-size:34px;line-height:1;cursor:pointer;
+    width:46px;height:46px;border-radius:13px;border:1px solid rgba(255,255,255,.14);
+    background:rgba(0,0,0,.24);color:#64766c;font-size:30px;line-height:1;cursor:pointer;
     display:grid;place-items:center;-webkit-tap-highlight-color:transparent;
   }
   .star-btn:hover,.star-btn:focus-visible{border-color:var(--gold);outline:none;box-shadow:0 0 0 3px rgba(212,175,55,.18)}
   .star-btn.active{color:var(--gold);background:rgba(212,175,55,.12);border-color:var(--gold)}
-  .rating-value{color:var(--gold2);font-weight:800;margin:8px 0 0;min-height:24px}
+  .rating-value{color:var(--gold2);font-weight:800;margin:7px 0 0;min-height:22px}
   .file-box{
-    border:1.5px dashed rgba(212,175,55,.45);border-radius:16px;padding:16px;
+    border:1.5px dashed rgba(212,175,55,.45);border-radius:15px;padding:13px;
     background:rgba(212,175,55,.05);
   }
-  .file-box input[type="file"]{width:100%;min-height:48px;color:var(--muted);font:inherit;font-size:15px}
-  .file-preview{display:none;margin-top:14px;align-items:center;gap:14px}
+  .file-box input[type="file"]{width:100%;min-height:44px;color:var(--muted);font:inherit;font-size:14.5px}
+  .file-preview{display:none;margin-top:11px;align-items:center;gap:12px}
   .file-preview.show{display:flex}
-  .file-preview img{width:76px;height:76px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
-  .file-name{color:var(--muted);font-size:13.5px;overflow-wrap:anywhere}
+  .file-preview img{width:64px;height:64px;object-fit:cover;border-radius:11px;border:1px solid var(--line)}
+  .file-name{color:var(--muted);font-size:13px;overflow-wrap:anywhere}
   .privacy-note{
-    margin:14px 0 0;padding:13px 14px;border-radius:13px;background:rgba(34,197,94,.10);
-    border:1px solid rgba(52,211,153,.28);color:#bbf7d0;font-size:13.5px;
+    margin:11px 0 0;padding:11px 13px;border-radius:12px;background:rgba(34,197,94,.10);
+    border:1px solid rgba(52,211,153,.28);color:#bbf7d0;font-size:13px;
   }
-  .consent{display:flex;gap:12px;align-items:flex-start;cursor:pointer;color:var(--muted);font-size:14px}
-  .consent input{flex:none;width:24px;height:24px;margin-top:1px;accent-color:var(--emerald)}
+  .consent{display:flex;gap:11px;align-items:flex-start;cursor:pointer;color:var(--muted);font-size:13.5px}
+  .consent input{flex:none;width:23px;height:23px;margin-top:1px;accent-color:var(--emerald)}
   .review-submit{
-    width:100%;min-height:56px;border:0;border-radius:14px;cursor:pointer;
+    width:100%;min-height:52px;border:0;border-radius:14px;cursor:pointer;
     background:linear-gradient(180deg,#2bd465,var(--wa-dark));color:#fff;
     font:inherit;font-size:16px;font-weight:800;box-shadow:0 10px 24px rgba(34,197,94,.28);
   }
   .review-submit:active{transform:scale(.99)}
   .review-submit:disabled{opacity:.6;cursor:wait}
-  .review-status{display:none;margin-top:16px;padding:14px;border-radius:14px;font-size:14px;font-weight:700}
+  .review-status{display:none;margin-top:14px;padding:13px;border-radius:13px;font-size:14px;font-weight:700}
   .review-status.show{display:block}
   .review-status.success{background:rgba(16,185,129,.14);border:1px solid rgba(52,211,153,.4);color:#bbf7d0}
   .review-status.error{background:rgba(248,113,113,.12);border:1px solid rgba(248,113,113,.4);color:#fecaca}
-  @media (min-width:900px){
-    .reviews-layout{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr)}
-    .review-panel{padding:28px}
+  @media (min-width:720px){
+    .review-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .review-form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .review-panel{padding:24px}
+  }
+  @media (max-width:430px){
+    .review-toolbar{flex-wrap:nowrap;padding:12px 13px;gap:10px}
+    .review-score{gap:8px}
+    .review-average{font-size:29px}
+    .review-stars-display{font-size:17px;letter-spacing:1px}
+    .review-count{font-size:12.5px;white-space:nowrap}
+    .review-write-btn{flex:none;padding:9px 12px;font-size:13.5px}
+    .review-card{grid-template-columns:76px minmax(0,1fr);gap:11px;padding:11px}
+    .review-proof,.review-proof img{min-height:104px}
   }
 
   /* faq */
@@ -511,27 +555,34 @@
   <section id="rating">
     <div class="sec-head reveal">
       <h2>Rating <span class="gold">Pembeli</span></h2>
-      <p>Ulasan dan potongan bukti chat hanya tampil setelah admin memverifikasi. Sembunyikan nomor dan data pribadi pada screenshot.</p>
+      <p>Ulasan pembeli terverifikasi. Klik foto bukti untuk memperbesar.</p>
       <div class="rule"></div>
     </div>
 
-    <div class="reviews-layout">
-      <div class="review-panel review-summary reveal" aria-labelledby="reviewSummaryTitle">
+    <div class="reviews-shell">
+      <div class="review-toolbar reveal" aria-labelledby="reviewSummaryTitle">
         <h3 id="reviewSummaryTitle" class="sr-only" style="position:absolute;left:-9999px">Ringkasan rating pembeli</h3>
-        <div class="review-average" id="reviewAverage">—</div>
-        <div class="review-stars-display" id="reviewStarsDisplay" aria-label="Belum ada rating">☆☆☆☆☆</div>
-        <p class="review-count" id="reviewCount">0 ulasan terverifikasi</p>
-        <div class="review-empty" id="reviewEmpty">
-          Belum ada ulasan terverifikasi yang tampil. Jadi pembeli pertama yang berbagi pengalaman.
+        <div class="review-score">
+          <div class="review-average" id="reviewAverage">—</div>
+          <div>
+            <div class="review-stars-display" id="reviewStarsDisplay" aria-label="Belum ada rating">☆☆☆☆☆</div>
+            <p class="review-count" id="reviewCount">0 ulasan terverifikasi</p>
+          </div>
         </div>
-        <div class="review-list" id="reviewList" aria-live="polite"></div>
+        <button class="review-write-btn" id="toggleReviewForm" type="button" aria-expanded="false" aria-controls="reviewFormPanel">✎ Tulis ulasan</button>
       </div>
+      <div class="review-empty" id="reviewEmpty">
+        Belum ada ulasan terverifikasi yang tampil. Jadi pembeli pertama yang berbagi pengalaman.
+      </div>
+      <div class="review-list" id="reviewList" aria-live="polite"></div>
+      <button class="review-more-btn" id="reviewMore" type="button" hidden>Lihat semua ulasan</button>
 
-      <div class="review-panel review-form reveal">
+      <div class="review-panel review-form" id="reviewFormPanel" hidden>
         <h3>Tulis Komentar</h3>
         <p class="review-form-intro">Sudah beli refill dari kami? Isi form dan unggah screenshot bukti chat/order langsung di web ini. Komentar tampil setelah diverifikasi admin.</p>
 
         <form id="reviewForm" novalidate>
+          <div class="review-form-grid">
           <div class="field">
             <label for="reviewName">Nama *</label>
             <input id="reviewName" name="name" type="text" autocomplete="name" maxlength="60"
@@ -550,6 +601,7 @@
               <option value="Lainnya">Lainnya</option>
             </select>
             <p class="field-error" id="reviewPackageError" role="alert"></p>
+          </div>
           </div>
 
           <fieldset class="field">
@@ -743,6 +795,10 @@
   var countEl = document.getElementById("reviewCount");
   var emptyEl = document.getElementById("reviewEmpty");
   var listEl = document.getElementById("reviewList");
+  var moreEl = document.getElementById("reviewMore");
+  var allReviews = [];
+  var showAllReviews = false;
+  var REVIEW_PREVIEW_LIMIT = 4;
 
   function renderReviews(reviews, emptyMessage){
     reviews = (reviews || []).filter(function(review){
@@ -759,6 +815,8 @@
         "Belum ada ulasan terverifikasi yang tampil. Jadi pembeli pertama yang berbagi pengalaman.";
       emptyEl.hidden = false;
       listEl.innerHTML = "";
+      allReviews = [];
+      moreEl.hidden = true;
       return;
     }
 
@@ -770,25 +828,33 @@
     countEl.textContent = reviews.length + " ulasan terverifikasi";
     emptyEl.hidden = true;
 
-    listEl.innerHTML = reviews.map(function(review){
+    allReviews = reviews;
+    var visibleReviews = showAllReviews ? reviews : reviews.slice(0, REVIEW_PREVIEW_LIMIT);
+    listEl.innerHTML = visibleReviews.map(function(review){
       var meta = [];
       if (review.package) meta.push("Paket " + review.package);
       var date = formatDate(review.approved_at || review.created_at);
       if (date) meta.push(date);
-      return '<article class="review-card">' +
-        '<div class="review-card-head">' +
-          '<span class="review-name">' + escapeHtml(review.name) + '</span>' +
-          '<span class="review-badge">✓ Pembeli terverifikasi</span>' +
-        '</div>' +
-        '<div class="review-card-stars" aria-label="Rating ' + escapeHtml(review.rating) + ' dari 5 bintang">' + starText(review.rating) + '</div>' +
-        (meta.length ? '<p class="review-meta">' + escapeHtml(meta.join(" · ")) + '</p>' : '') +
-        '<p class="review-comment">' + escapeHtml(review.comment) + '</p>' +
+      var longComment = String(review.comment || "").length > 170;
+      return '<article class="review-card' + (review.proof_url ? '' : ' no-proof') + '">' +
         (review.proof_url ?
           '<a class="review-proof" href="' + escapeHtml(review.proof_url) + '" target="_blank" rel="noopener noreferrer" aria-label="Perbesar potongan bukti chat/order pembeli terverifikasi">' +
-            '<img src="' + escapeHtml(review.proof_url) + '" alt="Potongan bukti chat/order dari pembeli terverifikasi" loading="lazy">' +
-            '<span>Lihat bukti chat/order</span></a>' : '') +
+            '<img src="' + escapeHtml(review.proof_url) + '" alt="Potongan bukti chat/order dari pembeli terverifikasi" loading="lazy"></a>' : '') +
+        '<div class="review-card-body">' +
+          '<div class="review-card-head">' +
+            '<span class="review-name">' + escapeHtml(review.name) + '</span>' +
+            '<span class="review-badge">✓ Terverifikasi</span>' +
+          '</div>' +
+          '<p class="review-meta"><span class="review-card-stars" aria-label="Rating ' + escapeHtml(review.rating) + ' dari 5 bintang">' + starText(review.rating) + '</span>' +
+            (meta.length ? ' · ' + escapeHtml(meta.join(" · ")) : '') + '</p>' +
+          '<p class="review-comment">' + escapeHtml(review.comment) + '</p>' +
+          (longComment ? '<button class="review-readmore" type="button" aria-expanded="false">Baca selengkapnya</button>' : '') +
+          (review.proof_url ? '<br><a class="review-proof-link" href="' + escapeHtml(review.proof_url) + '" target="_blank" rel="noopener noreferrer">Lihat bukti chat</a>' : '') +
+        '</div>' +
       '</article>';
     }).join("");
+    moreEl.hidden = reviews.length <= REVIEW_PREVIEW_LIMIT;
+    moreEl.textContent = showAllReviews ? "Tampilkan lebih sedikit" : "Lihat semua " + reviews.length + " ulasan";
   }
 
   async function loadReviews(){
@@ -811,6 +877,36 @@
     }
   }
   loadReviews();
+
+  moreEl.addEventListener("click", function(){
+    showAllReviews = !showAllReviews;
+    renderReviews(allReviews);
+    if (!showAllReviews) {
+      document.getElementById("rating").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  });
+
+  listEl.addEventListener("click", function(event){
+    var button = event.target.closest(".review-readmore");
+    if (!button) return;
+    var card = button.closest(".review-card");
+    var expanded = card.classList.toggle("expanded");
+    button.textContent = expanded ? "Tutup" : "Baca selengkapnya";
+    button.setAttribute("aria-expanded", expanded ? "true" : "false");
+  });
+
+  var toggleReviewForm = document.getElementById("toggleReviewForm");
+  var reviewFormPanel = document.getElementById("reviewFormPanel");
+  toggleReviewForm.addEventListener("click", function(){
+    var willOpen = reviewFormPanel.hidden;
+    reviewFormPanel.hidden = !willOpen;
+    toggleReviewForm.setAttribute("aria-expanded", willOpen ? "true" : "false");
+    toggleReviewForm.textContent = willOpen ? "Tutup form ulasan" : "✎ Tulis ulasan";
+    if (willOpen) {
+      reviewFormPanel.scrollIntoView({ behavior: "smooth", block: "start" });
+      setTimeout(function(){ document.getElementById("reviewName").focus({ preventScroll: true }); }, 350);
+    }
+  });
 
   var form = document.getElementById("reviewForm");
   var nameInput = document.getElementById("reviewName");
